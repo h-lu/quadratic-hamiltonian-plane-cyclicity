@@ -1,0 +1,494 @@
+\section{Counting cycles on a period disk with a simple saddle}\label{sec:flux}
+
+Consider first a period disk bounded by a homoclinic loop at
+a hyperbolic saddle. To count cycles tending to the center,
+regular ovals and the loop together, we normalize the divergence
+of a weighted field on the whole disk. The argument applies
+unchanged after rescaling, even if the coefficients of the first
+variation are much smaller than the perturbation.
+
+\subsection{The normalized flux}
+Let $X_j$ converge smoothly on a neighborhood of a closed period
+disk to a Hamiltonian field with a nondegenerate center and a
+homoclinic boundary at a hyperbolic saddle $S$. Suppose there
+are smooth positive weights $\mu_j\to1$ and constants $K_j>0$
+such that
+\begin{equation}\label{eq:flux}
+ \mu_j^{-1}\Div(\mu_j X_j)=K_j p_j,\qquad
+ K_j\to0,\qquad p_j\to p
+\end{equation}
+smoothly. Let $D_h$ denote the disk of energy $h$, increasing from
+the center value $h_c$ to the boundary value $h_b$. Define
+\begin{equation}\label{eq:average}
+ M(h)=\frac{\int_{D_h}p\,\dd x\,\dd y}{\operatorname{area}(D_h)} .
+\end{equation}
+At the center the quotient is taken by continuity.
+At the outer boundary we will need both the disk average
+$M(h_b)$ and the saddle value $p(S)$.
+
+\begin{lemma}\label{lem:flux}
+Assume that $M$ is nonzero as a function and satisfies the following
+conditions.
+\begin{enumerate}
+\item On $[h_c,h_b)$ it has at most two zeros counted with
+multiplicity. If $M(h_b)=0$, it has at most one zero on
+$[h_c,h_b)$, counted with multiplicity.
+\item If $M(h_b)=p(S)=0$, it has no zero below $h_b$, and
+$\int_{\text{loop}}p\,\dd t\ne0$ in the limiting flow.
+\end{enumerate}
+Then at most two limit cycles can tend to levels of this disk,
+including its center and boundary. If there is at most one zero
+on the whole interval, simple below $h_b$ and with $p(S)\ne0$
+at a boundary zero, the bound is one.
+\end{lemma}
+
+\begin{proof}
+\textbf{Regular levels and the center.}
+On a regular transversal measure distance by the flux of $\mu_j X_j$.
+Let $D_j$ be the region bounded by the orbit arc to the first
+return and the short transverse segment. By \eqref{eq:flux} the
+displacement in this coordinate is
+\[
+ \Delta_j=\pm K_j\int_{D_j}\mu_jp_j\,\dd x\,\dd y ,
+\]
+with sign determined by orientation. The integrals converge with derivatives
+in the initial position by smooth dependence of the passage.
+For example they can be written as line integrals using a smooth
+primitive of the area form $\mu_jp_j\,\dd x\wedge\dd y$.
+The flux difference is the displacement in a regular
+coordinate and has the same order of vanishing. Hence the order
+of the limiting zero of \eqref{eq:average} is at least the total
+multiplicity in each cluster, by Rolle's theorem.
+
+At the center we use signed radius $\rho$ through the moving
+equilibrium. The flux integral has a factor
+$\rho^2$ with a smooth quotient, by polar coordinates over one
+turn. The limiting area divided by $\rho^2$ is nonzero at zero,
+and $h-h_c$ has order two there. Every small cycle gives two
+positions, one on each ray. Rolle's theorem gives the same count
+at the center.
+
+\textbf{The saddle.}
+A cycle tending to the boundary requires $M(h_b)=0$ by integrating
+\eqref{eq:flux} on its disk. Take a section before the saddle
+and use the positive flux distance $t$ from the incoming separatrix.
+The return by the inner passage and the regular part is defined
+for all sufficiently small $t>0$, allowing a signed output on
+that section. Denote this return by $P_j$. By the variational
+formula in flux coordinates,
+\[
+ \log P_j'(t)=K_j\int p_j\,\dd t_{\rm flow}
+\]
+along the return arc. Put $\ell=-\log t$.
+The integral has the form
+\begin{equation}\label{eq:logreturn}
+ \frac{p_j(S_j)}{\lambda_j}\ell+J_j+O(\e^{-\nu\ell}),
+ \qquad
+ \partial_\ell O(\e^{-\nu\ell})=O(\e^{-\nu\ell}),
+\end{equation}
+where $\lambda_j$ is the expanding eigenvalue of the saddle $S_j$,
+bounded away from zero. If $p(S)=0$, then
+$J_j\to\int_{\text{loop}}p\,\dd t_{\rm flow}$.
+
+For the expansion, straighten the two separatrices and write the
+local vector field as $(U a(U,V),-V b(U,V))$ with $a,b$ uniformly
+positive and smooth. In the integral subtract first the constant
+multiple $p_j(S_j)/\lambda_j$ of $\dd\log U$.
+The remaining integrand in flow time vanishes at the saddle.
+Its restrictions to the axes are exact derivatives along the
+respective one-dimensional flows of smooth functions of $U$ and
+$V$. Subtract their full time derivatives. The remainder is
+$UV$ times a uniformly bounded smooth function. In logarithmic
+$U$ time the integral of this product and its input derivative
+in $\ell$ are $O(\e^{-\nu\ell})$. Indeed $U=U_{\rm in}\e^\tau$,
+$V\lesssim\e^{-c\tau}$ for some $c>0$, and the derivative of
+$\log V$ at fixed $\tau$ with respect to $\log U_{\rm in}$
+is bounded by the variational equation
+$Z'=O(U)+O(V)Z$, $Z(0)=0$. The end terms from the primitives,
+the smooth section changes and the regular arc have limits
+with the same error. This proves \eqref{eq:logreturn}.
+
+Two fixed points tending to the boundary, or a multiple fixed
+point, require a zero of \eqref{eq:logreturn} between them or
+at the point itself, hence $p(S)=0$.
+Under the second hypothesis $J_j$ has a nonzero limit.
+At any such zero the derivative of \eqref{eq:logreturn} in
+$\ell$ is $(-J_j+o(1))/\ell$. All zeros in the intervening
+range therefore have the same nonzero crossing direction, and
+there cannot be two of them. The zeros are simple. Since
+$P_j'-1$ has these same zeros with the same orders, this
+excludes boundary cycles of total multiplicity three.
+With one boundary occurrence, (1) allows at most one cycle
+tending to a lower level. With two boundary occurrences, (2)
+excludes every such cycle. This gives the joint count.
+\end{proof}
+
+\subsection{From turning point densities to disk averages}
+To verify the hypotheses of Lemma~\ref{lem:flux} we express
+the disk averages in terms of the two turns at each energy.
+Let the limiting energy be
+$v^2/2+V_0(z)$ with minimum zero and adjacent maximum $h_b>0$
+on the left. The right turn at that energy is regular. One can equally
+use a maximum on the right and regular turn on the left by
+reflecting the potential variable. For an observable $p=p(z)$
+define
+\begin{equation}\label{eq:density}
+ D_p(w)=\sum_{V_0(z)=w}\frac{p(z)}{|V_0'(z)|},
+ \qquad J_p(h)=\int_0^h\sqrt{h-w}\,D_p(w)\,\dd w ,
+\end{equation}
+where we sum the two turning points of the well.
+Then $M=J_p/J_1$. Multiplying the energy by a positive constant
+does not affect the argument.
+
+\begin{lemma}\label{lem:density}
+Suppose $p$ ranges over the nonzero combinations of $1,p_1,p_2$.
+For the boundary assertions we assume, as in Lemma~\ref{lem:flux},
+a hyperbolic saddle and observables smooth up to and across
+both terminal turns.
+Write $X=D_{p_1}/D_1$, $Y=D_{p_2}/D_1$, $T(w)=\sqrt w\,D_1(w)$.
+Assume the following properties.
+\begin{enumerate}
+\item $X,Y,T$ are analytic at zero and on $[0,h_b)$,
+$X'$ is nonzero, and $X'Y''-Y'X''$ is nonzero of constant sign
+there.
+\item $T$ is positive and increasing and $wT'/T$ is increasing
+and convex.
+\end{enumerate}
+On $[0,h_b)$ the area ratios $\xi=J_{p_1}/J_1$,
+$\eta=J_{p_2}/J_1$ satisfy
+\[
+ \sgn(\xi'\eta''-\eta'\xi'')=\sgn(X'Y''-Y'X'').
+\]
+If $(D_{p_i}/D_1)'$ has strict constant sign on $[0,h_b)$,
+then $(J_{p_i}/J_1)'$ has the same strict sign there.
+These interior conclusions require no regularity at $h_b$.
+With the boundary assumptions the hypotheses of
+Lemma~\ref{lem:flux} hold, and a linear combination of density
+ratios with nowhere zero derivative gives the one-cycle bound.
+\end{lemma}
+
+\begin{proof}
+To compare the two curvatures, set $\mathbf c=(1,X,Y)$ and
+let $\E$ denote expectation for the density $\pi(w)=D_1(w)/(Z\sqrt{h-w})$
+on $(0,h)$ with normalization $Z$. Put $\psi=wT'/T$.
+For $\mathbf J=(J_1,J_{p_1},J_{p_2})$ one has
+\[
+ \mathbf J=Z\E[(h-w)\mathbf c],\quad
+ \mathbf J'=\tfrac Z2\E\mathbf c,\quad
+ \mathbf J''=\tfrac Z{2h}\E[\psi\mathbf c+w\mathbf c'] .
+\]
+The second differentiation uses $w=ht$ in the formula for
+$\mathbf J'$. The derivative of $J_{p_1}/J_1$ is a positive
+multiple of $\Cov(w,X)$, and likewise for $Y$.
+
+The sign of the determinant of the three rows is that of the
+determinant with rows $\E\mathbf c,\E[w\mathbf c],
+\E[\psi\mathbf c+w\mathbf c']$. The part with $\psi\mathbf c$
+has the weak sign of $X'Y''-Y'X''$ by symmetrizing over three
+independent samples. The integrand is a positive factor times the
+product of the determinants with rows $(1,w_i,\psi(w_i))$ and
+$\mathbf c(w_i)$, respectively. For the remaining part put
+$\tau(t)=\int_0^t(\E w-w)\pi(w)\,\dd w$. Since
+$\tau(0)=\tau(h)=0$, integration by parts gives
+\[
+ \E[w\mathbf c]-\E w\,\E\mathbf c
+    =\int_0^h\tau(t)\mathbf c'(t)\,\dd t .
+\]
+Using this second row and interchanging the two variables on
+half the square, we obtain
+\[
+ \int_{0<t<w<h}\!\!\!\!\!\!
+ [\tau(t)w\pi(w)-\tau(w)t\pi(t)]
+ [X'(t)Y'(w)-Y'(t)X'(w)]\,\dd t\,\dd w .
+\]
+The first bracket is positive. In fact $\tau(t)/(t\pi(t))$
+decreases for $t\ge\E w$ by monotonicity of $t\pi(t)$, and below
+$\E w$ it equals $\int_0^1(\E w-tr)\pi(tr)/\pi(t)\,\dd r$.
+The ratio in this integral decreases since
+$t(\log\pi(t))'=-1/2+\psi(t)+t/(2(h-t))$ increases.
+The second bracket has the required strict sign because
+$(Y'/X')'$ has that sign. At zero, the first three Taylor rows of
+$\mathbf J/h$ are those of $T\mathbf c$ multiplied by the positive
+beta factors $\mathrm B(n+1/2,3/2)$, $0\le n\le2$.
+For $h>0$ the row determinant is
+$J_1^3(\xi'\eta''-\eta'\xi'')$. At zero we use the same
+identity for $\mathbf J/h$, since $(J_1/h)(0)>0$.
+This proves the interior assertions.
+
+At the boundary the density curve tends to
+$(p_1(S),p_2(S))$, since the left turning density diverges.
+The area curve has a finite limit. The line-intersection bound
+follows from strict convexity or concavity as a graph, also
+allowing the limiting endpoint once. The limiting tangent at that
+endpoint points along the line joining the area and density
+endpoints, since $Z\to\infty$ and $\E\mathbf c$ tends to the
+density endpoint. Their first coordinates differ by strict
+monotonicity. Thus $M(h_b)=p(S)=0$ excludes all lower zeros.
+Moreover $D_p/D_1$ then has a zero at the endpoint and exactly
+one sign change inside. Indeed the area integral vanishes and
+the density curve permits at most two contacts in all.
+Multiplication of the area weight by $1/(h_b-w)$ gives a nonzero
+integral, since this multiplier is strictly increasing. The
+integral is finite because $p(S)=0$, and is proportional to the
+time integral on the loop. This proves the second hypothesis.
+For a strictly monotone density combination the endpoint density
+is distinct from its average, which proves the last assertion.
+\end{proof}
+
+\section{Two families of moment curves}\label{sec:moments}
+
+The observables in the disk averages depend on the scale of
+the well. For an ordinary well of \eqref{eq:V} they come from
+the three terms of $G$ in \eqref{eq:lienard}. When two equilibria
+coalesce, rescaling gives a cubic potential and a different
+set of observables. We verify the density hypotheses of
+Lemma~\ref{lem:density} for both families, allowing a nonzero
+inverse term in \eqref{eq:V}.
+
+\subsection{The density from the area of a cubic Hamiltonian disk}
+We first verify the condition on $T$ in Lemma~\ref{lem:density}.
+In both families the potential disk has the same area as a
+period disk of a cubic Hamiltonian, up to fixed area and energy
+factors. In \eqref{eq:lienard} this follows from
+$\dd z\,\dd v=\tfrac12\dd q\,\dd Y$ at $k=2$.
+
+\begin{lemma}\label{lem:T}
+In \eqref{eq:density}, suppose the area $J_1$ up to a constant
+factor is the area of a cubic Hamiltonian disk after a positive
+linear energy rescaling at a nondegenerate center. Then $T$ has
+the properties in part (2) of Lemma~\ref{lem:density}.
+\end{lemma}
+\begin{proof}
+In affine polar coordinates the Hamiltonian above its central
+value is $r^2(1-rP(\theta))$. Its disk area is analytic in the
+energy on the regular interval by analytic dependence of the
+radial intersection on energy. The oval is convex and transverse
+to each ray from the center. At the center the small inverse of
+$\sqrt h=r\sqrt{1-rP}$ is analytic in $\sqrt h$ uniformly in
+$\theta$. Opposite rays cancel odd powers in the integral of
+$r^2$. Thus $J_1$ is analytic on $[0,h_b)$.
+
+We recover $T$ from this area. Differentiating
+\eqref{eq:density} and integrating once more gives
+\[
+ \sqrt w\int_0^1\frac{J_1'(wt)}{\sqrt{1-t}}\,\dd t
+ =\int_0^w\frac{J_1'(h)}{\sqrt{w-h}}\,\dd h
+ =\frac{\pi}{2}\int_0^w D_1(v)\,\dd v ,
+\]
+since $\int_v^w[(h-v)(w-h)]^{-1/2}\,\dd h=\pi$.
+The integral multiplying $\sqrt w$ is analytic on $[0,h_b)$
+since $J_1'$ has a holomorphic extension to a neighborhood
+of each compact subinterval. Differentiating and multiplying by $\sqrt w$
+shows that $T=\sqrt w\,D_1$ extends analytically to zero
+and is analytic throughout that interval.
+
+Write $T(w)=\sum_{n\ge0}a_n w^n$ near zero. The coefficients
+of $h^{n+1}$ in \eqref{eq:density} for $J_1$ are proportional to
+$a_n\,\mathrm B(n+1/2,3/2)$. On the other hand Lagrange inversion
+of $\sqrt h=r\sqrt{1-rP}$ gives the coefficient of $h^{n+1}$
+in $r^2$ as $\binom{3n}{n}P^{2n}/(n+1)$.
+Thus, apart from a positive geometric factor in $n$,
+\begin{equation}\label{eq:angular}
+ a_n=\binom{3n}{n}\frac{4^n}{\binom{2n}{n}}
+             \int_0^{2\pi} P(\theta)^{2n}\,\dd\theta .
+\end{equation}
+The integral is log-convex in $n$ by Cauchy--Schwarz. Consecutive
+ratios of the prefactor are
+$\tfrac{27}4(n+1/3)(n+2/3)/(n+1/2)^2$, increasing in $n$.
+All coefficients are positive. Their series converges for
+$0\le w<h_b$ because $T$ is analytic on the intervening real
+interval and a positive series must be singular at its finite
+radius. For the latter fact, convergence of the Taylor series
+about an alleged regular endpoint would imply convergence a little
+farther by monotone summation of the termwise derivatives there.
+
+Normalize $a_0=1$ and write $wT'/T=\sum_{n\ge1}c_n w^n$.
+Induction using $c_1=a_1$ and log-convexity gives
+\[
+ 0\le na_n-c_n
+ =\sum_{j=1}^{n-1}c_j a_{n-j}
+ \le \frac{a_n}{a_{n-1}}\sum_{j=1}^{n-1}c_j a_{n-1-j}
+ =(n-1)a_n .
+\]
+Thus $a_n\le c_n\le n a_n$. The series for $wT'/T$ converges
+for $0\le w<h_b$ and all its nonconstant coefficients are
+positive, which proves the claim.
+\end{proof}
+
+\subsection{The rational potential with nonnegative cubic coefficient}
+We turn to the two density ratios in Lemma~\ref{lem:density}.
+Take $a,d_1\ge0$ in \eqref{eq:V} and a well with a simple minimum
+at $p_*>0$. We assume that $V$ increases to the right of the
+minimum up to a regular outer turn, and that the left turn
+approaches a simple maximum at positive $q$, or approaches zero
+with $d_1=0$. The latter alternative is used for the interior
+only. The density ratios for $p_1=q$, $p_2=1/q$ refer to
+$z=\sqrt q$ in \eqref{eq:density}.
+
+\begin{lemma}\label{lem:rational}
+Throughout the interior including the center we have
+\[
+ X'<0<Y',\qquad X'Y''-Y'X''<0 .
+\]
+The same inequalities hold for the two corresponding area ratios
+$\xi=J_q/J_1$ and $\eta=J_{1/q}/J_1$.
+\end{lemma}
+
+\begin{proof}
+Let $l<u$ be the two turns in $q$ at the same potential
+value. In the phase coordinate $z=\sqrt q$ their weights in
+\eqref{eq:density} are proportional to $l^{-1/2}/(-V'(l))$
+and $u^{-1/2}/V'(u)$. Write $m=(l+u)/2$ and
+$r_0=(u-l)/2$, which increases with energy. Put
+\[
+ S=lu,\quad H_0=d_1/S^2,\quad D_0=3am+b_1-H_0m,\quad
+ k_0=\frac{r_0(a+H_0)}{D_0}.
+\]
+In the paired-turn calculations here and in
+Section~\ref{sec:realthree}, $k$ abbreviates $k_0$. From $V(l)=V(u)$,
+\begin{align*}
+ 0&=a(3m^2+r_0^2)+2b_1m+c_1+d_1/S,\\
+ V'(u)&=2r_0D_0(1+k),\qquad -V'(l)=2r_0D_0(1-k).
+\end{align*}
+Thus $D_0>0$, $0\le k<1$ and $\dd m/\dd r_0=-k$.
+Set $j=H_0/(a+H_0)$, taking $j=0$ if both vanish.
+In these calculations $z$ now abbreviates the relative separation $z_1$,
+\[
+ z=z_1=\frac{\sqrt u-\sqrt l}{\sqrt u+\sqrt l},\qquad
+ p=\left(\frac{\sqrt u+\sqrt l}{2}\right)^2 ,
+\]
+so $l=p(1-z)^2$, $u=p(1+z)^2$. A dot denotes
+$r_0\partial_{r_0}$. With the weights just computed we get
+\begin{align}
+ X&=p(1-z^2)\frac{1-kz}{1+kz},&
+ Y&=\frac{1+3z^2+kz(3+z^2)}{p(1-z^2)^2(1+kz)} . \label{eq:ratdens}
+\end{align}
+Differentiation gives
+\begin{equation}\label{eq:jet}
+\begin{aligned}
+ \dot z&=\frac{z(1+z^2+2kz)}{1-z^2},&
+ \dot p&=-\frac{2pz(z+k)}{1-z^2},\\
+ \dot j&=4j(1-j)r_0(r_0+mk)/S .
+\end{aligned}
+\end{equation}
+For the last parameter,
+\begin{equation}\label{eq:krate}
+\begin{aligned}
+ \dot k&=k\left[1+3k^2+
+  4j\,\frac{r_0^2(1+k^2)+2r_0mk}{S}\right].
+\end{aligned}
+\end{equation}
+In particular $\dot X<0$. For the determinant, using
+$r_0=2pz$, $m=p(1+z^2)$, formulas
+\eqref{eq:ratdens}--\eqref{eq:krate} give
+\begin{equation}\label{eq:curv}
+ \dot X\ddot Y-\dot Y\ddot X
+    =-\frac{32z^4 Q_1Q_2}{(1-z^2)^7(1+kz)^3},
+\end{equation}
+where
+\begin{align*}
+ Q_1&=(1-j)(3k+2z-kz^2)^2+j(k(1+z^2)+2z)^2,\\
+ Q_2&=\PP+24j(1-k^2)(1-z^2)kz(1+kz),\\
+ \PP&=5+7z^2+(14z+10z^3)k+(6+12z^2-18z^4)k^2\\
+ &\quad +(18z-10z^3-32z^5)k^3+(-3+21z^2-22z^4-8z^6)k^4 .
+\end{align*}
+We check $\PP>0$ on the larger range $-1<k<1$ needed in
+Section~\ref{sec:realthree}. With $k=(t-1)/(t+1)$ the five
+coefficients of $(1+t)^4\PP/8$ in increasing powers of $t$ are
+\begin{equation}\label{eq:signedpoly}
+ \begin{gathered}
+ (1-z)^5(1+z),\quad (1-z)^2(4z^4+7z^2+9z+4),\\
+ 6z^2(1-z^2)(z^2+3),\quad
+ (1+z)^2(4z^4+7z^2-9z+4),\quad (1-z)(1+z)^5 .
+ \end{gathered}
+\end{equation}
+They are positive since $0<z<1$ and $7z^2-9z+4>0$.
+Here $0\le j\le1$ and $k\ge0$, so $Q_1>0$ and $Q_2\ge\PP$.
+
+At the center $k=O(z)$, $Q_1\asymp z^2$ and $\dot h\asymp z^2$
+for the energy $h$ above its minimum. The density ratios are
+analytic in $h$ there. Since
+\begin{equation}\label{eq:changeenergy}
+ \dot X\ddot Y-\dot Y\ddot X=\dot h^{\,3}(X'Y''-Y'X''),
+\end{equation}
+both the numerator in \eqref{eq:curv} and $\dot h^{\,3}$ have
+order six in $z$. Thus the curvature numerator in energy is
+strictly negative even at the center. Formula \eqref{eq:ratdens}
+gives $X'(0)<0<Y'(0)$ since $p$ decreases, $k/z$ has a finite
+nonnegative limit and the coefficients of $z^2$ in
+$X/p$ and $pY$ have opposite strict signs. Now $Y'/X'$ decreases,
+so $Y'>0$ throughout. By Lemma~\ref{lem:T} the interior
+assertions of Lemma~\ref{lem:density} apply to the area averages.
+\end{proof}
+
+\input{proof/threereal}
+
+\subsection{The cubic potential at a coalescence}
+The rescaling in Section~\ref{sec:cusp} leads to the following
+limiting system, which also occurs in Section~\ref{sec:bt}.
+\begin{equation}\label{eq:btpotential}
+ z'=v,\quad v'=1-z^2,\qquad V_0=z^3/3-z+2/3 .
+\end{equation}
+We compute the density ratios for $p_1=z$ and $p_2=z(z^2-1)$
+in \eqref{eq:density}.
+
+\begin{lemma}\label{lem:btmoment}
+The functions $1,z,z(z^2-1)$ give the two-cycle bound of
+Lemma~\ref{lem:flux}, and $1,z$ alone give the one-cycle bound.
+The last function of the triple may be replaced by $z^3$ or,
+in the integral tests, by $v^2$.
+\end{lemma}
+\begin{proof}
+For turns $m\pm r_0$ one has $m^2+r_0^2/3=1$, with
+$m$ decreasing from $1$ to $1/2$. Directly from the two weights
+in \eqref{eq:density},
+\[
+ X=2m-1/m,\qquad
+ Y=2(1-m^2)(4m^2-1)/m .
+\]
+The curvature numerator in $m$ is
+$-12(8m^4+8m^2-1)/m^3<0$, and $\dd X/\dd m>0$.
+The derivative of $m$ in energy is strictly negative including
+at the center, by $h=V_0(m+r_0)$ and $r_0^2=3(1-m^2)$.
+Lemmas~\ref{lem:T} and \ref{lem:density} apply.
+The difference $v^2-z(z^2-1)$ is the derivative of $zv$
+along \eqref{eq:btpotential}. It integrates to zero on every
+disk by the divergence theorem, and on the loop in flow time.
+It vanishes at the saddle. In particular, up to and including
+the center, $(J_z/J_1)'<0$ and the curve of disk means of
+$z,v^2$ has nonzero curvature.
+\end{proof}
+
+\subsection{An ordinary well under perturbation}
+We return to \eqref{eq:lienard} in the case where the left
+maximum is simple and stays away from zero in $q$. For the
+joint count we need the sharper bound when $BC\le0$, since
+two occupied sides require \eqref{eq:BC}.
+
+\begin{corollary}\label{cor:regular}
+In \eqref{eq:lienard}, suppose $k\to2$,
+$(A,B,C)\to0$ and the limiting potential \eqref{eq:V} has
+$a,d_1\ge0$. Suppose $V$ has a simple maximum at $l>0$ and
+a simple minimum at $p_*>l$, and increases from $p_*$ to a
+regular turn at energy $V(l)$. Then the well has at most
+two limit cycles, and at most one if $BC\le0$.
+\end{corollary}
+\begin{proof}
+Their left turns lie between the continued saddle and the
+continued minimum. Both branches have bounded speed on compact
+intervals in $z$ by integrating \eqref{eq:energy} and using
+$\sup v_\pm^2\lesssim1+\sup v_\pm$ there. Since $G=o(1)$,
+we obtain $v_\pm^2(z)=V(m^2)-V(z^2)+o(1)$ up to the moving
+turns on each such interval.
+At a fixed abscissa $z$ just beyond the limiting outer right
+turn this difference would be negative. Hence the cycles stay
+to its left and have regular, central or homoclinic limits.
+For $K=\max(|A|,|B|,|C|)>0$ divide $G$ by $K$ and take
+a limiting direction. Lemmas~\ref{lem:T} and \ref{lem:rational}
+give the density hypotheses of Lemma~\ref{lem:density}.
+Since $q,1/q$ are smooth across both terminal turns and
+the saddle is hyperbolic, the boundary assertions apply as well.
+Lemma~\ref{lem:flux} gives the two-cycle count. If $BC\le0$, the
+density combination has strict derivative of constant sign unless
+the limit is constant, in which case there is no zero at all.
+\end{proof}

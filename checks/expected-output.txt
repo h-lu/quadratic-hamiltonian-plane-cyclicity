@@ -1,0 +1,17 @@
+python3 -B checks/fields.py
+OK  (2.3)--(2.5), (5.1)--(5.3) weight, (16.3)
+OK  (6.14)--(6.18), including signed lambda and saddle subtraction
+OK  f0=0, b=1/27, rho=-d=1/108, double root q=1/6
+OK  (8.2), (8.5), (8.7)--(8.10), (8.20)--(8.22), (16.4)
+python3 -B checks/moments.py
+OK  angular coefficient ratio, implicit turns and both density ratios
+OK  (4.4), (4.5) in Z[z,k,w], including k=0
+OK  sign polynomials and (4.6)--(4.8)
+OK  cubic weights, curvature, cusp coefficient (5.2)
+python3 -B checks/triangle.py
+OK  (9.1), (10.6), (10.14)
+OK  (10.12)--(10.13) gamma ratios, (11.4) second and third differences
+OK  (10.2) division identity, (13.3)--(13.4), (14.3) both forms
+OK  (15.5) and (16.5)--(16.8), including the integer pencil
+OK  exact rational interval tests 28 [(37, 39), (-152, -150), (1300, 1320), (-11240, -11220)] in units of 1/1000
+OK  exact rational interval tests 94 [(685, 686), (-152, -151), (237, 238), (-22000, -21999)] in units of 1/1000

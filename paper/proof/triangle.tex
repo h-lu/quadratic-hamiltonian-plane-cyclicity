@@ -1,0 +1,1331 @@
+\section{Splittings and saddle ratios at a triangle}\label{T:sec:normal}
+
+We return to the case left open in Section~\ref{sec:squarefree}.
+When the three saddles lie on one level, the polynomial defining
+it is proportional to the product of the three affine forms
+defining the sides.
+After an affine and time change we take $x+y+z=1$ and
+$H=xyz$, with $\dot x=-H_y$, $\dot y=H_x$ in the coordinates
+$x,y$. The sign convention here fixes the direction of travel.
+Write $T=\{x,y,z>0\}$ and $C=(1/3,1/3,1/3)$. Its regular
+ovals are $O_h=\{H=h\}\cap T$, $0<h<1/27$.
+
+\begin{proposition}\label{T:thm:tri}
+In a coefficient neighborhood of the Hamiltonian triangle there
+are at most three limit cycles counted with multiplicity.
+The possible limits are $C,O_h,\partial T$. Any three distinct
+regular levels occur simultaneously as limits of hyperbolic cycles
+on an analytic arc.
+\end{proposition}
+
+We fix two saddle ratios and two separatrix splittings and
+solve for the third splitting $w$ as a function of position.
+In Section~\ref{T:sec:joint} we count intersections at the
+same height $w$ in the interior and near the boundary.
+We first normalize each side to have constant normal velocity.
+The signs of these velocities confine all periodic orbits and
+determine which side to reach by following one saddle passage
+backward and two forward.
+
+\subsection{Affine coordinates and localization}
+Write $(x_1,x_2,x_3)=(x,y,z)$, $(a_1,a_2,a_3)=(a,b,c)$,
+$(d_1,d_2,d_3)=(d,e,f)$, and $D=d+e+f$. Our normalization is
+\begin{equation}\label{T:eq:normal}
+\begin{aligned}
+ \dot x&=x(cy-bz-D)+d,\\
+ \dot y&=y(az-cx-D)+e,\\
+ \dot z&=z(bx-ay-D)+f,\qquad a+b+c=3 .
+\end{aligned}
+\end{equation}
+At the base $a=b=c=1$ and $d=e=f=0$.
+
+\begin{lemma}\label{T:lem:normalize}
+Every nearby quadratic field has form \eqref{T:eq:normal} after an
+affine change and a constant time scaling depending analytically on
+the field and tending to the identity. All periodic orbits of the normalized field lie in $T$.
+A limit cycle requires both signs among $d,e,f$.
+\end{lemma}
+\begin{proof}
+For the first side take an affine form $l=x+\lambda y+\mu$. At
+the base the coefficients of $y^2,y$ in $\dot l$ restricted to $l=0$
+have linear parts $-3\lambda,\ 2\lambda-2\mu$, respectively.
+Thus the restriction can be made constant. We apply the same argument
+cyclically and scale the three forms by the unique factors near one
+for which their sum is one. Write $\dot x_i=x_i L_i+d_i$, with
+$L_i$ homogeneous linear in the three coordinates. Then
+$\sum x_i(L_i+D\sum x_j)=0$ identically by homogenization. The
+matrix of the three corrected linear forms is skew-symmetric.
+Normalizing its three cyclic coefficients gives \eqref{T:eq:normal}.
+
+The four simple equilibria persist. They exhaust the finite equilibria
+by B\'ezout's theorem, since the two leading quadratic forms have no
+common projective zero at the base. Three indices are $-1$ and the
+central index is $+1$. Every periodic orbit surrounds the central
+equilibrium and no other. Since the lines $x_i=0$ are invariant or
+crossed in only one direction, the orbit lies in $T$.
+For $X$ in \eqref{T:eq:normal} we have
+\[
+ xyz\,\Div\bigl(X/(xyz)\bigr)=D-\sum_i d_i/x_i .
+\]
+This expression has strict constant sign in $T$ if the nonzero
+$d_i$ have just one sign. When all vanish, $\prod x_i^{a_i}$ is a
+first integral with no critical point on a periodic orbit.
+\end{proof}
+
+The only possible Hausdorff limits are the listed levels. Indeed,
+a limit meeting a regular oval contains it by flow invariance, and
+the nearby first passage around that oval is the entire cycle.
+To see the latter assertion, use a small transverse interval on
+which all crossings have the same orientation. A Jordan orbit cannot
+cross it twice. The same argument on rays near the central equilibrium,
+where angular speed is bounded away from zero, applies to cycles
+approaching the center. A limit contained in the boundary must be
+the whole boundary since the cycles surround the central equilibrium
+and meet each ray from it.
+
+\subsection{Coordinates for the three connections}
+To compare the two routes to the same side we measure both
+separatrix traces on each side in a common coordinate.
+On the midpoint transversal $x_j=x_k$ near side $x_i=0$ use the
+inward coordinate
+\begin{equation}\label{T:eq:coordinate}
+ x_i\prod_{j\ne i}x_j^{a_j/a_i}+K,\qquad
+ K=(e-D/3)x-(d-D/3)y .
+\end{equation}
+The index of a vertex is its nonzero coordinate at the base.
+The circuit runs from vertex $z$ to $y$, then to $x$ and back to $z$.
+Let $\tau_i^u$ be the coordinate \eqref{T:eq:coordinate} of
+the unstable trace from the preceding saddle on side $i$,
+and $\tau_i^s$ that of the stable trace of the next saddle.
+We take $\sigma_i=\tau_i^u-\tau_i^s$, positive when the
+unstable trace lies farther inward, and set
+\begin{equation}\label{T:eq:shifts}
+ u=-\sigma_y,\qquad v=\sigma_x,\qquad w=\sigma_z .
+\end{equation}
+Each $\sigma_i$ is analytic and vanishes for $d_i=0$ by invariance
+of the corresponding line. If $a=b=c=1$ and $D=0$, the Hamiltonian
+is $H+K$, and the three splittings are the differences of its critical
+values at consecutive saddles. To first order these differences are
+$d,e,f$. It follows by divisibility that $\sigma_i/d_i$ is an
+analytic unit equal to one at the base. We choose a cyclic labeling
+with $u=-\sigma_y\ge0$, $v=\sigma_x\ge0$, at least one positive.
+This is possible by
+Lemma~\ref{T:lem:normalize}, allowing one of the shifts to be zero.
+Interchanging $x,y$ and reversing time interchanges $u,v$ and
+changes the sign of $w$. More generally, permutation of coordinates
+with time reversal for odd permutations preserves the form
+\eqref{T:eq:normal}. The $d_i$ and the $\sigma_i$ are then permuted
+with the sign of the permutation. Indeed, the linear term $K$
+transforms up to an additive constant.
+
+A saddle passage is measured from its two separatrix traces using
+\eqref{T:eq:coordinate}. Let $J$ be the forward passage at $z$, $F$
+the backward passage at $x$, and $G$ the forward passage at $y$,
+each between the adjacent midpoint transversals. The saddle ratio
+of a passage is the magnitude of its contracting eigenvalue divided
+by its expanding eigenvalue in the direction used. Denote these
+ratios for $J,F,G$ by
+\begin{equation}\label{T:eq:ratios}
+ r=1+\delta,\quad 1+A,\quad 1+\widehat B,\qquad
+ B=(A-\delta)/r .
+\end{equation}
+When $d=e=f=0$ the ratios are $b/a,b/c,a/c$, respectively.
+Consequently $(A,\delta,u,v,w)$ are analytic coordinates and
+$\widehat B=B$ at zero splittings. Write $r_i$ for the
+coordinate \eqref{T:eq:coordinate} on the section at side $i$.
+The input of $J$ is $t=r_y-\tau_y^s>0$ and that of $F$ is
+$r_y-\tau_y^u=t+u$. On side $x$ the arrival coordinate is
+$\tau_x^u+J(t)$, so the input of $G$ is $J(t)+v$.
+The two routes meet on side $z$ when
+\[
+ r_z=\tau_z^s+F(t+u)=\tau_z^u+G(J(t)+v),
+\]
+or equivalently
+\begin{equation}\label{T:eq:matching}
+ w= F(t+u)-G(J(t)+v).
+\end{equation}
+All three functions on the right depend on the five parameters,
+including $w$. The three maps are
+increasing, and for small positive $t$ and small shifts every
+solution closes a circuit. Conversely every cycle tending to the
+triangle has such a position $t\to0$.
+
+\subsection{Identities from integrability and reflection}
+We will solve for $w$ at each position, both on compact subsets of
+the annulus and in \eqref{T:eq:matching}. For each quadruple
+$(A,\delta,u,v)$ satisfying a condition in the first column
+below, the second column gives a height closing every orbit
+in the charts under consideration.
+\begin{equation}\label{T:eq:planes}
+\begin{array}{c|c|l}
+\text{fixed parameters}&w&\text{reason}\\ \hline
+ u=v=0&0&\prod x_i^{a_i}\ \text{is a first integral}\\
+ A=\delta=0&u-v&H+K\ \text{is a first integral}\\
+ \delta=0,\ u=v&0&x\leftrightarrow y\\
+ A=0,\ v=0&u&y\leftrightarrow z\\
+ A=\delta,\ u=0&-v&x\leftrightarrow z
+\end{array}
+\end{equation}
+To verify the second row, the Hamiltonian subfamily has both
+ratios one and the sum of its signed splittings is zero. Its
+projection onto $(u,v)$ has full rank. In each reflection row the
+two exchanged $a_i$ agree and the corresponding $d_i$ are opposites,
+with the third $d_i$ zero. The fixed vertex has ratio one and the
+other two forward ratios are reciprocal. The projection of each
+such family onto the two free parameters of its row has full rank,
+as follows from the first derivatives of the splittings and the
+ratios at zero splitting. On compact ovals reversibility gives
+periodicity by the two crossings of the fixed line. In
+\eqref{T:eq:matching} the same identities follow by reflection of the
+passages. For instance, in the fourth row $F$ is the identity and
+$G\circ J$ is the identity. In the last row $G$ is the identity
+and $F=J$. In the third row $J$ is the identity and $F=G$.
+For zero splittings the passages are exact powers in the
+coordinate \eqref{T:eq:coordinate}. In the second row it is $H+K$.
+A passage measured at both ends from the traces of the same
+saddle is the identity. On a single section the change of
+origin is $r_i-\tau_i^s=(r_i-\tau_i^u)+\sigma_i$.
+
+\section{The closing equation inside the triangle}\label{T:sec:inside}
+
+For fixed $(A,\delta,u,v)$ we now solve for $w$ on compact
+sets of levels including the center. By \eqref{T:eq:planes}
+the difference between the closing value and $u-v$ vanishes
+on five sets of parameters. We use these identities to obtain
+an expansion that remains uniform even very close to a family
+of centers. Put
+\begin{equation}\label{T:eq:PQW}
+ P=Au-Bv,\qquad Q=\delta Au,\qquad W=\delta uv .
+\end{equation}
+
+\subsection{Division under the five vanishing conditions}
+We use a division valid for smooth functions and also for analytic
+ones. In its statement $U,V$ are two variables in place of $u,v$.
+
+\begin{lemma}\label{T:lem:division}
+Let $E(A,\delta,U,V)$ vanish for each of the five conditions in the
+first column of \eqref{T:eq:planes}, with $(u,v)$ replaced by $(U,V)$.
+Then
+\begin{equation}\label{T:eq:divide}
+ E=(AU-BV)C_1+\delta AU C_2+\delta UV C_3 .
+\end{equation}
+On bounded rectangles $0\le U,V\le M$ and sufficiently small
+$A,\delta$, the $C^k$ norms of the coefficients are bounded by a
+constant times a $C^{k+4}$ norm of $E$. The estimate holds also with
+additional parameters and their derivatives. Analytic germs give
+analytic coefficients.
+\end{lemma}
+\begin{proof}
+Subtract the restrictions to $V=0$ and $U=0$. These restrictions
+are divisible by $AU$ and $BV$, respectively. The remainder is
+divisible by $UV$ and its quotient vanishes at $A=\delta=0$.
+Since $\delta=A-rB$, we can write
+\[
+ E=AU\,C+BV\,J_1=-(AU-BV)J_1+AU(C+J_1).
+\]
+At $\delta=0,\ U=V$ we have $C+J_1=0$ by continuity. Hence
+$C+J_1=\delta H_1+(U-V)H_2$.
+Use
+\[
+ AU(U-V)=U(AU-BV)-\delta(1+B)UV .
+\]
+All divisions here are integrals of first derivatives over segments.
+At most four successive divisions are needed.
+\end{proof}
+
+\subsection{The equation from weighted divergence}
+Write $s=-\log(27h)$, so $0\le s<\infty$, and put
+\begin{equation}\label{T:eq:area}
+ \begin{gathered}\Area(s)=\iint_{\{H\ge h\}\cap T}\dd x\,\dd y,\qquad
+ I f(s)=\int_0^s f(\tau)\,\dd\tau,\\
+ M=\frac{I\Area}{\Area},\qquad N=\frac{I^2\Area}{\Area}.\end{gathered}
+\end{equation}
+Ratios at $s=0$ are taken by continuation. A position on a compact
+regular interval is any analytic choice of transversal and coordinate
+with unperturbed coordinate $s$. At the center we use signed distance
+$\rho$ on a line through the moving equilibrium. In this chart $s$
+refers to the base value on the line and has a zero of order two
+at $\rho=0$. For the radial return $P_w$ the closing equation
+in this chart is
+\[
+ \begin{cases}
+ (P_w(\rho)-\rho)/\rho=0,&\rho\ne0,\\
+ P_w'(0)-1=0,&\rho=0 .
+ \end{cases}
+\]
+The second line continues the first analytically. Only nonzero
+solutions in radius represent periodic orbits.
+
+\begin{proposition}\label{T:prop:compact}
+On every such compact chart the closing equation has a locally
+unique solution $w=w_*(\text{position})$, analytic in the
+position and $(A,\delta,u,v)$. It has the form
+\begin{equation}\label{T:eq:height}
+ w_*-u+v=P C_1+Q C_2+W C_3 .
+\end{equation}
+At the base parameters, for constants independent of the position
+and chart, the coefficient functions are
+\begin{equation}\label{T:eq:basis}
+ C_1^0=c_1-M,\qquad
+ C_2^0=c_2+c_{21}M+N,\qquad
+ C_3^0=c_3+c_{31}M-\tfrac{27}{2}\e^s .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+\textbf{Step 1. The analytic graph.}
+For a regular oval the derivative of the closing displacement with
+respect to $w$ is nonzero at the base. Indeed the first variation of
+the flux through the oval is $-2\Area(s)$, as is also seen from
+\eqref{T:eq:divergence} below. The flux through the closing
+segment equals the return displacement times the mean signed
+flux density on the segment. At closure this factor is nonzero
+by transversality. At the center the
+divided displacement is analytic by polar coordinates about
+the continued equilibrium. The trace has $w$ derivative $-2$
+at the base, so $\partial_w P_w'(0)=-2\pi/\omega\ne0$ there,
+where $\omega>0$ is the linear angular frequency.
+The implicit function theorem now applies in both charts.
+The identities \eqref{T:eq:planes} give \eqref{T:eq:height} by
+Lemma~\ref{T:lem:division}. For a fixed field at a central chart each
+small cycle has two positions of opposite signs. The divided return
+equation holds at both.
+
+\textbf{Step 2. The first change in the weighted averages.}
+Set $b_i=a_i-1$, $\mu=\prod x_i^{b_i}$. Direct calculation gives
+\begin{equation}\label{T:eq:divergence}
+ \mu^{-1}\Div(\mu X)=-2D+\sum_i b_i d_i/x_i .
+\end{equation}
+Let $R_i$ be the average of $1/x_i$ over the disk bounded by a
+closed orbit, with measure $\mu\,\dd x\,\dd y$. On the graph,
+\begin{equation}\label{T:eq:flux}
+ 2D=\sum_i b_i d_i R_i .
+\end{equation}
+At a fixed regular position write $R$ for the common base value.
+By \eqref{T:eq:flux}, $D$ has zero first variation on the graph.
+The first variation of the disk is therefore given by the integrable
+directions $d_i=0$ and $b_i=D=0$. More explicitly, its level
+equation to first order is
+\[
+ H+H\sum b_i\log x_i+K=h+\Delta h ,
+\]
+where $\Delta h$ depends on the chosen position. This follows by
+differentiating the two first integrals in \eqref{T:eq:planes} and
+adding the first variations of the orbit. Write $K=\sum k_i x_i$
+as in \eqref{T:eq:coordinate}. Adding a common constant to the
+$k_i$ changes $K$ by that constant since $\sum x_i=1$, so we
+can absorb it in $\Delta h$. We may therefore use permutation
+symmetry before setting $k_3=0$. To first order we obtain
+\begin{equation}\label{T:eq:variation}
+ R_i=R+b_i C+k_i J_0+\text{a common linear term}+O(2).
+\end{equation}
+Here $O(j)$ indicates terms of total order at least $j$ in
+$(A,\delta,u,v)$. The common term includes the change of denominator
+and the change of transversal. The differences of the diagonal and
+off-diagonal coefficients are
+\begin{align}
+ \Area C&=\iint_{H\ge h}\frac{\log(x/y)}x
+       +\iint \delta_h(H)\frac{H\log(x/y)}x ,\label{T:eq:C}\\
+ \Area J_0&=\iint \delta_h(H)\frac{x-y}x .\label{T:eq:J}
+\end{align}
+All integrals are in $T$ with measure $\dd x\,\dd y$.
+Integration against $\delta_h(H)$ means integration on $H=h$
+with the coarea factor $1/|\nabla H|$.
+
+\textbf{Step 3. Evaluation by the Dirichlet integral.}
+Take the Laplace transform in $s$ with variable $p>1$. Then
+\begin{equation}\label{T:eq:lap}
+ \Lap\Area(p)=\frac{27^p\Gamma(p+1)^3}{p\Gamma(3p+3)} .
+\end{equation}
+Dividing the transforms of $\Area R,\Area C,\Area J_0$ by
+\eqref{T:eq:lap} gives respectively
+\begin{equation}\label{T:eq:ratL}
+ 3+\frac2p,\qquad
+ -\frac{p+1}{p}\left(3+\frac2p\right),\qquad
+ -\frac{3(3p+1)(3p+2)}{p(p-1)} .
+\end{equation}
+Indeed the transform of the indicator of the disk is $(27H)^p/p$,
+and that of $\delta_h(H)$ is $(27H)^p/H$.
+The log difference in \eqref{T:eq:C} gives the logarithmic derivative
+difference $\psi(p)-\psi(p+1)=-1/p$ for $\psi=\Gamma'/\Gamma$.
+For \eqref{T:eq:J} the two Dirichlet numerators are $\Gamma(p)^3$
+and $\Gamma(p-1)\Gamma(p+1)\Gamma(p)$ with denominator
+$\Gamma(3p)$. The last ratio in \eqref{T:eq:ratL} equals
+$-27\Lap\Area(p-1)/\Lap\Area(p)$. Thus
+\begin{equation}\label{T:eq:RCJ}
+ R=3+2M,\quad C=-3-5M-2N,\quad J_0=-27\e^s .
+\end{equation}
+
+\textbf{Step 4. Extraction of the three coefficients.}
+On the graph we have
+\[
+ (d,e,f)=(v,-u,u-v)+O(2),\qquad
+ (b_1-b_3,b_2-b_3,b_2-b_1)=(A-\delta,A,\delta)+O(2).
+\]
+Indeed $D$ has zero first variation, and the Hamiltonian
+variations with $b_i=D=0$ preserve the saddle ratios.
+Thus we can compute the last three differences at zero
+splittings. We keep the exact $P=Au-Bv$ in \eqref{T:eq:height}.
+In what follows $\equiv$ denotes equality through degree three
+modulo the products of $P_2=Au-(A-\delta)v$ with linear forms.
+The jets give
+\begin{equation}\label{T:eq:jet}
+ \sum b_i d_i=-P+O(3),\qquad
+ \sum b_i^2 d_i\equiv-Q,\qquad
+ \sum b_i d_i k_i\equiv W .
+\end{equation}
+For the second identity use $(A-\delta)^2v-A^2u$ modulo
+$P_2$ times linear forms. For the third use $(b_1-b_2)de$.
+
+Fix $A,\delta,u,v$ and put $w_0=u-v$,
+$S(w)=\sum b_i(w)d_i(w)$. Both $D(w_0)$ and $S(w_0)$ depend
+only on the field and vanish on the five sets of
+Lemma~\ref{T:lem:division}. By \eqref{T:eq:height} the
+quadratic part of $w_*-w_0$ is a multiple of $P_2$.
+Since $\partial_w D=1$ and $\partial_w S=0$ at the base,
+Taylor expansion gives
+\[
+ D(w_*)\equiv D(w_0)+(w_*-w_0),\qquad S(w_*)\equiv S(w_0).
+\]
+The common linear term of \eqref{T:eq:variation} multiplies
+$S(w_*)=-P+O(3)$ and thus contributes nothing in this quotient.
+Substitution of \eqref{T:eq:variation} and \eqref{T:eq:jet}
+in \eqref{T:eq:flux} now gives
+\[
+ 2(w_*-w_0)\equiv -2D(w_0)+R\,S(w_0)-CQ+J_0W .
+\]
+Apply Lemma~\ref{T:lem:division} separately to $D(w_0)$
+and $S(w_0)$. Their coefficients depend only on the field,
+and $S(w_0)=-P+O(3)$. Hence the nonconstant terms in the
+coefficient of $P$ in \eqref{T:eq:height} are those of $-R/2$.
+In the coefficients of $Q,W$ they are those of $-C/2,J_0/2$,
+respectively, up to constant multiples of $R$. These coefficients
+are unambiguous since the initial forms of $Q,W$ are independent
+modulo the quadratic initial form of $P$ times linear forms.
+For example, on $Au=(A-\delta)v$ the ratio $Q/W=A/v$ varies
+freely. This proves \eqref{T:eq:basis} for regular positions.
+Analytic continuation in signed radius gives the same coefficients
+at the center.
+\end{proof}
+
+\noindent\textbf{Comparison with the third-order Melnikov integral.}
+For the disk bounded by $O_h$, put $X=3x$, $Y=\sqrt3\,(y-z)/2$.
+In the coordinates of Iliev \cite[Appendix, (viii)]{Iliev98} we have
+\[
+ H_I=X\left(\frac{Y^2}{2}-\frac{(X-3)^2}{24}\right)
+     =-\frac92 xyz,\qquad h_I=-\frac16\e^{-s}.
+\]
+The Jacobian is constant, so disk averages, denoted by bars,
+are unchanged. After division by the disk area, Iliev's $M_3$
+in \cite[Theorem 3(viii), p.~119]{Iliev98} is a linear combination of
+\[
+ 1,\qquad \overline{1/X},\qquad h_I^{-1},\qquad
+ h_I^{-1}B_I,\qquad B_I=\overline{(X-1)\log X}.
+\]
+By \eqref{T:eq:RCJ}, $\overline{1/X}=R/3=1+2M/3$.
+For the logarithmic term, the Dirichlet integral in Step~3 gives
+\[
+ \frac{\Lap(\Area B_I)(p)}{\Lap\Area(p)}
+ =\frac{1}{p+1}-\frac{1}{3p+3}=\frac{2}{3(p+1)}.
+\]
+Indeed $\overline X=1$ by symmetry, so the $\log 3$ terms
+cancel. The factor $3x$ in $X\log x$ increases the first
+Dirichlet parameter by one.
+Multiplication by $h_I^{-1}=-6\e^s$ shifts the transform
+argument to $p-1$ and multiplies the result by $-6$. Thus
+by \eqref{T:eq:lap} and \eqref{T:eq:area},
+\[
+ h_I^{-1}B_I=-4\left(\e^s-1-M-\tfrac29 N\right).
+\]
+Since the coefficient of $N$ is $8/9$, these four functions
+have the same span as $1,M,N,\e^s$ on regular ovals. In
+\cite[Theorem 3(viii)]{Iliev98} the coefficients are cubic
+polynomials in the perturbation parameters. Equality of spans
+alone implies neither equality of the attainable coefficient
+sets nor uniform control of the remainders. For the latter
+we use \eqref{T:eq:divide} on each compact chart.
+
+\section{Zero counts from the area series}\label{T:sec:areas}
+
+By \eqref{T:eq:height} and \eqref{T:eq:basis}, counting cycles
+with interior limits, including the center, requires zero bounds
+for the successive spans of $1,M,N,\e^s$. To combine this count
+with the boundary count in Section~\ref{T:sec:joint} we will also
+need the growth of $M,N$ and their derivatives. For interpolation
+we use $\operatorname{span}(1,M,\e^s)$, treated in
+Section~\ref{T:sec:prescribed} using the same series.
+
+\begin{lemma}\label{T:lem:ect}
+Each nonzero linear combination of the first $j$ functions in
+\begin{equation}\label{T:eq:ect}
+ 1,\quad M,\quad N,\quad \e^s
+\end{equation}
+has at most $j-1$ zeros, counted with multiplicities, on
+$0\le s<\infty$, for $1\le j\le4$. The functions are independent.
+Moreover, as $s\to\infty$,
+\begin{equation}\label{T:eq:growth}
+ M=s+O(1),\qquad M'=1+o(1),\qquad
+ N=s^2/2+O(s),\qquad N'=s+O(1).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Set $z_0=1-\e^{-s}$. Write $\Area_0$ for the positive multiple
+of $\Area$ with leading term $z_0$. This normalization cancels
+in $M,N$ in \eqref{T:eq:area}. We have
+\begin{equation}\label{T:eq:series}
+ \Area_0=\sum_{n\ge1}p_{n-1}\frac{z_0^n}n,\qquad
+ p_0=1,\qquad p_n=\left(1-\frac1n+\frac{\kappa}{n^2}\right)p_{n-1},
+ \qquad\kappa=2/9 .
+\end{equation}
+Indeed $\dd\Area_0/\dd z_0={}_2F_1(1/3,2/3;1;z_0)$.
+To check \eqref{T:eq:series}, take its Laplace transform in $s$
+and use the beta integral. Termwise integration gives
+\[
+ \frac1{p(p+1)}\,{}_2F_1(1/3,2/3;p+2;1)
+ =\frac{\Gamma(p)\Gamma(p+1)}{\Gamma(p+5/3)\Gamma(p+4/3)} .
+\]
+Gauss summation and triplication give \eqref{T:eq:lap} up to a
+constant.
+
+Let $S_n=\sum_{j=1}^n p_{j-1}/j$ and
+$T_n=\sum_{j=1}^n S_{j-1}/j$, with $S_0=T_0=0$.
+Using $\dd s=\dd z_0/(1-z_0)$ and $S_n=np_n/\kappa$,
+we obtain the coefficients of $z_0^n$ in
+$\Area_0,I\Area_0,I^2\Area_0,\e^s\Area_0$.
+After division by $p_{n-1}/n$ they are
+\begin{equation}\label{T:eq:rows}
+ 1,\qquad (n-1)/\kappa,\qquad
+ c_n=T_{n-1}/p_{n-1},\qquad 1+n(n-1)/\kappa.
+\end{equation}
+We have $c_1=0$ and
+\[
+ c_{n+1}=\frac{n^2 c_n+n(n-1)/\kappa}{n(n-1)+\kappa}.
+\]
+Let $\Delta$ be the forward difference. Two substitutions and
+then a third give, for $D_n=(3n-2)(3n-1)(3n+1)(3n+2)$,
+\begin{align*}
+ 2D_n\Delta^2 c_n&=8c_n+729n^3-162n^2-243n,\\
+ -2D_n(3n+4)(3n+5)\Delta^3 c_n
+   &=(216n+160)c_n+6561n^4+10206n^3\\
+   &\hspace{2em}{}-2511n^2-4860n-648 .
+\end{align*}
+Both right sides are positive for $n\ge1$.
+The divided differences of orders two and three at arbitrary
+distinct increasing integer nodes thus have signs $+$ and $-$.
+Indeed, inserting a missing integer between the extreme nodes
+expresses a divided difference as a convex combination of the
+two obtained by dropping one extreme node, and iteration gives
+consecutive nodes.
+
+It follows that all minors from increasing rows and the first $j$
+columns of \eqref{T:eq:rows} are strictly positive. For $j=4$ interchange
+the last two columns before using the third divided difference.
+Dividing the four power series by $z_0$, their successive Wronskians
+are positive for $0\le z_0<1$. By Cauchy--Binet each is a sum of
+these minors times positive row factors and Wronskians of increasing
+monomials. The initial rows alone give a positive constant term.
+Absolute convergence holds on compact subintervals. Dividing all
+four series by the positive first series preserves the signs, as
+does the increasing change from $z_0$ to $s$. Successive applications
+of Rolle's theorem after division by the first function and
+differentiation give the asserted zero counts.
+
+Finally $p_n=O(1/n)$ by the recurrence, so
+$\Area'(s)=O((1+s)\e^{-s})$ and $\Area(s)$ tends to a positive
+limit with error of this same order. Integration and differentiation
+of \eqref{T:eq:area} give \eqref{T:eq:growth}.
+\end{proof}
+
+\section{The derivatives of the three passages}\label{T:sec:passages}
+
+To count cycles approaching the boundary we study stationary
+points of the closing graph in \eqref{T:eq:matching} as $t\to0$.
+At fixed $t$ the base position is $h=t$. When $t$ varies with
+the field, the shifts need not be small relative to $t$ or
+$t^r$. We retain both ratios $u/t,v/t^r$ in the derivative
+formulas.
+
+\subsection{A uniform saddle estimate}
+We give the elementary passage estimate we use, including the
+parameter derivatives required for division. Write
+$\lambda=(A,\delta,u,v,w)$. In estimates with a positive unspecified
+exponent $\nu$, we may decrease $\nu$ finitely many times.
+
+\begin{lemma}\label{T:lem:passage}
+Each of $J,F,G$, denoted here by $D_0$, with ratio $p_0$, has
+\begin{equation}\label{T:eq:passage}
+ \log\frac{D_0(z)}{z^{p_0}}=c_0+R_0(z),\qquad
+ \log\frac{D_0'(z)}{p_0 z^{p_0-1}}=c_0+R_1(z).
+\end{equation}
+For any fixed finite number of derivatives, $c_0$ is smooth in
+$\lambda$ and the $R_i$ are $O(z^\nu)$ for some $\nu>0$, with
+the same bound after derivatives in $\lambda$ and $z\partial_z$.
+The constants and remainders vanish at $u=v=w=0$ and at
+$A=\delta=w-u+v=0$. The same vanishing holds for
+$\Delta_B=\widehat B-B$.
+\end{lemma}
+\begin{proof}
+Straighten the two analytic separatrices at a hyperbolic saddle.
+In the interior quadrant, after a positive time change, the
+equations have the form
+$\dot U=U,\ \dot V=V(-p_0+g(U,V))$ with $g(0,0)=0$.
+An analytic change of $V$ alone linearizes the restriction at
+$U=0$. A subsequent multiplication of $V$ by a positive analytic
+function of $U$ removes the term in the logarithmic derivative
+depending on $U$ alone, by integrating $g(U,0)/U$ with the
+appropriate sign. Thus we may assume $g=UVg_1$ with $g_1$ analytic.
+These changes are uniform for the nearby parameters.
+
+On the local passage from $V=b_0$ to $U=b_0$ put
+$U=z\e^\tau,\ V=b_0\e^{-p_0\tau+E_0(\tau)}$.
+The equation for $E_0$ has zero initial data and right hand side
+$UVg_1(U,V)$. Up to $\tau=\log(b_0/z)$ its integral is bounded by
+\[
+ C z\int_0^{\log(b_0/z)}\e^{(1-p_0)\tau}\,\dd\tau
+ \ \lesssim\ z^{\nu_0}
+\]
+for a fixed $0<\nu_0<\min(1,\inf p_0)$, first assuming $|E_0|\le1$
+and then by continuation. Differentiating the integral equation
+with respect to the parameters and $\log z$ at fixed $\tau$ gives
+the same estimate with powers of $1+|\log z|$. Indeed the linear
+coefficient in each variational equation is $O(UV)$, and the
+remaining terms are bounded by $C UV(1+\tau)^m$ by induction.
+The endpoint derivatives use the same bounds on time derivatives
+of $UVg_1$. Decreasing the exponent absorbs all the logarithms.
+The regular changes at the two sections are analytic
+diffeomorphisms fixing zero. Composing them with this local passage
+gives the first formula of \eqref{T:eq:passage}, and differentiating
+gives the second.
+
+For zero splittings \eqref{T:eq:coordinate} is the corresponding
+root of $\prod x_i^{a_i}$. For $A=\delta=w-u+v=0$ it is the
+Hamiltonian. In the first case all maps are exact powers and in
+the second case they are identities. This proves the asserted
+vanishing.
+\end{proof}
+
+\subsection{The equation for stationary points}
+For small $t>0$, $u,v\ge0$ and $A,\delta$ small, equation
+\eqref{T:eq:matching} has a unique small solution $w=w_*(t)$.
+Indeed the right side is $o(1)$ and its $w$ derivative is $o(1)$,
+uniformly as $t+u+v\to0$. For the composed term this follows from
+$|\partial_w J|\lesssim J$ and $G'(z)\lesssim G(z)/z$.
+On a fixed compact interval of sufficiently small positive $t$,
+the input section of $J$ gives a chart of
+Proposition~\ref{T:prop:compact} with base coordinate
+$s=-\log(27t)$. Both graphs solve the same closing equation,
+so local uniqueness identifies them. Outside the five sets
+in the first column of \eqref{T:eq:planes}, a stationary
+point occurs exactly at a zero of
+\begin{equation}\label{T:eq:L}
+ L=\log\frac{F'(t+u)}{G'(J(t)+v)J'(t)} ,
+\end{equation}
+evaluated at $w=w_*(t)$. Indeed, near a positive closing
+position the return to the input section of $J$ at fixed field is
+\begin{equation}\label{T:eq:return}
+ \Pi_w(t)=F_w^{-1}\bigl(w+G_w(J_w(t)+v)\bigr)-u ,
+ \qquad \Pi_w'(t)=\exp(-L)\quad\text{at closure}.
+\end{equation}
+The subscripts indicate dependence on the field parameter $w$.
+For the graph derivative, write $H_*$ for the right side
+of \eqref{T:eq:matching} and $\ell=-\log t$. Then
+\begin{equation}\label{T:eq:graphderivative}
+ \D w_*=-\frac{t G'(J(t)+v)J'(t)}{1-\partial_w H_*}
+                      \big(\exp L-1\big).
+\end{equation}
+The factor preceding $\exp L-1$ is strictly negative for every
+positive input in this range. Thus a stationary point has the
+same multiplicity as a zero of $L$, with $\sgn\D w_*=-\sgn L$.
+We write $\D$ for differentiation along the graph at fixed
+$A,\delta,u,v$, and a superscript $\circ$ for differentiation
+in $\ell$ at fixed field followed by evaluation on the graph.
+Thus $\D L=L^\circ+(\partial_w L)\D w_*$, with
+$\D L=L^\circ$ at zeros of $L$.
+
+For the rest of the boundary analysis use the notation
+\begin{equation}\label{T:eq:XY}
+ \begin{gathered}p=t+u,\quad q=t^r+v,\quad X=\log(p/t),\quad
+ Y=\log(q/t^r),\\ m=\max(p,q),\quad
+ \omega=\e^{-X}+\e^{-Y}.\end{gathered}
+\end{equation}
+In particular $\D X=1-\e^{-X}$, $\D Y=r(1-\e^{-Y})$.
+Write
+\begin{equation}\label{T:eq:E}
+ L=AX-BY+E .
+\end{equation}
+The following expression exhibits all the possibly large logarithms
+in the error. Set $j=J(t)/t^r$, $\theta=t^r/q$,
+$k=1+\theta(j-1)$, so that $qk=J(t)+v$. Use the subscripts
+$F,G,J$ for the constants and derivative remainders in
+\eqref{T:eq:passage}. Then
+\begin{align}
+ E={}&c_F-c_G-c_J+\log\frac{1+A}{r(1+\widehat B)}
+       -\Delta_B\log q-\widehat B\log k \notag\\
+     &+R_{1,F}(p)-R_{1,G}(qk)-R_{1,J}(t).
+ \label{T:eq:errdetail}
+\end{align}
+
+\begin{lemma}\label{T:lem:coarse}
+On the graph we have, with $\eta=|A|+|\delta|$,
+\begin{equation}\label{T:eq:coarse}
+ |E|\lesssim \eta m^\nu(1+|\log q|),\qquad
+ |E^\circ|\lesssim \eta m^\nu\omega^\nu .
+\end{equation}
+On bounded rectangles $0\le X,Y\le M_0$ the error as a function
+of $A,\delta,X,Y,\ell$ is $O(t^\nu)$ with any fixed finite
+number of derivatives in those variables.
+\end{lemma}
+\begin{proof}
+Write $w_0=u-v$. By the passage estimates $w_*=O(m^\nu)$.
+At fixed $t,u,v$ we have
+\begin{equation}\label{T:eq:heightderivative}
+ |\partial_A w_*|+|\partial_\delta w_*|\lesssim m^\nu .
+\end{equation}
+For the derivative of $J$ in the composition use
+$t^r(1+|\log t|)/q\lesssim 1+|\log q|$ and absorb this logarithm
+in a power of $q$. The implicit denominator is bounded away from
+zero. To integrate \eqref{T:eq:heightderivative} from
+$A=\delta=0$, where $w_*=w_0$, keep the shifts fixed.
+Choose $0<r_-\le1+\delta'\le r_+$ throughout this segment.
+Then $t^{1+\delta'}\le(t^r)^{r_-/r_+}$ for $t<1$.
+Since $p,v$ stay fixed, the intermediate maximum is at most
+$2m^{r_-/r_+}$ in terms of the final $m$. Decreasing $\nu$
+if necessary gives
+\begin{equation}\label{T:eq:heightbound}
+ |w_*-w_0|\lesssim\eta m^\nu .
+\end{equation}
+Each vanishing coefficient in Lemma~\ref{T:lem:passage} is bounded
+by a constant times
+\[
+ \eta(|u|+|v|)+|w-w_0|,
+\]
+by subtracting its value at $w=w_0$ and dividing that
+restriction in the two groups $(A,\delta)$ and $(u,v)$.
+For the remainders this estimate retains
+the factor $z^\nu$ and holds also for logarithmic input derivatives.
+It applies in particular to $j-1$ with bounded input derivatives.
+This proves the first part of \eqref{T:eq:coarse} by
+\eqref{T:eq:errdetail}. For the fixed-field derivative,
+$\log p,\log q,\theta$ have derivatives $O(\omega)$.
+For the $J$ remainder use $t^\nu\le\omega^\nu$.
+This gives the second bound of \eqref{T:eq:coarse}.
+
+Finally on the bounded rectangles substitute
+$u=t(\e^X-1)$ and $v=t^r(\e^Y-1)$. The arguments $p,q$
+are comparable to $t,t^r$, respectively. All derivatives of the
+right side of \eqref{T:eq:matching} in the indicated variables and
+$w$ are $O(t^\nu)$ by \eqref{T:eq:passage}, after absorbing logarithms.
+Implicit differentiation gives the same bounds for $w_*$.
+The constants and remainders of \eqref{T:eq:errdetail} vanish at
+zero splittings, so substitution gives the claimed derivative
+bounds for $E$.
+\end{proof}
+
+\section{Stationary points when the two logarithms are bounded}
+\label{T:sec:bounded}
+
+In this section and Section~\ref{T:sec:large} we study zeros
+of $L$ on the closing graph $w=w_*(t)$ in the joint limit
+\[
+ t\downarrow0,\qquad (A,\delta,u,v)\to0,\qquad u,v\ge0 ,
+\]
+excluding the quadruples in the first column of
+\eqref{T:eq:planes}. In differentiating along each graph we
+keep the quadruple fixed. If $X,Y$ in \eqref{T:eq:XY} stay bounded, the
+estimate of Lemma~\ref{T:lem:coarse} alone loses information near
+the reflection families. We apply Lemma~\ref{T:lem:division} to
+the derivative equation itself. Put
+\[
+ g(x)=\frac{1-\e^{-x}}x,\qquad
+ K_1(x,y)=\frac{g(x)-g(y)}{y-x}
+\]
+with the continuous values at zero and on the diagonal.
+Both functions are positive on bounded nonnegative arguments,
+and $K_1(0,0)=1/2$.
+
+\begin{lemma}\label{T:lem:small}
+For $X,Y$ bounded and at a zero of $L$ off \eqref{T:eq:planes},
+we have $\delta\ne0$, $X,Y>0$. If $X,Y$ do not both tend to
+zero, then along a subsequence with a positive limiting maximum
+$\D L/\delta>0$ eventually. When $X,Y\to0$, at a zero
+we have $\D L/\delta=(1+e_0)X\sfn$, where $e_0=o(1)$ and
+\begin{equation}\label{T:eq:Ssmall}
+ \sfn=\tfrac12 Y-A+o(Y+|A|).
+\end{equation}
+On intervals where $A>0$, $Y/A\to2$ and $X,Y\to0$ uniformly,
+there is a positive factor $\mu$ such that
+$\delta^{-1}\D(\mu L)$ changes sign at most once, from
+negative to positive, for $\delta\ne0$. Here we differentiate
+along $w=w_*(t)$ at fixed $A,\delta,u,v$.
+\end{lemma}
+
+\begin{proof}
+For the five conditions of Lemma~\ref{T:lem:division} in the
+variables $X,Y$, both $L$ and $AX-BY$ vanish. In particular,
+when $\delta=0$, $X=Y$ is equivalent to $u=v$.
+Applying Lemma~\ref{T:lem:division} to $E$ in \eqref{T:eq:E}
+with the derivative bounds on bounded rectangles in
+Lemma~\ref{T:lem:coarse} gives
+\begin{equation}\label{T:eq:normalizedL}
+ \widetilde L=\frac{L}{1+e_0}
+ = AX-BY+\delta X R,\qquad R=A e_1+Y e_2 ,
+\end{equation}
+where $e_i=O(t^\nu)$ with two derivatives, including along $\ell$
+at fixed $A,\delta,u,v$. For $\delta=0$ any zero requires $A=0$
+or $X=Y$. For $X=0$ it requires $B=0$ or $Y=0$, and for $Y=0$
+it requires $A=0$ or $X=0$. These are all identities
+\eqref{T:eq:planes}.
+
+The relation $A-B=\delta(1+B)$ and the derivatives of $X,Y$
+give the exact equation
+\begin{align}
+ \D\widetilde L+(XK_1-rg(Y))\widetilde L
+    &=\delta X \sfn,\label{T:eq:ode}\\
+ \sfn&=(1+B)Y K_1-A g(Y)\notag\\
+     &\quad{}+\D R+\bigl(g(X)+XK_1-rg(Y)\bigr)R. \label{T:eq:S}
+\end{align}
+Here $K_1=K_1(X,Y)$. In fact the terms involving $AX-BY$
+on the left reduce to
+$X\{A[g(X)-rg(Y)]+K_1(AX-BY)\}$.
+The last two terms of \eqref{T:eq:S} and their derivatives
+under $\D$ are $O(t^\nu)(|A|+Y)$, since $\D Y=O(Y)$.
+At a zero, \eqref{T:eq:normalizedL} and \eqref{T:eq:ode}
+give $\D L/\delta=(1+e_0)X\sfn$.
+
+If $Y$ has positive limit, $\sfn>0$. If $Y\to0$ but $X$ has
+positive limit, the equation $\widetilde L=0$ yields
+$|A|\lesssim|\delta|Y$ by using
+$A(X-Y)=-\delta(1+B)Y-\delta X R$. Again $\sfn>0$.
+If both tend to zero, \eqref{T:eq:S} gives \eqref{T:eq:Ssmall}.
+In the transition range $Y/A\to2$ we have
+$\D\sfn=Y/2+o(Y)>0$. If $\chi>0$ solves
+$\D\chi=(XK_1-rg(Y))\chi$, then \eqref{T:eq:ode} gives
+\[
+ \delta^{-1}\D(\chi\widetilde L)=\chi X\sfn .
+\]
+Thus $\mu=\chi/(1+e_0)$ gives the assertion, including tangency.
+\end{proof}
+
+\section{Stationary points at large logarithms}\label{T:sec:large}
+
+A large value of $X$ means that the passage at $z$ starts much closer
+to the separatrix than the backward passage at $x$. We must still
+allow $v$ to be very small, or both shifts to be large relative to
+the passage distances. We give the estimates separately because
+different reflections apply. In the joint limit specified in
+Section~\ref{T:sec:bounded} we estimate
+$E^\circ$ also away from zeros. We use $L^\circ=\D L$ at
+zeros of $L$ only to determine the sign of the first derivative.
+By $rB=A-\delta$ we have the
+fixed-field identity
+\begin{equation}\label{T:eq:fixedslope}
+ L^\circ=\delta(1-\e^{-Y})+A(\e^{-Y}-\e^{-X})+E^\circ .
+\end{equation}
+
+\subsection{One unbounded logarithm}
+We first keep the second logarithm bounded and use the symmetry
+of the passages for the reverse case.
+
+\begin{lemma}\label{T:lem:one}
+If $X\to\infty$ and $Y$ is bounded, then at zeros of $L$ we
+eventually have $\delta\ne0$, $Y>0$ and $\D L/\delta>0$.
+The analogous assertion holds with the roles reversed.
+\end{lemma}
+\begin{proof}
+In this range $p\sim u$ and $q\asymp t^r$. We claim
+\begin{equation}\label{T:eq:one}
+ |E|=o(|A|X+|\delta|Y),\qquad
+ |E^\circ|=o(|A|+|\delta|Y).
+\end{equation}
+For the contribution obtained by varying $A$ from zero use
+\eqref{T:eq:errdetail}. With $t,u,v,\delta$ fixed,
+\[
+ |\partial_A E|\lesssim m^\nu(1+\ell),\qquad
+ |\partial_A E^\circ|\lesssim m^\nu .
+\]
+Indeed $\partial_A w_*=O(m^\nu)$, and $p,q,\theta$ are fixed in
+this differentiation. Also $m^\nu(1+\ell)=o(X)$ because
+$\ell=X+|\log p|$ and the contribution of $q^\nu(1+\ell)$ tends
+to zero.
+
+At $A=0$ both errors vanish for $Y=0$ by the fourth row of
+\eqref{T:eq:planes}. Vary $Y$ from zero at fixed $t,u,\delta$.
+We detail the bound that avoids multiplying $m^\nu$ by $\ell$
+in this variation. We have $\partial_Y v=q$, $\partial_Y q=q$,
+$\partial_Y\theta=-\theta$. Write $w_*=u-v+\zeta$.
+Implicit differentiation gives
+\begin{equation}\label{T:eq:zy}
+ |\partial_Y w_*|\lesssim q^\nu,\qquad
+ |\partial_Y\zeta|\lesssim|\delta| q^\nu .
+\end{equation}
+For the first estimate the explicit dependence of a passage
+on the parameter $v$ contributes through $q\partial_v$.
+Differentiation through its input $J+v$ gives a term bounded
+by $C G(J+v)$ since $J+v\asymp q$.
+
+For the second estimate differentiate in $\delta'$ along the
+segment from $0$ to $\delta$ at fixed $t,u,Y$. Now
+$v=t^{1+\delta'}(\e^Y-1)$ and $q(\delta')=t^{1+\delta'}\e^Y$.
+In both $q\partial_v$ and the input term $qG'(J+v)$,
+differentiation in $\delta'$ costs at most powers of $1+\ell$,
+since $\partial_{\delta'}v=-\ell v$ and $\partial_{\delta'}w_*$
+stays bounded by implicit differentiation. Hence
+$|\partial_{\delta'}\partial_Y\zeta|\lesssim q(\delta')^\nu(1+\ell)^j$
+for some fixed $j$.
+With $r_\pm$ as in the proof of Lemma~\ref{T:lem:coarse},
+for any fixed $j$ and $0<\nu'<\nu r_-/r_+$ we have
+\[
+ q(\delta')^\nu(1+\ell)^j\lesssim q(\delta)^{\nu'}
+\]
+uniformly for bounded $Y$. At $\delta'=0$ we have $\zeta=0$
+for every $Y$. Integrating $\partial_{\delta'}\partial_Y\zeta$
+therefore gives \eqref{T:eq:zy} with a decreased exponent.
+
+At $A=0$ and fixed $t,u,\delta$, the chain rule for
+$\Delta_B=\widehat B-B$ on $w_*=u-v+\zeta$ gives
+\[
+ \partial_Y\Delta_B
+ =q(\partial_v-\partial_w)\Delta_B
+   +(\partial_Y\zeta)\partial_w\Delta_B
+ =O(|\delta|q^\nu).
+\]
+Indeed $(\partial_v-\partial_w)\Delta_B$ vanishes at
+$\delta=\zeta=0$, so we use \eqref{T:eq:heightbound} for the
+first term and \eqref{T:eq:zy} for the second. In particular
+$-(\partial_Y\Delta_B)\log q=O(|\delta|q^\nu|\log q|)$.
+All other terms of $\partial_Y E$ and $\partial_Y E^\circ$
+are $O(|\delta| m^\nu)$ after decreasing $\nu$. For these
+terms one uses \eqref{T:eq:zy} for parameter changes, the
+logarithmic argument derivatives in Lemma~\ref{T:lem:passage} for
+$qk$, and $j-1=O(|\delta|m^\nu)$ for the change in $\theta$.
+This proves \eqref{T:eq:one}.
+
+At a zero it follows from $rB=A-\delta$ that
+$|A|X\lesssim|\delta|Y$. If $\delta Y=0$, then $A=0$,
+which gives an excluded row. Otherwise $A=o(|\delta|Y)$.
+Now \eqref{T:eq:fixedslope} and \eqref{T:eq:one} give
+$L^\circ=\delta(1-\e^{-Y})+o(|\delta|Y)$.
+Since $Y$ is bounded and positive, $\D L/\delta>0$.
+For the reversed case interchange $x,y$ and reverse time.
+At a point of the closing graph this sends
+$(u,v,w,t,J,F,G)$ to $(v,u,-w,J(t),J^{-1},G,F)$.
+The transformed data again lie on the closing graph by uniqueness
+in \eqref{T:eq:matching}. The five families in \eqref{T:eq:planes}
+are permuted among themselves. The logarithms are interchanged
+up to $o(1)$ since $j=1+o(1)$, and the new $\delta$ is
+$-\delta/r$. For the fixed field the new log ratio is $-L$ as
+a function of the old input. The derivative of the new $\ell$
+with respect to the old one is $tJ'(t)/J(t)>0$. At a zero the
+fixed-field and graph derivatives agree in both charts. Thus the
+orientation after division by $\delta$ is unchanged. A zero with a
+vanishing shift is also excluded by the first argument in the
+reversed coordinates.
+\end{proof}
+
+\subsection{Two unbounded logarithms}
+When both logarithms grow, a cancellation of the two terms in
+\eqref{T:eq:E} may reflect the near equality $u=v$. We measure
+that equality on a logarithmic scale.
+
+\begin{lemma}\label{T:lem:both}
+At zeros of $L$ with $X,Y\to\infty$ we have $\delta\ne0$
+eventually and $\D L/\delta\to1$.
+\end{lemma}
+
+\begin{proof}
+Take $u\ge v$ by the reversal in Lemma~\ref{T:lem:one} if needed.
+For the limit of the quotient under reversal, the derivative of
+the new logarithmic coordinate with respect to the old one is
+$tJ'(t)/J(t)=r+o(1)$ and $r\to1$.
+Set
+\[
+ d_0=\log(u/v),\quad m_0=\min(X,Y),\quad
+ Z=|A|d_0+|\delta|\ell .
+\]
+Here $m\sim u$, $q\sim v$, and $|\log v|\le r\ell$. We first
+prove for some $\nu>0$ that
+\begin{align}
+ |E|&\lesssim u^\nu Z,\label{T:eq:both1}\\
+ |E^\circ|&\lesssim u^\nu \e^{-\nu m_0} Z .\label{T:eq:both2}
+\end{align}
+When $d_0\ge1$ these follow from \eqref{T:eq:coarse} since
+$|\log q|\le|\log u|+d_0$ and a factor $1+|\log u|$ is absorbed
+by decreasing the exponent of $u$.
+
+Suppose $d_0<1$. Then $q\asymp p\asymp u$.
+First take $\delta=0$ and vary $d_0$ from zero keeping $u$ fixed.
+At the starting point $E=E^\circ=0$ by \eqref{T:eq:planes}.
+For this variation \eqref{T:eq:errdetail} gives
+\begin{equation}\label{T:eq:bothd}
+ |\partial_{d_0}E|\lesssim |A|u^\nu,\qquad
+ |\partial_{d_0}E^\circ|\lesssim |A|u^\nu (t/u)^\nu .
+\end{equation}
+Indeed $\partial_{d_0}v=-v$, the logarithmic derivatives of $q$
+are bounded, and $\partial_{d_0}\theta=O(\theta)$.
+In \eqref{T:eq:matching} this yields
+$\partial_{d_0}w_*=O(u^\nu)$ with one $A$ derivative, as
+$q\asymp u$. The same holds for $E$ after absorbing $|\log q|$.
+Every term of $E^\circ$ retains a factor
+$(t/u)^\nu$ on differentiation, from $t/p,t/q$ or a positive
+power of $t$. Integration in $A$ gives \eqref{T:eq:bothd}.
+
+Next increase or decrease $\delta$ from zero to its specified value,
+at fixed $t,u,v,A$. Throughout the segment
+$t^{1+\delta'}\le\max(t,t^r)$, so that $q\asymp u$ and
+$\omega\lesssim\e^{-m_0}$ also at intermediate points. Now
+\begin{equation}\label{T:eq:bothdelta}
+ |\partial_{\delta'} E|\lesssim u^\nu(1+\ell),\qquad
+ |\partial_{\delta'} E^\circ|
+    \lesssim u^\nu\e^{-\nu m_0}(1+\ell).
+\end{equation}
+To verify these bounds, note that the input derivatives of $\log q$
+and $\theta$ in $\delta'$ are $-\ell\theta$ and
+$-\ell\theta(1-\theta)$. By \eqref{T:eq:heightderivative},
+$|\partial_{\delta'} w_*|\lesssim u^\nu$ since $m\asymp u$
+on the segment. In \eqref{T:eq:errdetail}
+the term $(\partial_{\delta'}\Delta_B)\log q$ is
+$O(u^\nu|\log u|)$ before decreasing the exponent. The fixed-field
+derivatives of $\log q,\theta$ in $\ell$ are $-r\theta$ and
+$-r\theta(1-\theta)$, respectively. Their parameter derivatives
+retain $\theta$ and cost at most $C(1+\ell)$. The remaining
+logarithmic input derivatives satisfy Lemma~\ref{T:lem:passage}.
+This proves \eqref{T:eq:bothdelta} and hence
+\eqref{T:eq:both1}--\eqref{T:eq:both2}.
+
+For $h_0(z)=\log(1+\e^z)$ the derivative is $1+O(\e^{-z})$
+at positive infinity. Since $X=h_0(\log u+\ell)$ and
+$Y=h_0(\log v+r\ell)$, the mean value theorem gives
+\begin{equation}\label{T:eq:xygap}
+ X-Y=(d_0-\delta\ell)(1+O(\e^{-m_0})).
+\end{equation}
+At a zero, $A(X-Y)+\delta(1+B)Y+E=0$.
+Since $Y\lesssim\ell$, \eqref{T:eq:both1} and \eqref{T:eq:xygap}
+give $|A|d_0\lesssim|\delta|\ell$. If $\delta=0$ this implies
+$A=0$ or $u=v$, which were excluded. Thus $Z=O(|\delta|\ell)$.
+
+If $d_0\ge\ell/2$, then $|A|=O(|\delta|)$, so
+\eqref{T:eq:coarse} and \eqref{T:eq:fixedslope} immediately give
+$L^\circ/\delta\to1$. Otherwise
+\[
+ \ell\lesssim m_0+|\log u|
+\]
+by $\ell=X+|\log p|$, $r\ell=Y+|\log q|$ and
+$|\log q|\le|\log u|+d_0$. Thus
+$\e^{-m_0}|E|+|E^\circ|=o(|\delta|)$ by
+\eqref{T:eq:both1}--\eqref{T:eq:both2}.
+In \eqref{T:eq:fixedslope} the exponential difference
+is at most $\e^{-m_0}|X-Y|$. When $m_0=Y$ use
+$|A||X-Y|\le C|\delta|Y+|E|$.
+When $m_0=X$ use the alternate form
+$L^\circ=\delta(1-\e^{-X})+rB(\e^{-Y}-\e^{-X})+E^\circ$
+and $|B||X-Y|\le C|\delta|X+|E|$.
+We again obtain $L^\circ/\delta\to1$.
+\end{proof}
+
+\section{The joint count at the triangle}\label{T:sec:joint}
+
+We first order the possible stationary points of the closing
+graph near the boundary. If some cycles have interior limits,
+we use \eqref{T:eq:growth} to compare the signs of the height
+difference and its derivative in the overlap of the two charts.
+These signs restrict how often the graph can return to the
+prescribed height as we approach the boundary.
+
+\subsection{Ordering the stationary points}
+We keep the four parameters $A,\delta,u,v$ fixed for each field.
+On each set in the first column of \eqref{T:eq:planes} the
+closing graph is constant at the indicated height. No horizontal
+line then gives isolated intersections. By \eqref{T:eq:PQW}
+the union of these sets is precisely $\{P=Q=W=0\}$.
+
+\begin{proposition}\label{T:prop:turns}
+For every sufficiently small quadruple $(A,\delta,u,v)$ with
+$u,v\ge0$ and $\max(|P|,|Q|,|W|)>0$, the function $L$ on
+the closing graph has at most two zeros counted with multiplicity
+for sufficiently small $t>0$, uniformly in the quadruple.
+If there are any, $\delta\ne0$ and $uv>0$. In order of increasing $\ell$
+two distinct zeros of $L/\delta$ are simple, the first with
+negative and the second with positive slope. A nonsimple zero is
+a strict quadratic minimum of $L/\delta$ and is the only zero.
+A zero with
+nonpositive slope for $L/\delta$ requires, along sequences tending
+to the base and $t\to0$,
+\begin{equation}\label{T:eq:negnecessary}
+ A>0,\quad X,Y\to0,\quad Y\le(2+o(1))A.
+\end{equation}
+\end{proposition}
+\begin{proof}
+The uniform statements follow by contradiction along sequences,
+using the three possible ranges of $X,Y$ in
+Lemmas~\ref{T:lem:small}, \ref{T:lem:one} and \ref{T:lem:both}.
+The estimates immediately give \eqref{T:eq:negnecessary}. A nonsimple
+zero lies in the transition range $Y/A\to2$. There $\sfn=0$
+at the zero and $\D\sfn=Y/2+o(Y)>0$ by the proof of
+Lemma~\ref{T:lem:small}. For the second derivative we
+differentiate \eqref{T:eq:ode} along the graph. Since
+$\widetilde L=\D\widetilde L=0$ at the nonsimple zero,
+we obtain $\partial_\ell^2\widetilde L/\delta=X\D\sfn>0$,
+so $L/\delta$ has a strict quadratic minimum.
+
+There cannot be a zero of nonnegative slope followed by a distinct
+one of nonpositive slope. Otherwise the second satisfies
+\eqref{T:eq:negnecessary}. Since $X,Y$ are increasing, the first has
+both arguments small as well. By \eqref{T:eq:Ssmall}, $Y/A$ tends
+to two at both zeros and uniformly between them. For the
+positive factor $\chi$ in the proof of Lemma~\ref{T:lem:small},
+\eqref{T:eq:ode} gives
+$\D(\chi\widetilde L/\delta)=\chi X\sfn$.
+Here $X>0$ and $\D\sfn>0$. At the first zero $\sfn\ge0$,
+so the derivative is strictly positive thereafter, even if
+the initial slope is zero. This excludes the second zero.
+The assertions now follow from the signs between successive
+zeros. More explicitly,
+two successive descending crossings or two successive ascending
+crossings are impossible, and on either side of a quadratic minimum
+the sign is positive. The functions are analytic for $t>0$ and
+the estimates exclude an interval of zeros.
+\end{proof}
+
+\subsection{Counting interior and boundary limits together}
+Suppose the total multiplicity reaches four along a sequence
+tending to the triangle. Select four occurrences, allowing a
+cycle to be repeated up to its multiplicity. In both the compact
+and the boundary charts, the order of contact of the graph with
+the prescribed height is the order of the return displacement.
+Indeed in the closing equation the derivative in $w$ is nonzero,
+and for each positive boundary input $F_w'$ in
+\eqref{T:eq:return} is positive. Thus the return displacement
+and matching difference differ by a nonvanishing factor.
+In the central chart division by a nonzero radius preserves
+the order. Label as in \eqref{T:eq:shifts} and pass to a
+subsequence. The constant graphs of \eqref{T:eq:planes}
+cannot give the selected isolated cycles.
+
+Let $k$ of the four have limits in $T$ and $4-k$ tend to
+$\partial T$. If $k=0$, Rolle's theorem with multiplicities
+gives at least three zeros of $\D w_*$ and hence of $L$ by
+\eqref{T:eq:graphderivative}. This contradicts
+Proposition~\ref{T:prop:turns}.
+
+\noindent\textbf{Restrictions from the interior limits.}
+For $k>0$, set
+\[
+ \Lambda=\max(|P|,|Q|,|W|).
+\]
+We have $\Lambda>0$ by the exclusion of the first column
+of \eqref{T:eq:planes}.
+The existence of an interior cycle implies
+$|w-u+v|\lesssim\Lambda$ by \eqref{T:eq:height}. Pass to a limit
+\[
+ (P,Q,W,w-u+v)/\Lambda\longrightarrow (p_1,p_2,p_3,p_0).
+\]
+On compact charts $(w_*-w)/\Lambda$ converges with derivatives to
+\begin{equation}\label{T:eq:limit}
+ \Phi(s)=-p_0+\sum_{i=1}^3 p_i C_i^0(s).
+\end{equation}
+By \eqref{T:eq:basis} the coefficients of $M,N,\e^s$ in $\Phi$ are
+$-p_1+c_{21}p_2+c_{31}p_3$, $p_2$ and $-27p_3/2$, respectively.
+Since $\max_{1\le i\le3}|p_i|=1$, Lemma~\ref{T:lem:ect} gives
+a nonconstant $\Phi$. A cluster of $j$ cycles at a regular
+position requires a zero of order at least $j$.
+At the center the same conclusion in $s$ follows from the two
+signed positions for each cycle and the double zero of $s$ in
+signed radius. Consequently
+\begin{equation}\label{T:eq:hierarchy}
+ k\le3,\qquad k\ge2\ \Longrightarrow\ (p_2,p_3)\ne(0,0),
+ \qquad k=3\ \Longrightarrow\ p_3\ne0 .
+\end{equation}
+
+\noindent\textbf{Stationary points near the boundary.}
+By \eqref{T:eq:growth} the signs of $\Phi$ and $\Phi'$ agree and
+are nonzero for sufficiently large $s$. Choose such a fixed
+position in the overlap of the compact and boundary charts,
+where $s=\ell-\log 27$ at the base. For each field in the
+sequence, compare $w_*$ with the third splitting $w$ of that
+same field. At this position $w_*-w$ and $\D w_*$ eventually have
+the same nonzero sign. By a diagonal choice we let the starting $\ell$
+tend to infinity so slowly that it stays on the interior side
+of all $4-k$ selected boundary positions.
+
+\input{figures/turns}
+
+As $\ell=-\log t$ increases towards the triangle, $w_*-w$
+initially moves away from zero. Thus $\D w_*$ must vanish
+before the first selected boundary intersection with height $w$.
+Figure~\ref{fig:turns} shows this extra stationary point after the
+starting position $\ell_0$ in the hypothetical case of three
+distinct crossings for $k=1$.
+If there are $d$ distinct selected positions with multiplicities
+$m_1,\ldots,m_d$, there is also a zero between each successive pair.
+At a repeated position the derivative has a zero of order
+at least $m_i-1$. Thus by \eqref{T:eq:graphderivative} the number of
+zeros of $L$ beyond the starting point is at least
+\[
+ 1+(d-1)+\sum_{i=1}^d(m_i-1)=4-k
+\]
+with multiplicities. Proposition~\ref{T:prop:turns} excludes
+$k=1$. For the remaining cases we compare the allowed order
+of crossings with the initial sign given by the leading term
+of \eqref{T:eq:limit} at infinity.
+
+\noindent\textbf{Case 1. The exponential term is present.}
+If $p_3\ne0$, then $\delta uv\ne0$ and $|A|=O(v)$ since
+$Q/W=A/v$. At the starting point $L/\delta>0$, because the
+dominant growth in \eqref{T:eq:limit} is $-27p_3\e^s/2$ and the
+graph derivative has sign opposite to $L$. No subsequent zero
+can satisfy \eqref{T:eq:negnecessary}, since
+$Y/v\ge 1/(t^r+v)\to\infty$ as $v,t\to0$.
+Thus no zero is possible. This excludes $k=3$ and
+part of $k=2$.
+
+\noindent\textbf{Case 2. The exponential term vanishes.}
+By \eqref{T:eq:hierarchy} we need only consider
+$k=2$, $p_3=0$, $p_2\ne0$.
+Here $Q=\delta Au\ne0$ and the dominant growth is $p_2 s^2/2$.
+Hence $L/\delta$ starts with sign $-\sgn A$.
+If $A<0$, all possible zeros have positive slope, so none can
+occur. If $A>0$, starting with a negative sign allows at most
+one zero by Proposition~\ref{T:prop:turns}. Two simple zeros
+would start with a descending crossing, and a double zero
+would have positive sign on both sides. This completes the upper bound.
+
+\subsection{Three prescribed regular levels}\label{T:sec:prescribed}
+We prove the realization assertion of Proposition~\ref{T:thm:tri}
+by an analytic family that allows the targets to vary in the
+proof of Theorem~\ref{thm:positions}. For fixed distinct regular
+levels we construct the straight line of Theorem~\ref{thm:global}
+in Section~\ref{sec:lines}.
+
+For $0<s_1<s_2<s_3<\infty$
+choose constants $q_1,q_2,q_0$ so that
+\begin{equation}\label{T:eq:interpol}
+ C_3^0(s)+q_2 C_2^0(s)+q_1 C_1^0(s)-q_0
+\end{equation}
+vanishes at these three points. By \eqref{T:eq:basis},
+$\operatorname{span}(1,C_1^0,C_2^0)=\operatorname{span}(1,M,N)$,
+so Lemma~\ref{T:lem:ect} gives existence and uniqueness. The four-function bound gives
+simplicity. We also have
+\begin{equation}\label{T:eq:skipped}
+ 0\ne f\in\operatorname{span}(1,M,\e^s)
+ \quad\Longrightarrow\quad
+ f\text{ has at most two zeros on }[0,\infty)
+\end{equation}
+counted with multiplicity. Indeed columns $1,2,4$ of
+\eqref{T:eq:rows} are polynomials of degrees zero, one and two
+with positive leading coefficients, so the same Wronskian
+argument applies. By \eqref{T:eq:basis} this excludes $q_2=0$.
+
+Take $v=\eps,\ u=\theta\eps,\ A=q_2\eps$ with
+$\theta=2$ or $1/2$, and solve
+$Au-Bv=q_1\delta uv$ for $\delta$ near $(1-\theta)q_2\eps$.
+After division by $\eps$ the derivative in $\delta$ at the origin
+is one. This gives an analytic choice with $W\ne0$ for small
+positive $\eps$. Thus $Q/W=A/v=q_2$ and $P/W=q_1$.
+Set $w=u-v+q_0 W$. The normalized graph
+$(w_*-w)/W$ converges with derivatives to \eqref{T:eq:interpol}.
+The three nearby roots are simple, hence the corresponding cycles
+are hyperbolic. The sign of
+$W$ can be reversed by switching $\theta$. At the innermost
+root this reverses the stability, since the derivative of the
+return displacement in $w$ is nonzero and has a fixed sign
+near the specified level. The choices in these coordinates determine actual
+quadratic coefficients by the inverse of the analytic chart
+\eqref{T:eq:shifts}--\eqref{T:eq:ratios}.
+
+This proves the regular realization in Proposition~\ref{T:thm:tri}.
+\qed
+
+\subsection{A polynomial family with three cycles}\label{T:sec:example}
+We can give the coefficients directly without inverting the
+coordinate change \eqref{T:eq:shifts}--\eqref{T:eq:ratios}.
+In \eqref{T:eq:normal} take
+\begin{equation}\label{T:eq:example}
+ \begin{aligned}
+ (a,b,c)&=(1+60\eps,1,1-60\eps),\\
+ (d,e,f)&=(\eps+130\eps^2,-2\eps,\eps-130\eps^2+14280\eps^3).
+ \end{aligned}
+\end{equation}
+For every sufficiently small $\eps>0$ there are three hyperbolic
+limit cycles. On the section $x=y=r$, $3/40\le r\le7/25$,
+each crosses in a different open interval between successive
+entries of the list
+\begin{equation}\label{T:eq:tests}
+ r=7/25,\quad 1/5,\quad 1/8,\quad 3/40,\qquad
+ s=-\log(27r^2(1-2r)).
+\end{equation}
+Indeed, on this interval and a small fixed neighborhood
+inside $(0,1/3)$ we have
+\[
+ \dot x-\dot y=2r(3r-1)+(3-60r)\eps+130\eps^2<0
+\]
+uniformly for small $\eps$, since the constant term is bounded
+away from zero.
+
+We compute the displacement for an analytic family in
+\eqref{T:eq:normal} through the base. The same calculation
+will apply in Section~\ref{sec:lines}. Let $P_\eps(r)$ be
+the first return for $r$ in a compact subinterval of
+$(0,1/3)$.
+Close the return arc by the segment from $P_\eps(r)$ to $r$.
+Write $\mathcal F_\eps(r)$ for the outward flux of $\mu X$ divided by the
+$\mu$-weighted area of this disk, with $\mu=\prod x_i^{b_i}$
+and $b_i=a_i-1$. By \eqref{T:eq:divergence},
+$\mathcal F_\eps=-2D+\sum b_i d_i R_i$, where $R_i$ now denotes the
+weighted mean of $1/x_i$ on the disk closed by the segment.
+Only the segment contributes to the flux. Since the motion is
+clockwise and $\dot x-\dot y<0$ there, $\mathcal F_\eps$ is
+$P_\eps(r)-r$ times a negative analytic factor.
+
+Suppose $D,\sum b_i d_i=O(\eps^3)$. The condition
+$D'(0)=0$ alone gives $\partial_\eps(P_\eps(r)-r)|_{\eps=0}=0$ at fixed $r$,
+since each $b_i d_i$ is of order at least two. The first
+variation of the field is a sum of the two integrable
+variations in Step 2 of Proposition~\ref{T:prop:compact}.
+Thus the first variation of the disk is the one used in
+\eqref{T:eq:variation}, with the level variation determined
+by $r$. The common linear term multiplies $\sum b_i d_i$.
+Consequently $\mathcal F_\eps=O(\eps^3)$ and
+\begin{equation}\label{T:eq:openflux}
+ [\eps^3]\mathcal F_\eps=[\eps^3]\left(-2D+R\sum b_i d_i+
+        C\sum b_i^2 d_i+J_0\sum b_i d_i k_i\right).
+\end{equation}
+A simple zero of this coefficient gives a hyperbolic cycle
+by the implicit function theorem applied to $\mathcal F_\eps/\eps^3$.
+
+For \eqref{T:eq:example} both order conditions hold.
+By \eqref{T:eq:openflux} and \eqref{T:eq:RCJ} we obtain
+\[
+ \begin{aligned}
+ [\eps^3]\mathcal F_\eps
+ &=-28560+15600R+7200C-120J_0\\
+ &=-120\bigl(28+40M+120N-27\e^s\bigr).
+ \end{aligned}
+\]
+
+For the sign checks here and in Section~\ref{sec:lines}
+use $\Area_0$ from \eqref{T:eq:series}. By \eqref{T:eq:rows}
+the coefficients of $(\lambda_0+\lambda_1M+\lambda_2N+
+\lambda_3\e^s)\Area_0$ in $z_0$ are
+\begin{equation}\label{T:eq:checkcoeff}
+ B_n=\frac{\lambda_0 p_{n-1}+\lambda_1 S_{n-1}+\lambda_2 T_{n-1}}n
+       +\lambda_3 S_n,\qquad n\ge1 .
+\end{equation}
+As $p_n\le1$ and $S_n,T_n\le n$, we have $|B_n|\le C_*n$
+for $C_*=\sum_{i=0}^3|\lambda_i|$. For $0\le z_0<1$,
+\begin{equation}\label{T:eq:tail}
+ \left|\sum_{n>256}B_nz_0^n\right|
+ \le C_*\,\frac{z_0^{257}(257-256z_0)}{(1-z_0)^2}.
+\end{equation}
+For $(\lambda_0,\lambda_1,\lambda_2,\lambda_3)=(28,40,120,-27)$
+we have $C_*=215$. Summing through
+$n=256$ and including \eqref{T:eq:tail} places
+$1000(28+40M+120N-27\e^s)\Area_0$ at the four positions of
+\eqref{T:eq:tests}, respectively, in
+\[
+ (37,39),\quad (-152,-150),\quad (1300,1320),\quad
+ (-11240,-11220).
+\]
+The area is positive there. The three sign changes thus give
+three distinct zeros, all simple by Lemma~\ref{T:lem:ect},
+and hence the three cycles.

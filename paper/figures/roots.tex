@@ -1,0 +1,39 @@
+By \eqref{eq:scaled}--\eqref{eq:lienard}, $xG(z)/\sqrt{\sigma}$
+is the same polynomial $P(x)=\beta x^2+\alpha x+(2-k)d$ on both
+sides. Figure~\ref{fig:roots} shows the incompatible conditions
+on its roots in the proof of \eqref{eq:joint}. In both cases
+$\beta\ne0$ and the product of the roots is
+$P(0)/\beta=BC/(\sigma\beta^2)$. If $N_-=2$, both roots must
+be negative.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper plot]
+  % Both sketches use the same scales. In mm the parabolas have equations
+  % v = .048 ((u-a)^2 - 121), with a=16 and a=3.
+  \begin{scope}
+    \node at (7,22) {$N_+=2\ \Longrightarrow\ BC>0$};
+    \draw[axis] (-23,0) -- (38,0) node[right] {$x$};
+    \draw[axis] (0,-10) -- (0,16.5);
+    \node[below left] at (0,0) {$0$};
+    \draw[blue curve] (-5,15.36) .. controls (9,-12.864) and (23,-12.864) .. (37,15.36);
+    \node[open mark=PlotBlue] at (5,0) {};
+    \node[open mark=PlotBlue] at (27,0) {};
+    \node[solid mark=PlotRust] at (0,6.48) {};
+    \node[PlotRust,left] at (-1,6.48) {$P(0)/\beta>0$};
+  \end{scope}
+  \begin{scope}[shift={(80,0)}]
+    \node at (0,22) {$N_->0,\ N_+>0\ \Longrightarrow\ BC<0$};
+    \draw[axis] (-28,0) -- (28,0) node[right] {$x$};
+    \draw[axis] (0,-10) -- (0,16.5);
+    \node[above left] at (0,0) {$0$};
+    \draw[blue curve] (-18,15.36) .. controls (-4,-12.864) and (10,-12.864) .. (24,15.36);
+    \node[open mark=PlotBlue] at (-8,0) {};
+    \node[open mark=PlotBlue] at (14,0) {};
+    \node[solid mark=PlotRust] at (0,-5.376) {};
+    \node[PlotRust,left] at (-3,-9.5) {$P(0)/\beta<0$};
+  \end{scope}
+\end{tikzpicture}
+\caption{Necessary root signs for $c_0\le0$, illustrated on graphs of $P/\beta$.}
+\label{fig:roots}
+\end{figure}

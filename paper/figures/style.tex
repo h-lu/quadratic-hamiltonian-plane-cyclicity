@@ -1,0 +1,17 @@
+\usetikzlibrary{arrows.meta}
+\definecolor{PlotBlue}{HTML}{007698}
+\definecolor{PlotRust}{HTML}{BD4B19}
+\definecolor{PlotInk}{HTML}{465663}
+\tikzset{
+  paper plot/.style={x=1mm,y=1mm,font=\small,line join=round,line cap=round,
+                     >={Stealth[length=1.65mm,width=1.18mm]}},
+  axis/.style={draw=PlotInk,line width=.48pt,->},
+  tick/.style={draw=PlotInk,line width=.48pt},
+  guide/.style={draw=PlotInk!75,line width=.44pt,dash pattern=on 2pt off 2pt},
+  blue curve/.style={draw=PlotBlue,line width=1.05pt},
+  rust curve/.style={draw=PlotRust,line width=1.05pt},
+  solid mark/.style={circle,inner sep=0pt,minimum size=1.7mm,fill=#1},
+  open mark/.style={circle,inner sep=0pt,minimum size=1.85mm,
+                    fill=white,draw=#1,line width=.85pt}
+}
+\input{figures/paths}

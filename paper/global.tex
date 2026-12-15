@@ -1,0 +1,493 @@
+\documentclass[11pt,reqno,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\ifdefined\PlaneBoundOnly
+\usepackage{geometry,etoolbox}
+\emergencystretch=2em
+\fi
+\usepackage{amsmath,amssymb,mathtools,xcolor}
+\usepackage{tikz}
+\input{figures/style}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\e}{\mathrm e}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\QQ}{\mathcal Q}
+\newcommand{\Dop}{\mathcal D}
+\newcommand{\del}{\partial}
+\newcommand{\wt}{\widetilde}
+\newcommand{\wh}{\widehat}
+\newcommand{\sfn}{\mathcal S}
+\newcommand{\Area}{\mathcal A}
+\newcommand{\D}{\partial_\ell}
+\newcommand{\Lap}{\mathcal L}
+\newtheorem{definition}[theorem]{Definition}
+\ifdefined\PlaneBoundOnly
+\title[Plane cyclicity and simultaneous limits]{The sharp plane bound and simultaneous limits near quadratic Hamiltonian fields with a center}
+\fi
+\ifdefined\PlaneBoundOnly
+\author{Haibo Lu}
+\hypersetup{pdfauthor={Haibo Lu}}
+\newcommand{\manuscriptdate}{14 December 2026}
+\makeatletter
+\apptocmd{\@setauthors}{%
+  {\centering\small
+    Shanghai Institute of Technology, Shanghai, China\par
+    \href{mailto:luhaibo1985@gmail.com}{\texttt{luhaibo1985@gmail.com}}\par
+    \smallskip
+    \manuscriptdate\par}%
+}{\relax}{\PackageError{manuscript}{Cannot add title-page author information}{}}
+\makeatother
+\fi
+\date{}
+\begin{document}
+\begin{abstract}
+Fix a real planar Hamiltonian field of degree two with a center.
+For each sufficiently close real field of degree at most two,
+we prove a sharp bound on the total multiplicity of its limit
+cycles in the plane. The bound is three if a Hamiltonian level
+contains a triangle and two otherwise. Given that many distinct
+regular ovals, we attain the bound along one straight line in
+coefficient space with hyperbolic cycles tending to those ovals.
+We classify simultaneous limits, including separatrix loops,
+a multiple equilibrium and escape to
+\ifdefined\PlaneBoundOnly
+infinity. At a nontriangular base any two individually possible
+limits can occur together. At a triangle we may prescribe any
+three among the center, regular ovals and the full outer boundary.
+Repetitions are allowed. One smooth curve of fields realizes each
+list by distinct hyperbolic cycles. Stabilities alternate in one
+nest and are opposite in two nests. Either assignment occurs.
+\fi
+\end{abstract}
+\maketitle
+
+\section{Plane cyclicity and limiting positions}
+
+Let $H$ be a real polynomial of degree three in two variables
+and suppose $X_H=(H_y,-H_x)$ has a center. How many limit cycles
+can coexist in the whole plane for a single nearby quadratic
+field? Can we attain this number with hyperbolic cycles, and
+which limits can we prescribe for them simultaneously?
+
+We work in the space $\mathcal Q=\R^{12}$ of real vector fields
+of degree at most two. A limit cycle is an isolated periodic
+orbit. Its multiplicity is the order of vanishing of the first
+return displacement on a transversal. Let $N(X)$ be the sum
+of these multiplicities over all limit cycles of $X$ in the
+affine plane. The plane cyclicity of $X_H$ is
+\[
+ Z(X_H)=\inf_{\mathcal U\ni X_H}\ \sup_{X\in\mathcal U}N(X),
+\]
+where $\mathcal U$ ranges over open coefficient neighborhoods
+of $X_H$. The neighborhood may depend on the base, and all
+coefficients may vary. The count includes cycles that leave every
+fixed disk as the coefficients approach those of $X_H$.
+
+The hypothesis on the degree means that the homogeneous cubic
+part $H_3$ is nonzero. The linear center requires a different
+analysis. Indeed dilation takes $Jw+\epsilon Q(w)$ to $Jw+Q(w)$
+for every $\epsilon>0$, where $J(x,y)=(-y,x)$ and $Q$ is an
+arbitrary homogeneous quadratic field. At a linear base even
+non-Hamiltonian fields can thus occur in the limit after rescaling.
+
+We call the base \emph{triangular} if some real level of $H$
+contains a \emph{triangle}, that is, three real nonconcurrent
+lines forming the sides of a bounded triangle. An affine
+change then takes the level to $xy(1-x-y)=0$.
+
+\begin{theorem}\label{thm:global}
+For every such $H$,
+\[
+ Z(X_H)=
+ \begin{cases}
+ 3&\text{if a real level contains a triangle},\\
+ 2&\text{otherwise}.
+ \end{cases}
+\]
+Both bounds are attained by distinct hyperbolic cycles on
+straight lines $X_H+tY$, for all sufficiently small $t>0$.
+Their limits may be any distinct regular ovals of the base,
+including ovals in different annuli when available. Near a triangular
+base three distinct cycles are nested with alternating stability.
+Near any other base two distinct cycles have opposite stability.
+\end{theorem}
+
+\subsection{Simultaneous limits}\label{sec:simultaneous}
+In Theorem~\ref{thm:global} we first choose the pair or triple
+of distinct regular ovals and then a direction $Y$ common to
+all of them. We now allow the limits to coincide or to lie
+outside the open period annuli.
+For example, two distinct hyperbolic cycles may approach the
+same oval. The oval then occurs twice in the list of limits,
+although each cycle contributes just one to $N(X)$. A \emph{nest}
+consists of the cycles surrounding the same equilibrium.
+
+For a center $C$ with maximal open period annulus $\mathcal A$,
+we call $C$, any specified oval in $\mathcal A$, or the full
+outer boundary $\partial(\mathcal A\cup\{C\})$ a \emph{finite level}.
+We use Hausdorff distance for compact sets and identify a point
+with its singleton. In particular, when the boundary contains
+a multiple equilibrium, as in Section~\ref{sec:multipleline},
+convergence to the whole boundary and convergence to that point
+give different limiting positions.
+
+A sequence of cycles $\Gamma_j$
+\emph{escapes} if $\max_{\Gamma_j}\|(x,y)\|\to\infty$.
+It escapes \emph{uniformly} if the minimum tends to infinity
+as well.
+
+When $H_3$ has a double linear factor, an escaping cycle may
+still meet a bounded set. To describe its position we use two
+scales. Fix base coordinates and their analytic continuation
+to nearby fields as in Section~\ref{sec:normalform}, so that
+\[
+ \dot x=k(xy+d),\qquad
+ \dot y=\rho+bx+cx^2+(\alpha+\beta x)y-y^2 .
+\]
+At the base $k=2$, $\alpha=\beta=0$ and
+$(\rho,b,c,d)=(\rho_0,b_0,0,d_0)$ with $b_0,\rho_0>0$.
+An escaping cycle eventually lies in $x>0$ with $c<0$.
+For all escaping cycles of one field we use the same scale
+$\sigma=-c$, $q=\sigma x$, $Y=\sqrt{\sigma}\,y$. The possible
+limits in these coordinates are the center $(b_0,0)$, any oval
+\[
+ qY^2-b_0q^2/2+q^3/3=h,\qquad q>0,\qquad -b_0^3/6<h<0,
+\]
+or the outer curve $Y^2=b_0q/2-q^2/3$, $0\le q\le3b_0/2$.
+
+Cycles with the same scaled outer limit can have different
+finite accumulation sets. For each occurrence of the outer
+curve we therefore also prescribe
+$u=\lim\min_\Gamma x\in[u_*,+\infty]$, taking the minimum
+before rescaling in the fixed choice of normalized coordinates.
+We take the scaled limit and $u$ along the same subsequence.
+The finite accumulation set consists of all finite limits of
+points on these cycles along further subsequences, in the
+normalized coordinates $(x,y)$ before rescaling.
+Here $u_*=0$ if $d_0=0$. Otherwise $u_*$ is the unique
+positive solution of $\rho_0+b_0u_*-d_0^2/u_*^2=0$.
+Escape is uniform except for the outer curve with finite $u$.
+In that case $u$ determines the finite accumulation set
+described in Proposition~\ref{prop:double}.
+
+For arbitrary perturbations we classify limits along
+subsequences. Conversely, we construct one smooth curve
+of fields for each prescribed pair or triple of limits.
+
+\begin{theorem}\label{thm:positions}
+Every sequence of limit cycles as the fields tend to $X_H$ has
+a subsequence of one of the following types.
+\begin{enumerate}
+\item Convergence to a finite level.
+\item Convergence to a multiple affine critical point distinct
+from the center, when present.
+\item Escape, possible precisely when $H_3$ has a repeated
+linear factor. For a triple factor all escape is uniform.
+For a double factor the list of possible scaled levels and
+finite accumulation sets is given in
+Proposition~\ref{prop:double}.
+\end{enumerate}
+At a nontriangular base any two available positions can be
+prescribed simultaneously, including the finer choices in
+Proposition~\ref{prop:double}. At a triangular base any three
+finite levels can be prescribed simultaneously. Repetitions
+are allowed. The cycles are distinct and hyperbolic for every
+sufficiently small positive parameter on one $C^\infty$ curve
+of fields through the base. Either choice of alternating
+stability in a nest or opposite stability in two nests is possible.
+\end{theorem}
+
+\ifdefined\PlaneBoundOnly
+For example, Theorem~\ref{thm:positions} allows two cycles
+to approach the same finite two-saddle loop along one smooth
+arc. We first choose a polynomial family $H_t$ with two distinct
+ovals tending to the loop (Section~\ref{sec:prepare}). The
+increment from $X_{H_t}$ to the field carrying both cycles in
+the proof of Theorem~\ref{thm:positions} is flat at $t=0$.
+\fi
+
+\input{figures/levels}
+
+\subsection{Comparison with known bounds}
+Two earlier results give a plane bound of two for distinct
+limit cycles throughout a neighborhood in the full space of
+quadratic fields.
+Gavrilov \cite[Theorem 1 and \S6]{Gav01} assumes four distinct
+affine critical values over $\mathbb C$. Gavrilov and Iliev
+\cite[Theorem 2]{GI00} treat the reversible Hamiltonians
+$H=(x^2+y^2)/2-x^3/3+a x y^2$, $-1/2<a<0$.
+Neither theorem statement specifies weights by return order.
+Gavrilov counts both intersections with the centroid curve
+(including its endpoints) and interior zeros with multiplicity
+\cite[Theorem 5.3 and \S6]{Gav01}.
+We estimate return orders directly in the proof of
+Theorem~\ref{thm:global}.
+
+Work on period annuli includes elliptic segments
+(Chow, Li and Yi \cite{CLY}), hyperbolic segments
+(Zhao and Zhu \cite{ZZ}) and a non-Morse critical point
+(Zhao, Liang and Lu \cite{ZLL}). Li and Llibre \cite{LL}
+gave a unified treatment of reversible Hamiltonian period annuli.
+
+For a monodromic loop joining two nondegenerate saddles of $X_H$
+by two heteroclinic connections, Gavrilov and Iliev
+\cite[Theorems 1 and 3]{GI15} give an upper bound of three
+distinct cycles under arbitrary quadratic perturbations, first
+near the loop and then for the closed period annulus it bounds.
+Their plane bound of three \cite[Theorem 5]{GI15} assumes four
+distinct affine critical points over $\mathbb C$ and only three
+critical values. They conjecture that the optimal bound in
+each theorem is two \cite[\S5]{GI15}.
+
+In the three-value case with a center, Theorem~\ref{thm:global}
+gives a plane bound of two with multiplicity. A two-saddle
+loop can also occur with just three finite
+critical points, as for a line and a parabola. A second nest
+can then appear far from the loop. In
+Sections~\ref{sec:flat}--\ref{sec:apply} we compare weighted
+travel times on two branches from a common minimum. We use this
+comparison for finite two-saddle loops, a degenerate homoclinic
+boundary and distant wells after rescaling. When nests are
+possible on both sides of a separating line, the sign condition
+for two cycles on one side excludes a cycle on the other
+by \eqref{eq:joint}, as illustrated in Figure~\ref{fig:roots}.
+
+In \cite[p.~110]{Iliev98} Iliev recalls his result
+\cite{Iliev} that the open period annulus of the Hamiltonian
+triangle has cyclicity three. After division by the disk area,
+the four terms of his third-order Melnikov integral
+\cite[pp.~114--115, Theorem 3(viii)]{Iliev98} give the same
+function space as our interior expansion
+(Section~\ref{T:sec:inside}). Xiong, Han and Xiao
+\cite[abstract]{XHX} obtain at least three limit cycles from
+the triangle itself. A first variation on regular ovals can
+miss cycles at broken connections \cite[Appendix A]{GI15}.
+We use the uniform division in \eqref{T:eq:divide} near the
+families of centers to count interior and boundary limits
+together in Section~\ref{T:sec:joint}. Proposition~\ref{prop:lines}
+realizes any three distinct regular levels on one straight line.
+
+Gavrilov and Iliev \cite[\S\S1--4]{GI02} study a focus $\zeta$
+receding to infinity, starting with analytic one-parameter
+perturbations. Their conditions are \textup{(H1)}
+$\epsilon|\zeta|\to r_0>0$ and \textup{(H2)} $-\Delta\to\infty$
+as $\epsilon\downarrow0$, where $\sqrt{-\Delta}$ is the magnitude
+of the imaginary part of either eigenvalue at $\zeta$.
+For the Bogdanov--Takens Hamiltonian (a triple factor of $H_3$),
+they give a joint bound of two distinct cycles around the finite
+and distant foci under \textup{(H1)} and \textup{(H2)}
+\cite[Theorem 4.1 and Remark 4.1]{GI02}. They also construct a
+perturbation with both cycles coming from infinity, using the
+fractional powers allowed in \cite[Remark 3.2]{GI02}.
+
+Uniform escape, discussed at the start of \cite[\S4]{GI02},
+is an explicit restriction in \cite[Theorem 4.4]{GI02}.
+For the Lotka--Volterra center \textup{(I)} and the Hamiltonian
+center with two saddles \textup{(II)} ($C_0\ne-1$), at most
+two uniformly escaping cycles surround a distant focus
+satisfying \textup{(H1)}. In
+\cite[Definition 3.1]{GI02} the ratio of maximum to minimum
+distance from the origin must stay bounded. Here uniform
+escape requires only that the minimum tend to infinity.
+Sections~\ref{sec:apply} and \ref{sec:bt} count cycles with
+multiplicity along arbitrary coefficient sequences, including
+cycles returning to a bounded set at a double direction
+(see Figure~\ref{fig:escape}).
+Cases~3 and~4 of Section~\ref{sec:prepare} illustrate the
+distance and frequency restrictions, respectively.
+
+For quadratic fields Zegeling \cite[Theorem 1.2]{Zeg}
+shows that if two nests are occupied, at least one contains
+only one distinct limit cycle.
+For the plane bound we must also control the number in a
+single nest and decide when a second nest is excluded.
+
+\subsection{From the geometry of the levels to the plane count}
+To bound $N(X)$ we follow a finite list of cycles along a
+sequence of fields tending to $X_H$, repeating a cycle at most
+up to its multiplicity. On a common subsequence we compare
+the restrictions that their limits impose on the coefficients
+of the same field.
+
+\noindent\textbf{A simple real factor of $H_3$.}
+In coordinates depending on the nearby field, the line $x=0$
+is invariant or crossed in only one direction. With three
+distinct real factors there is only one possible nest. If the three
+saddle values are distinct, the limiting normalized divergence
+is affine. Its mean over a disk equals its value at the centroid.
+We count intersections of the centroid curve with the zero line
+and, at a boundary intersection, test whether the line also
+passes through the saddle. If exactly two saddles share a value,
+the centroids are collinear and we use two moments in transformed
+coordinates. Equal values at all three saddles give the triangle
+treated below.
+
+If the other two factors are conjugate or coincide, there may
+be two nests at different scales. In the Li\'enard equations
+on the two sides of the line, the sign changes of the velocity
+coefficient are those of a single quadratic polynomial divided
+by $x$. Two cycles on one side require two roots on that side.
+A cycle on each side requires roots of opposite signs. To prove
+the first restriction we compare disk averages and, at a
+degenerating boundary, weighted travel times along both
+branches of the perturbed orbit.
+
+\noindent\textbf{A triple factor of $H_3$.}
+To compare the finite and distant nests we use a reciprocal
+coordinate and the slope $y/x$. In Section~\ref{sec:bt} we obtain
+$s'=\exp(y)-\mathcal F(s)$, $y'=-\mathcal G(s)$ in the rescaled
+slope $s$ and a logarithmic coordinate $y$. The quotient
+$\mathcal F'/\mathcal G$ is rational. When both nests are
+occupied, the coefficient restrictions from the distant cycle
+exclude a second finite cycle. In turn the finite cycle implies
+that the derivative of the quotient has the same strict sign
+on the two parts of the distant cycle's projection separated
+by $s=1$. This gives uniqueness in the distant nest.
+
+\noindent\textbf{A triangular level.}
+All cycles belong to one nest. We choose two adjacent sides
+so that the separatrix shifts away from
+their common vertex are nonnegative. With these shifts and two
+saddle ratios fixed, we solve the closing equation for the shift
+on the third side as a function of position on a transversal.
+For one field we count isolated intersections of these local
+graphs with the same horizontal line.
+
+Near the center each cycle gives two positions in signed radius,
+and radius zero represents no cycle. Near the boundary every
+nonconstant graph has at most two stationary points counted
+with multiplicity. We use three reflection symmetries to control
+cancellation among the leading powers of the three saddle passages.
+In the interior the same symmetries give a uniform expansion in
+four functions obtained from the area of a Hamiltonian disk.
+Their growth toward the boundary restricts the number and
+order of stationary points when some cycles have interior
+limits (see Figure~\ref{fig:turns}).
+
+\medskip\noindent\textbf{Organization.}
+Section~\ref{sec:reduction} separates the cases by the factors
+of $H_3$. Sections~\ref{sec:flux} and \ref{sec:moments} give
+the count on an ordinary disk. Sections~\ref{sec:cusp} and
+\ref{sec:flat} treat a shrinking well and a degenerating
+boundary. We combine these estimates in Section~\ref{sec:apply},
+including the case of escape at a double factor. Section~\ref{sec:bt} treats a triple factor.
+For a triangle we derive the interior and boundary equations
+in Sections~\ref{T:sec:normal}--\ref{T:sec:large} and combine
+their zero counts in Section~\ref{T:sec:joint}, where we also
+give an explicit polynomial family.
+Section~\ref{sec:realize} proves attainment on straight lines
+for distinct regular ovals, then uses moving ovals to realize
+the lists in Theorem~\ref{thm:positions} on smooth curves.
+
+\medskip\noindent\textbf{Conventions and notation.}
+We allow affine changes and constant nonzero rescalings of time.
+Time reversal exchanges attracting and repelling cycles. We often
+argue along arbitrary sequences of fields converging to the base,
+taking subsequences without changing notation. All counts include
+multiplicities unless distinct cycles are specified. We write
+$f\lesssim g$ for $|f|\le Cg$ uniformly in the indicated range
+and $f\asymp g$ for two opposite bounds on nonnegative quantities.
+Parameters in the different normal forms are local to their
+respective analyses.
+
+\input{proof/reduction}
+\input{proof/ordinary}
+\input{proof/degenerate}
+\input{proof/application}
+\input{proof/triple}
+\input{proof/triangle}
+\input{proof/realization}
+
+\ifdefined\PlaneBoundOnly
+\section*{Declaration of AI use}
+The author used OpenAI Codex (GPT-6.3 Astra) to assist with developing
+and drafting mathematical arguments, editing the manuscript, and
+checking proofs and symbolic calculations. The author takes full
+responsibility for the mathematical claims and the final text.
+\fi
+
+\begin{thebibliography}{99}
+\bibitem{CLY} S.-N. Chow, C. Li and Y. Yi,
+\href{https://doi.org/10.1017/S0143385702000184}{The cyclicity of
+period annuli of degenerate quadratic Hamiltonian systems with
+elliptic segment loops}, Ergodic Theory Dynam. Systems
+\textbf{22} (2002), 349--374.
+\bibitem{Gav01} L. Gavrilov,
+\href{https://doi.org/10.1007/s002220000112}{The infinitesimal
+16th Hilbert problem in the quadratic case},
+Invent. Math. \textbf{143} (2001), 449--497.
+\bibitem{GI00} L. Gavrilov and I. D. Iliev,
+\href{https://doi.org/10.1017/S0143385700000936}{Second-order
+analysis in polynomially perturbed reversible quadratic Hamiltonian systems},
+Ergodic Theory Dynam. Systems \textbf{20} (2000), 1671--1686.
+\bibitem{GI02} L. Gavrilov and I. D. Iliev,
+\href{https://doi.org/10.4153/CJM-2002-038-6}{Bifurcations of limit
+cycles from infinity in quadratic systems},
+Canad. J. Math. \textbf{54} (2002), 1038--1064.
+\bibitem{GI15} L. Gavrilov and I. D. Iliev,
+\href{https://doi.org/10.1016/j.anihpc.2013.12.001}{Perturbations
+of quadratic Hamiltonian two-saddle cycles},
+Ann. Inst. H. Poincar\'e Anal. Non Lin\'eaire \textbf{32}
+(2015), 307--324.
+\bibitem{HI94} E. Horozov and I. D. Iliev,
+\href{https://doi.org/10.1112/plms/s3-69.1.198}{On the number of
+limit cycles in perturbations of quadratic Hamiltonian systems},
+Proc. London Math. Soc. (3) \textbf{69} (1994), 198--224.
+\bibitem{Iliev} I. D. Iliev,
+\href{https://doi.org/10.1006/jdeq.1996.0097}{The cyclicity of the
+period annulus of the quadratic Hamiltonian triangle},
+J. Differential Equations \textbf{128} (1996), 309--326.
+\bibitem{Iliev98} I. D. Iliev,
+\href{https://doi.org/10.1016/S0007-4497(98)80080-8}{Perturbations
+of quadratic centers}, Bull. Sci. Math. \textbf{122} (1998), 107--161.
+\bibitem{LL} C. Li and J. Llibre,
+\href{https://doi.org/10.1007/s10884-004-2781-y}{A unified study on
+the cyclicity of period annulus of the reversible quadratic
+Hamiltonian systems}, J. Dynam. Differential Equations
+\textbf{16} (2004), 271--295.
+\bibitem{XHX} Y. Xiong, M. Han and D. Xiao,
+\href{https://doi.org/10.1016/j.jde.2021.01.016}{The maximal
+number of limit cycles bifurcating from a Hamiltonian triangle
+in quadratic systems}, J. Differential Equations \textbf{280}
+(2021), 139--178.
+\bibitem{Zeg} A. Zegeling,
+\href{https://doi.org/10.1515/anona-2024-0012}{Nests of limit
+cycles in quadratic systems}, Adv. Nonlinear Anal. \textbf{13}
+(2024), 20240012.
+\bibitem{Zeg93} A. Zegeling,
+\href{https://www.math.bas.bg/serdica/1993/1993-071-079.pdf}{Equivariant
+unfoldings in the case of symmetry of order 4},
+Serdica \textbf{19} (1993), 71--79.
+\bibitem{Zhang} Z. Zhang,
+\href{https://doi.org/10.1080/00036818608839631}{Proof of the
+uniqueness theorem of limit cycles of generalized Li\'enard equations},
+Appl. Anal. \textbf{23} (1986), 63--76.
+\bibitem{ZLL} Y. Zhao, Z. Liang and G. Lu,
+\href{https://doi.org/10.1006/jdeq.1999.3704}{The cyclicity of
+the period annulus of the quadratic Hamiltonian systems with
+non-Morsean point}, J. Differential Equations \textbf{162}
+(2000), 199--223.
+\bibitem{ZZ} Y. Zhao and S. Zhu,
+\href{https://doi.org/10.1016/S0007-4497(00)01069-1}{Perturbations
+of the non-generic quadratic Hamiltonian vector fields with
+hyperbolic segment}, Bull. Sci. Math. \textbf{125} (2001), 109--138.
+\end{thebibliography}
+\end{document}

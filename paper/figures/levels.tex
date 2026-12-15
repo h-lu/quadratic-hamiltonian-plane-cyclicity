@@ -1,0 +1,69 @@
+Take $H=xyz$ in barycentric coordinates on the open triangle
+$T$. In Figure~\ref{fig:levels}, $C$ is the center and $O$ is
+the oval $H=1/54$ in $T$. For $0<t\le1$ the right panel shows
+three regular levels of the fixed Hamiltonian with energies
+\[
+ 27h_1(t)=t/6,\qquad 27h_2(t)=1/2-t/6,\qquad
+ 27h_3(t)=1/2+t/3 .
+\]
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper plot]
+  % The affine plane x+y+z=1, in barycentric coordinates.
+  \begin{scope}[shift={(0,13)},x=26mm,y=26mm]
+    \coordinate (X) at (.8660254,-.5);
+    \coordinate (Y) at (0,1);
+    \coordinate (Z) at (-.8660254,-.5);
+    \draw[rust curve] (Z) -- (Y) -- (X) -- cycle;
+    \draw[blue curve] \TriangleOval;
+    \foreach \p in {X,Y,Z}
+      \node[fill=PlotRust,inner sep=0pt,minimum size=1.55mm] at (\p) {};
+    \node[solid mark=black] at (0,0) {};
+    \node[right] at (.025,0) {$C$};
+    \node[PlotBlue] at (0,.648) {$O$};
+    \node[PlotRust,left] at (-.48,.25) {$\partial T$};
+    \node[below] at (X) {$x=1$};
+    \node[above] at (Y) {$y=1$};
+    \node[below] at (Z) {$z=1$};
+  \end{scope}
+  % Energies 27h at the interpolation weight t, 0 <= t <= 1.
+  \begin{scope}[shift={(49,0)}]
+    \draw[axis] (-1,0) -- (59,0) node[right] {$t$};
+    \draw[axis] (0,-1) -- (0,40) node[above] {$27h$};
+    \draw[guide] (0,36) -- (51,36);
+    \draw[guide] (0,18) -- (51,18);
+    \draw[guide] (30.6,0) -- (30.6,36);
+    \draw[tick] (0,36) -- (-1,36);
+    \node at (-13,36) {$C$};
+    \node[PlotBlue] at (-13,18) {$O$};
+    \node[PlotRust] at (-13,0) {$\partial T$};
+    \node[left] at (-1,36) {$1$};
+    \node[left,PlotBlue] at (-1,18) {$1/2$};
+    \node[left,PlotRust] at (-1,0) {$0$};
+    \draw[tick] (30.6,0) -- (30.6,-.9) node[below] {$t_0$};
+    \draw[tick] (51,0) -- (51,-.9) node[below] {$1$};
+    \draw[blue curve] (51,30) -- (0,18) -- (51,12);
+    \draw[rust curve] (0,0) -- (51,6);
+    \node[open mark=PlotRust] at (0,0) {};
+    \node[open mark=PlotBlue] at (0,18) {};
+    \node[solid mark=PlotRust] at (30.6,3.6) {};
+    \node[solid mark=PlotBlue] at (30.6,14.4) {};
+    \node[solid mark=PlotBlue] at (30.6,25.2) {};
+    \node[right,PlotBlue] at (51,30) {$5/6$};
+    \node[right,PlotBlue] at (51,12) {$1/3$};
+    \node[right,PlotRust] at (51,6) {$1/6$};
+  \end{scope}
+\end{tikzpicture}
+\caption{Three Hamiltonian ovals approaching two distinct limits.}
+\label{fig:levels}
+\end{figure}
+
+The vertical line at $t_0$ selects all three ovals at once.
+As $t\downarrow0$, the oval $H=h_1(t)$ tends to the whole boundary
+$\partial T$ and the other two tend to $O$.
+
+The construction in Section~\ref{sec:smootharc} gives one smooth
+arc $t\mapsto X_t$ realizing $(\partial T,O,O)$. For every
+sufficiently small $t>0$, $X_t$ has three distinct hyperbolic cycles,
+each within Hausdorff distance $t$ of the corresponding oval.

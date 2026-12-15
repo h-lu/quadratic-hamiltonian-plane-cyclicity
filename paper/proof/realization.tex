@@ -1,0 +1,329 @@
+\section{Attaining the bound and prescribing simultaneous limits}\label{sec:realize}
+
+For Theorem~\ref{thm:global} we find one perturbation direction
+for the prescribed distinct regular ovals of the original
+Hamiltonian. For Theorem~\ref{thm:positions} we let the ovals
+and possibly the Hamiltonian vary. The ovals remain distinct
+even when their limits coincide, and one further perturbation
+gives cycles near all of them.
+
+\subsection{Interpolation at two ovals}
+Write $C(h)$ for the centroid of the disk bounded by a regular
+oval, with energy increasing from the center. The following
+two classes suffice for the Hamiltonians prepared in
+Section~\ref{sec:prepare}. We treat the remaining original
+bases in Section~\ref{sec:lines}.
+
+\begin{lemma}\label{lem:interpolate}
+Suppose either that $H_3$ has three distinct real factors and
+the four critical values are distinct, or that $H$ has
+form \eqref{eq:H} with $c_0<0$ and $d_0\ne0$.
+For any two distinct regular ovals, possibly in different annuli,
+the two centroids are distinct and the line through them is
+transverse to both centroid curves. A quadratic perturbation
+in a single direction gives two hyperbolic cycles tending to
+the specified ovals.
+\end{lemma}
+\begin{proof}
+In the first case there is just one annulus.
+By Corollary~\ref{cor:generic} every line intersects the
+parametrized centroid curve at most twice with multiplicities.
+In particular the two centroids cannot coincide, since a line
+through the common point annihilating the derivative at one
+position would give at least three intersections. A secant
+at distinct centroids must likewise be transverse at each.
+
+In the second case the centroid on side $s$ has coordinates
+\begin{equation}\label{eq:centroid}
+ (s\xi,-s d_0\eta)
+\end{equation}
+in the notation of Lemma~\ref{lem:rational}. The midpoint
+and Jacobian calculation in the proof of
+Corollary~\ref{cor:generic} uses only \eqref{eq:H} at scale one.
+On one side strict curvature and $\xi'<0$ give the result.
+Between sides the secant has slope
+$-d_0(\eta_++\eta_-)/(\xi_++\xi_-)$, of sign opposite
+to the slopes $-d_0\eta'/\xi'$ of both tangents.
+
+Write the line as $a+bx+cy=0$ and put
+\begin{equation}\label{eq:perturb}
+ Y=(ax+bx^2/2+cxy,0),\qquad X=X_H+\eps Y .
+\end{equation}
+At either oval the first variation in a flux coordinate is,
+up to orientation, the disk area times $a+bC_x(h)+cC_y(h)$
+by the divergence theorem. Both zeros are simple. Taking one
+sufficiently small nonzero $\eps$ gives the two cycles, and
+changing its sign reverses their stabilities.
+\end{proof}
+
+\input{proof/lines}
+
+\subsection{Preparing two ovals for prescribed limits}\label{sec:prepare}
+We now turn to the pairs of Theorem~\ref{thm:positions}.
+For each nontriangular base we give a polynomial family $H_t$
+of Hamiltonians tending to $H$ as $t\downarrow0$ and satisfying
+the hypotheses of Lemma~\ref{lem:interpolate} after affine and
+time changes. We choose two distinct regular ovals of the same
+$H_t$ smoothly for $t>0$, one for each prescribed position.
+
+An original center persists and we can prescribe any of its
+limiting levels. Indeed, measure energy from that center with
+the sign chosen to give a minimum, and use affine polar coordinates
+depending smoothly on $t$ to write it as
+$r^2(1-rP_t(\theta))$. Along directions with $P_t>0$ the first
+radial maximum has value $4/(27P_t^2)$. Thus the first boundary
+energy is
+\begin{equation}\label{eq:outer}
+ h_b(t)=4/(27\max_\theta P_t(\theta)^2)
+\end{equation}
+since $P_t$ is odd under reversal of direction. Indeed the
+inner radial solution exists with positive radial derivative up
+to this energy in every direction, and at equality a maximizing
+direction gives a critical point. The inner solution is continuous
+also at equality by uniqueness on the closed increasing branch.
+It follows that $h_b(t)=h_b(0)+O(t)$ and that the ovals converge
+to the indicated compact sets, including the entire boundary.
+For target energy $h<h_b(0)$ take $h+i\sqrt t$, and at the boundary
+take $h_b(0)-i\sqrt t$, with $i=1,2$ for the two choices.
+They are distinct on a common annulus for small $t$ even for
+repeated targets.
+
+We specify the Hamiltonians and the additional positions in
+four cases.
+
+\medskip\noindent\textbf{Case 1. Three simple real directions.}
+Add $t$ times a real linear form separating all the critical
+points. Its values there are the derivatives of the continued
+critical values at zero. Hence all four values are distinct for
+small $t>0$.
+
+\medskip\noindent\textbf{Case 2. One real direction and a conjugate pair.}
+In \eqref{eq:H} take $\rho=\rho_0+t$ and keep $d=d_0$ if
+$d_0\ne0$, taking $d=t^2$ otherwise. Keep $b,c$ fixed.
+At a double zero of $V'$ off the line the increase in $\rho$
+splits the zero into a maximum and a minimum at separation
+comparable to $\sqrt t$ since $V'''>0$. The minimum gives
+a new center. If instead the multiple point lies on the line,
+take $b_0>0$ as in Section~\ref{sec:multipleline}.
+On the negative side at scale one, \eqref{eq:lienard} gives
+$U(tu)/t=1-b_0u+t(c_0u^2-u^{-2})$.
+Thus there is a center at $|x|\sim t/b_0$ and $y=O(t)$.
+
+In either case the new center $C_t$ tends to the prescribed
+degenerate point. For a point off the line the smaller absolute
+eigenvalue of the Hessian is comparable to $\sqrt t$ by the
+potential representation. For a point on the line it is
+comparable to $t$ by $H_{yy}=2x$, $H_{xy}=2y$ and
+$H_{xx}\to-b_0$.
+Choose the sign of $E_t=\pm(H_t-H_t(C_t))$ to give a minimum.
+The third derivatives are bounded, so for fixed $c,c'>0$
+sufficiently small,
+\[
+ D^2 E_t\ge ct I\quad\text{on }B(C_t,c't),\qquad
+ \min_{\partial B(C_t,c't)} E_t\gtrsim t^3 .
+\]
+Thus the levels $E_t=it^4$, $i=1,2$, give ovals shrinking
+to the prescribed point.
+
+\medskip\noindent\textbf{Case 3. A double direction.}
+Take $b_0>0$ and $c=-t$. Keep $\rho,b$ fixed and choose $d$
+as in Case 2. In the positive well use $q=t x$.
+With $q_a$ the unscaled left endpoint of
+Section~\ref{sec:doublewell}, the scaled saddle and center
+abscissas are
+\[
+ t q_a=t(u_*+O(t)),\qquad q_e(t)=b_0+O(t),
+\]
+by the simple roots in the two scales, with $t q_a=O(t^3)$
+if $d_0=0$. The potential increases to infinity to the right
+of the minimum, so every left turn strictly between these two
+points gives a regular oval. To prepare the positions of
+Proposition~\ref{prop:double}, use the following left turns.
+\[
+\begin{array}{c|c}
+ \text{limiting position} & \text{left turn in }q\\ \hline
+ \text{scaled center} & q_e(t)-i\sqrt t\\
+ \text{scaled oval with left turn }q_0 & q_0+i\sqrt t\\
+ \text{outer curve},\ u=\infty & i\sqrt t\\
+ \text{outer curve},\ u<\infty & t(u+i\sqrt t)
+\end{array}
+\]
+The energy estimates in the proof of Proposition~\ref{prop:double}
+apply to these ovals with $G=0$ and $\sigma=t$. The unscaled
+minimum of $x$ is the listed left turn divided by $t$.
+The two choices are distinct
+whenever two such ovals are requested. For a common outer
+curve the smaller minimum belongs to the outer orbit.
+
+For $\min q=\sqrt t$ we have $\min x=t^{-1/2}$ and
+$\max x\sim3b_0/(2t)$. By $|y|\lesssim\sqrt{1+x}$ the least
+and greatest distances from the origin have orders $t^{-1/2}$
+and $t^{-1}$, respectively. The cycles chosen below within
+Hausdorff distance $t$ of these ovals thus escape uniformly
+in our sense, with unbounded ratio in \cite[Definition 3.1]{GI02}.
+
+\medskip\noindent\textbf{Case 4. A triple direction.}
+Use the Hamiltonian
+\[
+ H_t=x^2/2+y^2/2-y^3/3+t x^3/3 .
+\]
+Its four critical points have coordinates in
+$\{0,-1/t\}\times\{0,1\}$, and all four values are distinct.
+The leading cubic has just one simple real direction, so after
+\eqref{eq:H} we have $c_0<0$ and $d_0\ne0$. In fact $d_0=0$
+would give a repeated critical value or a multiple point.
+The second center $C_t=(-1/t,1)$ has Hessian $-I$.
+The ovals $H_t(C_t)-H_t=it$, $i=1,2$, escape uniformly.
+
+After translation by $C_t$ the Hamiltonian fields converge
+smoothly with linear frequency one at the origin. The flat
+perturbation chosen below has coefficient norm $\eta=o(t^2)$,
+hence $C^1$ norm $O(\eta/t^2)=o(1)$ on a fixed translated ball.
+At the continued equilibrium $C_t+o(1)$ the imaginary parts
+of the eigenvalues therefore tend to $\pm1$, so \textup{(H2)}
+of \cite[p.~1047]{GI02} fails.
+
+\subsection{Passing to a smooth arc}
+\label{sec:smootharc}
+For fixed $t>0$ we use Lemma~\ref{lem:interpolate} for a pair
+and Section~\ref{T:sec:prescribed} for a triple. The allowed
+perturbation size $\eps$ may shrink as $t\downarrow0$. We choose
+$\eps$ smoothly so that the cycles exist for every sufficiently
+small $t>0$ and the perturbation of the prepared Hamiltonian
+field is flat at zero.
+
+\begin{lemma}\label{lem:flatselection}
+Let $D(t,\eps)$ be a smooth finite-dimensional vector function
+defined near $\{(t,0):0<t<t_0\}$, with $D(t,0)=0$. Suppose
+a condition on $(t,\eps)$ holds for all sufficiently small
+$\eps>0$ locally uniformly in $t>0$. There exists a smooth
+$\eps(t)>0$ for $t>0$ small satisfying the condition, for
+which $\eps(t)$ and $D(t,\eps(t))$ extend smoothly by zero
+with all derivatives zero at $t=0$.
+\end{lemma}
+\begin{proof}
+On each compact interval $[2^{-n-1},2^{-n}]$ for large $n$,
+a sufficiently small $C^n$ norm of a positive function $\eps$
+ensures the condition and bounds the $C^n$ norms of both
+functions by $2^{-n^2}$. This follows from smoothness on a
+neighborhood of the compact zero section and $D(t,0)=0$.
+Take a smooth locally finite partition of unity subordinate
+to slightly enlarged dyadic intervals. Give each member a
+strictly positive constant coefficient small enough that their
+sum has all the required bounds. Indeed each member meets only
+finitely many of the compact intervals, and on each such interval
+one divides the admissible norm among the finitely many members
+meeting it. These bounds give the asserted extension.
+\end{proof}
+
+\begin{proof}[Proof of Theorems~\ref{thm:global} and \ref{thm:positions}]
+\textbf{The plane bound.}
+If a neighborhood bound failed, we could take fields tending
+to the base and select in each field three cycle occurrences,
+or four at a triangle, repeating a cycle at most up to its
+multiplicity. For this finite list take a common subsequence
+in all localization and counting arguments. For a simple real direction with
+$c_0>0$ outside the triangle, Section~\ref{sec:squarefree} bounds
+the only possible nest by two. For $c_0\le0$ use the joint
+bound \eqref{eq:joint}. For a triple factor, Lemma~\ref{lem:remote}
+allows at most one distant nest. Sections~\ref{sec:btfinite},
+\ref{sec:btmonotone} and \ref{sec:btlower} bound each nest
+and Section~\ref{sec:btjoint} gives the joint bound.
+At a triangle the contradiction follows from
+Proposition~\ref{T:thm:tri}, proved in
+Section~\ref{T:sec:joint}.
+
+\textbf{Attainment and stability.}
+Choose any two distinct regular ovals at a nontriangular base
+or three at a triangle. By Proposition~\ref{prop:lines} we
+attain the bound along a straight line with these ovals as
+limits. Whenever distinct cycles attain the bound, each is
+simple. Their stabilities alternate in a nest by
+Section~\ref{sec:orbitgeometry} and are opposite in disjoint
+nests by Sections~\ref{sec:disjoint} and \ref{sec:btjoint}.
+
+\textbf{Possible limits.}
+For a single sequence of cycles the same localization arguments
+give the three alternatives of Theorem~\ref{thm:positions} after
+passage to a subsequence.
+
+\noindent(1) For a simple real direction the limiting turns
+in Sections~\ref{sec:squarefree}--\ref{sec:doublewell}
+give the finite levels in the original wells. When the
+boundary meets $x=0$, the argument following
+\eqref{eq:finitebound} includes the whole segment on the line,
+reduced to the origin in
+Section~\ref{sec:multipleline}. For a triple direction see
+Section~\ref{sec:btfinite}, and for a triangle see the ray
+argument after Lemma~\ref{T:lem:normalize}.
+
+\noindent(2) Off the line, Proposition~\ref{prop:cusp}
+applied in Section~\ref{sec:squarefree} gives collapse to the
+double critical point. On the line, undoing the scaling
+\eqref{eq:smalllimit} in Section~\ref{sec:multipleline}
+gives collapse to the degenerate equilibrium.
+
+\noindent(3) Proposition~\ref{prop:double} describes escape
+for a double factor. Lemma~\ref{lem:remote} gives uniform
+escape for a triple factor. For square-free $H_3$ all cycles
+remain in a common bounded set by Sections~\ref{sec:squarefree}
+and \ref{sec:multipleline}.
+
+\textbf{Simultaneous realization.}
+For a nontriangular base we apply Lemma~\ref{lem:interpolate}
+to the two ovals of Section~\ref{sec:prepare}.
+Order the two ovals once and let $C_1,C_2$ be the centroids
+of their disks in the original plane. Affine changes preserve
+centroids and transversality of the secant. In \eqref{eq:perturb}
+take
+\[
+ (a,b,c)=(1,C_{1x},C_{1y})\times(1,C_{2x},C_{2y}) .
+\]
+This vector is nonzero and varies smoothly for $t>0$.
+
+For the triangle we keep the Hamiltonian fixed and choose
+three distinct ordered regular energies tending smoothly to
+the requested levels. For example interpolate linearly from
+the target energies to a fixed strictly ordered triple in
+$(0,1/27)$ using $t$ as the weight of the latter. Apply
+\eqref{T:eq:interpol} and the analytic parameter choices of
+Section~\ref{T:sec:prescribed}. They depend smoothly on $t>0$
+since interpolation is nonsingular.
+
+\textbf{Choice of a common parameter.}
+In both cases let $D(t,\eps)$ be the change in the twelve
+coefficients from the prepared Hamiltonian to the perturbed
+field. For each fixed $t>0$ we impose the following conditions
+simultaneously for all sufficiently small $\eps>0$.
+The cycles must be distinct and simple. For each selected oval
+$O$ take the cycle $\Gamma$ continuing the simple zero at $O$
+and require
+$d_H(\Gamma,O)<t$ in the original plane, where
+$d_H$ denotes Hausdorff distance. For a double direction the
+first of the following conditions applies to every escaping
+target and the second to every occurrence of the scaled outer
+curve, including $u=+\infty$.
+\[
+ d_H(\Gamma_{\rm sc},O_{\rm sc})<t,\qquad
+ \left|\min_{\Gamma_{\rm norm}}x-\min_{O_{\rm norm}}x\right|<t .
+\]
+Here each curve uses its own field's coordinates in
+\eqref{eq:normal} for the subscript $\rm norm$ and the further
+rescaling of Proposition~\ref{prop:double} for $\rm sc$.
+
+By simplicity of the zeros at the ovals and continuity of the
+coordinate changes at each fixed $t$, these conditions hold
+locally uniformly in $t>0$. Applying Lemma~\ref{lem:flatselection}
+to the entire list gives one choice of $\eps(t)$ for which
+$D(t,\eps(t))$ is flat at zero. Since the Hamiltonian changes
+were polynomial, we obtain a smooth arc through the original
+field.
+
+By continuity and simplicity the cycle continuing the first
+chosen oval has constant stability for $t>0$ small. We can
+reverse it by negating the direction in \eqref{eq:perturb}
+for pairs or by switching $\theta$ and hence the sign of $W$
+for triples in Section~\ref{T:sec:prescribed}. The plane
+bound and the relative stabilities proved above then give
+both assignments for the full list.
+\end{proof}

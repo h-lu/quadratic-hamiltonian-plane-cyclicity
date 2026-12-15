@@ -1,0 +1,584 @@
+\section{A well shrinking to a multiple critical point}\label{sec:cusp}
+
+In Corollary~\ref{cor:regular} the saddle and the minimum
+remain apart. When two positive roots of $U$ coalesce, even
+normalization by the three coefficients of $G$ can give an
+identically zero first variation. We use a positive density
+to remove the part of $G$ proportional to the force. At the midpoint $z_c$ of the
+two roots in $z$, we choose the multiple so that
+\[
+ \left.\frac{\dd^2}{\dd q^2}
+ \bigl[qG(q^{1/k})-\lambda qF(q^{1/k})\bigr]\right|_{q=z_c^k}=0 .
+\]
+The first possible term beyond the linear approximation in
+$q$ is then cubic. This is why the third observable in
+Lemma~\ref{lem:btmoment} is needed.
+
+\begin{proposition}\label{prop:cusp}
+Suppose $(-c_*/3,-b_*/2,-R,D^2)\to(a,b_1,c_1,d_1)$ in
+\eqref{eq:V}, with $a,d_1\ge0$, $a+d_1>0$, and a double
+zero $p_*>0$ of $V'$. Assume $k\to2$ and $A,B,C\to0$.
+Thus $F(z)\to-zV'(z^2)$ smoothly near $\sqrt{p_*}$.
+A nest at the splitting of
+this point has at most two limit cycles, and at most one if
+$BC\le0$. All such cycles shrink to the point in this chart.
+\end{proposition}
+\begin{proof}
+We first bound the size of the nest and then normalize the
+weighted divergence on that scale.
+
+\textbf{Step 1. Size of the nest.}
+Since $V'''(p_*)>0$, the relevant roots of $F$ in $z$ are
+$z_c\pm\eps$ with $\eps\to0$, the left one a saddle.
+They must both exist for this nest since $F$ is strictly concave
+locally and the interior zero is simple. We have
+\[
+ F(z)=(\eps^2-(z-z_c)^2)D_*(z),\qquad D_*\to D_{*,0}>0
+\]
+locally with derivatives, by divided differences, with the limit
+a positive function near the point. The left turn lies between
+the roots. At any fixed abscissa $z$ just to the right of $\sqrt{p_*}$,
+the limiting energy would give a negative squared speed, as in
+Corollary~\ref{cor:regular}. Hence $r_*=n-m\to0$.
+Since $G$ changes sign, $\sup|G|=o(r_*)$ on the cycle interval.
+If $r_*/\eps\to\infty$, then $\int_m^n F\,\dd z\le-c r_*^3$
+for some $c>0$. For $S=\max v_\pm$, \eqref{eq:energy} gives
+$S^2\lesssim r_*^3+o(r_*^2)S$ since $F=O(r_*^2)$ on $[m,n]$.
+Thus $S=O(r_*^{3/2})$ and the damping contributes only
+$o(r_*^{7/2})$, a contradiction. Hence $r_*=O(\eps)$.
+
+\textbf{Step 2. Removing a multiple of the force.}
+Let $a_* =D_*(z_c)$ and set
+\[
+ z=z_c+\eps X,\quad v=\eps\sqrt{\eps a_*}\,Y,\quad
+ \tau=\sqrt{\eps a_*}\,t .
+\]
+In this display $t$ is the time of \eqref{eq:lienard}.
+The transformed field is
+\begin{equation}\label{eq:scusp}
+ X'=Y,\qquad Y'=\phi(X)+\gamma(X)Y,\qquad
+ \phi=\frac{F}{\eps^2a_*},\qquad
+ \gamma=\frac{G}{\sqrt{\eps a_*}} .
+\end{equation}
+On fixed compact intervals $\phi\to1-X^2$,
+$\gamma\to0$ with derivatives. All cycles are bounded in these
+variables and have limits in the closed disk of
+\eqref{eq:btpotential}, again by the energy equation.
+
+Write $T(q)=q F(q^{1/k})$ and $P_2(q)=qG(q^{1/k})$.
+In the limit $T$ has a nonzero second and third derivative at
+$p_*$. Indeed one can scale $p_*$ to one, changing the potential
+coefficients accordingly. There $b_1=d_1-3a$ and
+\begin{equation}\label{eq:cuspT}
+ T_0(q)=-(q-1)^2 q^{-1/2}(3a q^2+2d_1 q+d_1).
+\end{equation}
+The derivative of the signed factor after $(q-1)^2$ at one is
+$-(9a+d_1)/2$.
+At $q_c=z_c^k$ let $\lambda=P_2''/T''(q_c)$, so
+$\lambda=O(|B|)$. Write $e_0,e_1$ for the value and derivative
+of $P_2-\lambda T$ at $q_c$. The exact expansion is
+\begin{equation}\label{eq:res}
+ P_2-\lambda T=e_0+e_1(q-q_c)-\lambda(q-q_c)^3 H_1(q),
+ \qquad H_1(q_c)=T'''(q_c)/6 .
+\end{equation}
+Here $H_1$ and its derivatives are uniformly bounded and $H_1(q_c)$
+stays away from zero.
+
+Use the weight $\mu=(1+\lambda\eps\sqrt{\eps a_*}\,Y)^{-1}$
+in \eqref{eq:scusp}. Its weighted divergence divided by $\mu$ is
+\[
+ \frac{\gamma-\lambda\eps\sqrt{\eps a_*}\,\phi}
+      {1+\lambda\eps\sqrt{\eps a_*}\,Y}
+ =\frac{\mu(P_2-\lambda T)}{q\sqrt{\eps a_*}} .
+\]
+By Step 1 the sign change of $G$ is within $O(\eps)$ of $z_c$,
+so $G(z_c)=o(\eps)$ since $G'\to0$. The centered factorization
+there gives $F(z_c),F'(z_c)=O(\eps^2)$, hence
+$T(q_c),T'(q_c)=O(\eps^2)$. Thus $e_0=o(\eps)$ and
+$e_1=o(1)$. We divide by
+$\max(|e_0|,\eps|e_1|,\eps^3|\lambda|)/\sqrt{\eps a_*}$,
+which tends to zero and is positive unless $G\equiv0$.
+Since $(q-q_c)/\eps\to 2\sqrt{p_*}\,X$,
+the normalized limit along a subsequence is a nonzero combination
+of $1,X,X^3$. Lemma~\ref{lem:btmoment} gives the bound.
+
+If $BC\le0$, the magnitude of
+$\frac{\dd}{\dd q}G(q^{1/k})=B-C/q^2$ on the interval is
+comparable to $|B|+|C|$ unless both vanish, a case without cycles.
+The sign change gives $G(z_c)=O(\eps)(|B|+|C|)$. Thus
+$|P_2'(q_c)|\asymp|B|+|C|$. Since $T'(q_c)=O(\eps^2)$,
+$|e_1|\asymp |B|+|C|$. The normalized cubic coefficient tends
+to zero, giving the one-cycle bound.
+\end{proof}
+
+\section{A boundary at the separating line}\label{sec:flat}
+
+We now consider wells whose minimum stays away from $q=0$
+but whose limiting boundary reaches that line. The boundary
+may be a two-saddle loop, a homoclinic loop at a multiple
+equilibrium, or the outer curve of a distant well after
+rescaling. At a finite two-saddle loop the inverse moment
+diverges. In the other two cases the limiting inverse moment
+is finite but the eigenvalues at a moving saddle can tend to
+zero. We treat all three cases by comparing the two branches
+of the perturbed orbit.
+
+\begin{proposition}\label{prop:flat}
+In \eqref{eq:lienard} assume
+\begin{equation}\label{eq:flat}
+ \begin{gathered}
+ k\to2,\qquad b_*\to b_0',\quad c_*\to-c_0',\\
+ R\to R_0\ge0,\qquad A,B,D\to0,\qquad C=(2-k)D .
+ \end{gathered}
+\end{equation}
+Suppose that
+$V(q)=-R_0q-b_0' q^2/2+c_0' q^3/3$
+decreases to a simple minimum at $p>0$ and increases from
+there to a simple zero, with no other stationary point in
+between. If $R_0=0$, take $b_0',c_0'>0$, so $p=b_0'/c_0'$.
+The nest around the equilibrium with $q\to p$ has at most two
+limit cycles. A pair requires $BC>0$.
+\end{proposition}
+
+We start at the same trial minimum
+$(m,0)$ in opposite time directions and follow the two
+branches to a fixed section $z=z_0$. In \eqref{eq:Lflat}
+we sum the travel times on the two branches with weights
+$1$ and $1/q$ to obtain $T_0$ and $T_{-1}$. We compare
+$m\partial_m\log T_i=m(\partial_m T_i)/T_i$ for $i=0,-1$.
+Here $R$ can be negative and $D$ can enter
+the leading force on the scale of the turn.
+
+We first show that two interior occurrences exclude a boundary
+limit. We then show that two boundary occurrences
+exclude an interior limit, and use the time comparison to
+exclude three boundary occurrences. Here the interior includes
+the center, and a multiple cycle counts according to its
+multiplicity.
+
+\subsection{Localization and limits of the moment equation}
+For $Q=m^k$ at any left turn put
+$\omega(z)=\sqrt{R_++z^k}$, $R_+=\max(R,0)$ and $R_-=\max(-R,0)$.
+From $U(Q)>0$ it follows that
+\begin{equation}\label{eq:smallturn}
+ R_-+\frac{D^2}{2Q^2}\lesssim R_++Q+A^2 .
+\end{equation}
+On bounded intervals $z\ge m$ we consequently have
+$G=o(1)$, $F\to-zV'(z^2)$ uniformly. The limiting value of
+$m^k$ lies in $[0,p]$. To bound the right turn we apply the
+energy argument of Corollary~\ref{cor:regular} just beyond the
+simple right zero of $V$, where $V>0$. We obtain
+\begin{equation}\label{eq:limits}
+ v_\pm^2=h-V(z^2)+o(1),\quad
+ V(m^2),V(n^2)\to h,\qquad V(p)\le h\le0
+\end{equation}
+on subsequences. In particular $m\to0$ is equivalent to a
+boundary limit.
+
+Divide $(A,B,C)$ by $K=\max(|A|,|B|,|C|)>0$ and denote a limiting
+direction by $(\wh A,\wh B,\wh C)$. For interior levels, including
+the center, the return estimates in the proof of
+Lemma~\ref{lem:flux} reduce the count to the zeros of
+\begin{equation}\label{eq:Mflat}
+ M=\wh A+\wh B\xi+\wh C\eta .
+\end{equation}
+At the boundary let $\xi_b,\eta_b$ be the limiting area ratios.
+The first is finite and positive. The second is finite for
+$R_0=0$ since the speed there is of order $z^2$ near zero.
+For $R_0>0$ the speed is of order $z$ and $\eta_b=+\infty$. For an actual cycle let
+$\xi_*,\eta_*$ be the averages of $q,1/q$ with weight
+$(v_++v_-)\dd z$. By \eqref{eq:energy} and \eqref{eq:limits},
+on a sequence tending to the boundary
+\begin{equation}\label{eq:oneside}
+ 0=A+B\xi_*+C\eta_*,\qquad
+ \xi_*\to\xi_b,\qquad \liminf\eta_*\ge\eta_b .
+\end{equation}
+The last inequality follows by restricting to $z$ bounded away
+from zero and then taking the limit of the restricted integrals.
+
+Here $a=c_0'/3$ and $d_1=0$ in \eqref{eq:V}. For $a\ge0$
+we use Lemma~\ref{lem:rational}, and for $a<0$ we use the
+two-saddle case of Lemma~\ref{lem:realthree}. In both cases
+$\xi'<0<\eta'$ and the curvature numerator is negative.
+Indeed for $a<0$ we have $\nu=0$ in \eqref{eq:threeF}, so
+$Q_1=4z_1^2F_+^2$ with $z_1$ the relative separation of
+Section~\ref{sec:realthree}. Since $Q_2>0$, the sign follows from
+\eqref{eq:curv} and \eqref{eq:changeenergy}, also at the center
+where $\dot X\ddot Y-\dot Y\ddot X$ and $\dot h^{\,3}$ both
+have order six in $z_1$. Lemma~\ref{lem:density}
+preserves this sign. Thus $\eta$ is strictly convex
+as a function of $\xi$. Two interior zeros of $M$, counting
+a tangency twice, require $\wh C\ne0$ and exclude a cycle
+tending to the boundary of this nest.
+In fact $M/\wh C$ is then strictly convex in $\xi$ and its
+limit at $\xi_b$, strictly to the left of the zeros,
+is positive, possibly infinite, contrary to \eqref{eq:oneside}.
+When $BC\le0$, a single interior zero of $M$
+excludes any other cycle of this nest, by the opposite strict
+monotonicities of $\xi,\eta$ and the same one-sided inequality.
+In detail, after a common sign change $B\ge0$, $C\le0$.
+The function $M$ decreases strictly at an interior zero,
+so its boundary limit is negative. If $\wh C<0$ or
+$\eta_b<\infty$, \eqref{eq:oneside} gives the same negative
+upper bound for the limit superior of $(A+B\xi_*+C\eta_*)/K$.
+If $\wh C=0$ and $\eta_b=+\infty$, we have directly
+\[
+ \limsup (C/K)\eta_*\le0,\qquad \wh A+\wh B\xi_b<0 ,
+\]
+again contradicting \eqref{eq:oneside}.
+
+\subsection{The equation between two boundary cycles}
+Suppose now that two cycles tend to the boundary. We vary the
+left turn while keeping the field fixed. Let $m_1\le m_2$ be
+the outer and inner minima, equal for a multiple cycle.
+For each trial minimum $m\in[m_1,m_2]$, both branches from
+$(m,0)$ reach a fixed small $z_0>0$ since $F>0$ on $[m,z_0]$. Indeed the only zero of $F$ between the turns of
+the outer cycle is at the enclosed equilibrium, beyond $z_0$,
+by Section~\ref{sec:normalform}. Integration from $m$ gives
+\eqref{eq:limits} on this interval. Write
+$\Theta_\pm=v_\pm^2/2$ and $\theta_\pm=\Theta_\pm(z_0)$.
+The regular exterior passage from $z_0$ around
+the right turn back to $z_0$ in kinetic energy is denoted by $P$.
+For fixed $F$ it is the identity at $G=0$, so
+$\|\log P'\|_{C^1}\lesssim K$. Put
+\begin{equation}\label{eq:Lflat}
+\begin{gathered}
+ T_i=\int_m^{z_0}z^{ki}\left(\frac1{v_+}+\frac1{v_-}\right)\dd z
+       \quad(i=0,1,-1),\qquad R_1=\log P'(\theta_+),\\
+ \LL=AT_0+BT_1+CT_{-1}+R_1,\qquad
+ \Delta=P(\theta_+)-\theta_- .
+\end{gathered}
+\end{equation}
+The variational equation in \eqref{eq:energy} gives
+\begin{equation}\label{eq:variation}
+ \partial_m\Theta_\pm(z,m)
+  =-F(m)\exp\left(\pm\int_m^z\frac{G}{v_\pm}\,\dd z\right),
+ \qquad \Delta'=\theta_-'(\e^\LL-1).
+\end{equation}
+The initial derivative follows from
+$\Theta_\pm=F(m)(z-m)+O((z-m)^{3/2})$ at each fixed $m$.
+In particular $\theta_-'<0$. At each positive minimum, $v=0$ is a
+transversal. The order of the zero of $\Delta$ agrees with the
+multiplicity of the cycle since $\theta_-$ is a regular coordinate
+change. Closure means $\Delta(m)=0$, whereas $\Delta'(m)=0$
+is equivalent to $\LL(m)=0$. A pair gives such a stationary
+position between the two minima or at their common value.
+
+\begin{lemma}\label{lem:stationary}
+Two boundary cycles require
+\begin{equation}\label{eq:necessary}
+ \wh C=0,\qquad \wh A+\wh B\xi_b=0,\qquad
+ \wh A\wh B<0,\qquad BC>0
+\end{equation}
+eventually for the last inequality. At an intervening zero of
+$\LL$ we have
+\begin{equation}\label{eq:Aomega}
+ A=o(\omega(m)),\qquad CT_{-1}=-AT_0(1+o(1)).
+\end{equation}
+\end{lemma}
+\begin{proof}
+For arbitrary intermediate turns $T_0\to\infty$,
+$T_1=o(T_0)$, by \eqref{eq:limits} on subintervals away from
+zero and the nonintegrability of $1/\sqrt{-V(z^2)}$ at zero.
+Now take any intervening zero $m$ of $\LL$.
+If $|A|\gtrsim\omega(m)$ on a subsequence, then
+$|C|/Q=o(|A|)$ by \eqref{eq:smallturn}. On the inner cycle
+the inverse term is bounded by $|C|/Q$. Thus \eqref{eq:oneside}
+implies $\wh C=0$ and $\wh A+\wh B\xi_b=0$, so $|A|\asymp K$.
+But $|CT_{-1}|\le (|C|/Q)T_0=o(|A|T_0)$, contradicting
+$\LL=0$. This proves the first part of \eqref{eq:Aomega}.
+
+On $[m,z_0]$ we now have
+\begin{equation}\label{eq:est}
+ F'\asymp\omega^2,\qquad
+ |G|+z|G'|\le e_*\omega,\qquad e_*\to0 .
+\end{equation}
+Indeed
+\[
+ F'=R+(1+k)b_*q+(1+2k)c_*q^2
+       +(k-1)AD/q+(2k-1)D^2/q^2 .
+\]
+The mixed term is $o(\omega(m)^2)$ and $D^2/Q^2=O(\omega(m)^2)$.
+For $R_0>0$ the constant term is positive and $z_0$ can be
+taken sufficiently small. For $R_0=0$ we have $b_0'>0$, and
+if $R<0$ then $U(Q)>0$ implies $R\ge-b_*Q-o(Q)$.
+This proves the first estimate, and the second follows from
+$C=(2-k)D$. With $E(z)=\int_m^z F$ it follows that
+\begin{equation}\label{eq:barrier}
+ \Theta_\pm=E(1+O(e_*)),\qquad
+ v_\pm\asymp z\omega(z)\quad(2m\le z\le z_0).
+\end{equation}
+Indeed $F(z)\gtrsim(z-m)\omega(z)^2$ by integration on the
+last half of $[m,z]$. Since $E\le(z-m)F(z)$, the functions
+$(1\pm C_1e_*)E$ are barriers in \eqref{eq:energy} for large $C_1$.
+
+In particular
+\begin{equation}\label{eq:Tbound}
+ T_0/T_{-1}\lesssim Q(1+|\log m|).
+\end{equation}
+The part up to $2m$ has ratio at most $2^k Q$. For the remainder
+use $T_0^{\rm tail}\lesssim|\log m|/\omega(m)$ and the lower bound
+for $T_{-1}$ on $[2m,3m]$. Equation \eqref{eq:Lflat} now gives
+$|C|/K\lesssim Q(1+|\log m|)$. On the inner cycle with minimum
+$m_2\ge m$, the estimates \eqref{eq:est} hold from $m_2$ onward.
+Thus $v_\pm\lesssim z\omega(z)$ there up to $z_0$, and
+$\eta_*\lesssim 1+\int_{m_2}^{z_0}z^{1-k}\dd z\lesssim m^{-1/4}$
+for $k\le9/4$. Hence $(C/K)\eta_*\to0$ on that cycle.
+By \eqref{eq:oneside} on that cycle we obtain the first three
+relations in \eqref{eq:necessary}. At the intervening minimum
+$\LL=0$ in \eqref{eq:Lflat}. Since $T_1=o(T_0)$, $R_1=O(K)$
+and $|A|\asymp K$, this gives the second relation of
+\eqref{eq:Aomega}, hence $BC>0$.
+\end{proof}
+
+A pair of boundary cycles already excludes any lower level of
+the same nest. By \eqref{eq:Mflat} and \eqref{eq:necessary},
+$M=\wh B(\xi-\xi_b)$, with $\wh B\ne0$ and $\xi$ strictly
+decreasing. It remains to rule out three boundary cycles.
+
+\subsection{The sign of the derivative at a stationary position}
+We show that at every intervening zero of $\LL$ one has
+\begin{equation}\label{eq:slope}
+ A\LL'(m)>0 .
+\end{equation}
+Keep the field fixed in all differentiations. Write
+$\omega_m=\omega(m)$ and take limits
+\[
+ \frac{R}{\omega_m^2}\to\lambda,\qquad
+ \frac{b_*Q}{\omega_m^2}\to\tau,\qquad
+ \frac{D^2}{Q^2\omega_m^2}\to\gamma .
+\]
+For $R_0>0$ we have $\lambda=1$ and $\tau=0$.
+For $R_0=0$ we have $\max(\lambda,0)+\tau/b_0'=1$.
+In both cases $\tau,\gamma\ge0$ and $\lambda+\tau\ge\gamma$.
+At $z=mr_0$ the limiting normalized force is
+$\lambda r_0+\tau r_0^3-\gamma r_0^{-3}$. We distinguish
+whether this force is positive or zero at $r_0=1$. In the
+second case we separate the logarithmic contribution of the
+nearby saddle before comparing derivatives.
+
+\medskip\noindent\textbf{Case 1. $\lambda+\tau>\gamma$.}
+Put $\Dop=m\partial_m$. At fixed field \eqref{eq:Lflat} gives
+\[
+ \frac{\Dop\LL}{AT_0}=\frac{\Dop T_0}{T_0}
+  +\frac BA\frac{\Dop T_1}{T_0}
+  +\frac{CT_{-1}}{AT_0}\frac{\Dop T_{-1}}{T_{-1}}
+  +\frac{\Dop R_1}{AT_0}.
+\]
+By \eqref{eq:Aomega}, $CT_{-1}/(AT_0)\to-1$ at zeros of $\LL$.
+Set $w_\pm=v_\pm(mr_0,m)/m$.
+Uniformly for $1\le r_0\le N$ with $N$ fixed,
+\begin{align*}
+ \omega_m^{-2}F(mr_0)/m&\to f_0(r_0)
+     =\lambda r_0+\tau r_0^3-\gamma r_0^{-3},\\
+ \omega_m^{-2}\Dop(F(mr_0)/m)&\to f_1(r_0)
+     =2\tau r_0^3+4\gamma r_0^{-3},\\
+ \omega_m^{-1}(|G(mr_0)|+|\Dop G(mr_0)|)&\to0 .
+\end{align*}
+The derivative is taken before normalization.
+Equation \eqref{eq:barrier} implies
+\begin{equation}\label{eq:limitw}
+ \frac{w_\pm}{\omega_m}\to W,\qquad
+ W^2=(r_0^2-1)\left(\lambda+\frac{\tau}{2}(r_0^2+1)
+                                    -\frac{\gamma}{r_0^2}\right).
+\end{equation}
+For $Y_\pm=\omega_m^{-2}\Dop(w_\pm^2/2)$, differentiating
+\eqref{eq:energy} at fixed $r_0$ gives
+\[
+ \frac{\dd Y_\pm}{\dd r_0}
+ =\pm\frac{G(mr_0)}{w_\pm}Y_\pm
+  +\omega_m^{-2}\left[\Dop\left(\frac{F(mr_0)}m\right)
+     \pm(\Dop G(mr_0))w_\pm\right],\qquad Y_\pm(1)=0 .
+\]
+The linear coefficient is $o(1)/\sqrt{r_0-1}$ and the forcing
+tends uniformly to $f_1$.
+Thus $Y_\pm=O(r_0-1)$ and $Y_\pm\to\int_1^{r_0} f_1$.
+In particular $\Dop w_\pm/w_\pm$ is bounded on this interval
+and tends for $r_0>1$ to
+\begin{equation}\label{eq:Elog}
+ E_1(r_0)=
+ \frac{\tau(r_0^2+1)/2+2\gamma/r_0^2}
+      {\lambda+\tau(r_0^2+1)/2-\gamma/r_0^2}.
+\end{equation}
+For $T_i^N$ truncated at $Nm$ we differentiate at fixed $r_0$
+after substituting $z=mr_0$, before multiplying by
+$\omega_m Q^{-i}$. Dominated convergence gives
+\begin{equation}\label{eq:trunc}
+ \omega_m Q^{-i}(T_i^N,\Dop T_i^N)\longrightarrow
+ 2\int_1^N\frac{r_0^{2i}}{W(r_0)}(1,2i-E_1(r_0))\,\dd r_0 .
+\end{equation}
+
+For the tail at fixed $z\ge Nm$, $N\ge2$, equations
+\eqref{eq:variation} and \eqref{eq:barrier} imply
+\[
+ |\Dop\Theta_\pm|\lesssim m^2\omega_m^2 (z/m)^{1/4},
+ \qquad |\Dop R_1|=o(K).
+\]
+Here the integral of $|G|/v_\pm$ up to $2m$ is $O(e_*)$,
+and the integrand afterwards is $O(e_*/z)$. Thus
+\[
+ \omega_m\int_{Nm}^{z_0}|\Dop(1/v_\pm)|\,\dd z
+ \lesssim \int_N^\infty r_0^{-3+1/4}\,\dd r_0,\qquad
+ \frac{\omega_m Nm}{v_\pm(Nm,m)}
+ \lesssim\frac{\omega_m}{\omega(Nm)} .
+\]
+The second bound accounts for the moving endpoint. Both bounds
+are uniform in $N\ge2$ with $Nm\le z_0$ by the speed estimate
+on $[2m,z_0]$. For $i=-1$ the multiplier $\omega_m Q$ gives
+the additional factor $(m/z)^k\le N^{-k}$ in both bounds.
+The undifferentiated tail after this normalization is also
+$O(N^{-k})$ by \eqref{eq:barrier}.
+
+For $i=1$ we compare with $T_0$ directly. The truncated
+derivative in \eqref{eq:trunc}, the moving endpoint and the
+integral differentiated at fixed $z$, respectively, give
+\[
+ \omega_m|\Dop T_1|
+ \le O_N(Q)+O((Nm)^k)
+       +O\left(z_0^k\int_N^\infty r_0^{-3+1/4}\,\dd r_0\right).
+\]
+Since $\omega_m T_0\gtrsim1$ by \eqref{eq:trunc} with $N=2$,
+first taking the sequence limit and then $N\to\infty$ gives
+$\Dop T_1/T_0\to0$.
+
+For $i=0$ and $\tau>0$ we have $\omega_m^2\asymp Q$, so
+$\omega_m(T_0-T_0^N)$ and $\omega_m\Dop(T_0-T_0^N)$ are both
+$O(N^{-k/2})$, including the moving endpoint in the derivative.
+If $\tau=0$, then $\omega_m T_0\to\infty$ by \eqref{eq:trunc},
+whereas $\omega_m|\Dop T_0|=O(1)$ by the tail estimate with $N=2$.
+
+Let $\E_{-1}$ denote expectation with normalized weight
+$r_0^{-2}/W$ on $(1,\infty)$. This is integrable even when
+$\tau=0$, since then $W\sim r_0$ at infinity. For $\tau>0$
+we also have the expectation $\E_0$ with weight $1/W$. We obtain
+\begin{equation}\label{eq:diff}
+ \frac{\Dop T_0}{T_0}-\frac{\Dop T_{-1}}{T_{-1}}
+ \longrightarrow 2+\E_{-1}E_1-\E_0 E_1\ \ge1 .
+\end{equation}
+In fact the positive part of $E_1-1$ is nonincreasing, since
+its numerator before taking the positive part is
+$3\gamma/r_0^2-\lambda$ and the denominator is increasing.
+The expectation of that part under the additional decreasing
+weight $r_0^{-2}$ can only increase. The rest of $E_1$ lies in
+$[0,1]$. This proves \eqref{eq:diff}, including negative $\lambda$.
+When $\tau=0$, the difference tends to $2+\E_{-1}E_1\ge2$.
+Since $|A|\asymp K$, $\Dop T_1=o(T_0)$ and $\Dop R_1=o(K)$,
+at a zero of $\LL$ we obtain
+\[
+ \frac{\Dop\LL}{AT_0}
+ =\frac{\Dop T_0}{T_0}-\frac{\Dop T_{-1}}{T_{-1}}+o(1)
+ \ge 1+o(1).
+\]
+Here we used \eqref{eq:Aomega} only after differentiation,
+with $\Dop T_{-1}/T_{-1}$ bounded by \eqref{eq:trunc} and
+the tail estimates.
+
+\medskip\noindent\textbf{Case 2. $\lambda+\tau=\gamma$.}
+The limiting force has a simple zero at $r_0=1$ with derivative
+$2\tau+4\gamma>0$. Convergence with derivatives on a neighborhood
+of one gives a saddle $a<m$, $a/m\to1$. Write
+$\eps=m/a-1$, $L=a^k$, $\Omega=\omega(a)$,
+$\partial_*=(m-a)\partial_m$. Put
+\begin{equation}\label{eq:subtract}
+ P_0=L T_{-1},\qquad H_1=T_0-P_0,\qquad J=T_1-LP_0 .
+\end{equation}
+Then \eqref{eq:Lflat} becomes
+\[
+ \LL(m)=G(a)P_0(m)+A H_1(m)+B J(m)+R_1(m).
+\]
+Only the weight of $P_0$ is nonzero at the saddle.
+We hold $a$ and $L=a^k$ fixed under $\partial_*$. We claim
+\begin{equation}\label{eq:local}
+\begin{gathered}
+ \Omega P_0\asymp1+|\log\eps|,\quad
+ -\Omega\partial_*P_0\asymp1,\quad
+ \Omega H_1\gtrsim1,\quad J=O(1),\\
+ \Omega(|\partial_* H_1|+|\partial_* J|)\lesssim\sqrt\eps,\qquad
+ |\partial_* R_1|\lesssim K\eps^{7/4}.
+\end{gathered}
+\end{equation}
+On $[m,2a]$ put $x=z/a-1$, $w=v_\pm/(a\Omega)$.
+Then $(w^2/2)'=f(x)+b(x)w$ with
+\[
+ f(x)=\frac{F(a(1+x))}{a\Omega^2},\qquad
+ b(x)=\pm\frac{G(a(1+x))}{\Omega}.
+\]
+We have $f\asymp x$ with uniformly bounded derivatives
+of each fixed order, and $b\to0$ smoothly on this interval.
+We compute the logarithmic time on this rescaled interval
+directly at the saddle.
+
+Use the field $x'=w$, $w'=f(x)+b(x)w$ starting at
+$(\eps,0)$. As in the proof of \eqref{eq:logreturn} in
+Lemma~\ref{lem:flux}, we straighten the saddle uniformly in
+coordinates
+$U'=Ua_1(U,V)$, $V'=-Vc_1(U,V)$ with $a_1,c_1>0$ bounded away
+from zero. The initial $U_i,V_i$ are positive and of order
+$\eps$, since $w=0$ is strictly between the two eigendirections
+on this side. Use $\log U$ as time up to a fixed outgoing
+$U=U_1$. Then $V\lesssim\eps(U_i/U)^\nu$ for some $\nu>0$.
+At fixed $U$ the logarithmic derivative
+$\eps\partial_\eps\log V$ is bounded. In fact its initial
+value, including the term for the change of lower endpoint,
+is bounded and its linear equation has integrable coefficient
+$O(V)$. Integrating a smooth bounded weight $p_1(x)$ with
+bounded derivative in flow time therefore gives
+\[
+ \begin{aligned}
+ \int_\eps^1 p_1(x)\,\frac{\dd x}{w}
+       &=\frac{p_1(0)}{a_1(0,0)}\log(1/\eps)+O(1),\\
+ \eps\partial_\eps\int_\eps^1 p_1(x)\,\frac{\dd x}{w}
+       &=-\frac{p_1(0)}{a_1(0,0)}+O(\eps).
+ \end{aligned}
+\]
+Indeed the derivative from the lower endpoint of the integral
+of $p_1/a_1$ gives the displayed constant, and the integral
+of the differentiated integrand is $O(\int V\,\dd\log U)$.
+The continuation to $x=1$ is regular.
+Moreover
+$|\eps\partial_\eps(w(1)^2/2)|\lesssim\eps^{7/4}$ by
+\eqref{eq:variation}, since $\eps f(\eps)=O(\eps^2)$ and
+$\int_\eps^1 |b|\,\dd x/w=o(1)(1+|\log\eps|)$.
+The weights for \eqref{eq:subtract} are $(1+x)^{-k}$,
+$1-(1+x)^{-k}$ and $L((1+x)^k-(1+x)^{-k})$.
+
+For $z\ge2a$ the speeds are comparable to $z\omega(z)$ by
+\eqref{eq:barrier} and the same estimate starting above $m$
+at any fixed ratio greater than one. The tail of $\Omega P_0$
+is bounded by a constant times $\int_{2a}^{z_0}(a/z)^k\,\dd z/z$.
+The interval $[2a,3a]$ gives $\Omega H_1\gtrsim1$.
+Also $H_1\to\infty$ since $1-L/q$ is bounded below away
+from zero above $2a$, and $v_\pm\lesssim z$ there.
+For $J$ use $z^{k-1}/\omega(z)\le z^{k/2-1}$.
+The cut $2a$ is fixed under $\partial_*$, so the variational
+equation from \eqref{eq:energy} gives
+\[
+ \partial_*\Theta_\pm(z,m)=\partial_*\Theta_\pm(2a,m)
+ \exp\left(\pm\int_{2a}^z\frac{G}{v_\pm}\,\dd z\right).
+\]
+At the cut $\partial_*=\eps\partial_\eps$ and
+$\Theta_\pm=a^2\Omega^2w(1)^2/2$ for the corresponding branch.
+Thus $|\partial_*\Theta_\pm(z,m)|\lesssim
+a^2\Omega^2\eps^{7/4}(z/a)^{1/4}$ as in Case 1.
+Dividing by $v_\pm^3$ and integrating bounds each tail derivative
+by $O(\eps^{7/4}/\Omega)$, and evaluation at $z_0$ gives the last
+bound in \eqref{eq:local}.
+
+At a zero of $\LL$,
+\[
+ G(a)P_0=-AH_1-BJ-R_1=-AH_1(1+o(1))
+\]
+since $H_1\to\infty$. The term $G(a)\partial_*P_0$ in
+$\partial_*\LL$ has sign $A$ and magnitude at least a constant
+times $K H_1/(1+|\log\eps|)$. The remaining terms are
+$O(K\sqrt\eps/\Omega)$, hence negligible. This proves
+\eqref{eq:slope} in the second case.
+
+\medskip
+Boundary cycles of total multiplicity three require at least
+two zeros of $\LL$ counted with multiplicity by \eqref{eq:variation}.
+This contradicts \eqref{eq:slope}, since all those crossings are
+simple and have the same orientation.
+Together with Lemma~\ref{lem:stationary} and the count below the
+boundary, this proves Proposition~\ref{prop:flat}.
+\qed

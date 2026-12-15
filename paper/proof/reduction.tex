@@ -1,0 +1,166 @@
+\section{The factors of the leading cubic and the possible nests}\label{sec:reduction}
+
+We first relate nests to equilibria and distinguish the
+possible saddle levels when $H_3$ has three simple real factors.
+For any simple real factor we then put the equations on both
+sides of a separating line in a common form.
+
+\subsection{Geometry of a quadratic orbit}\label{sec:orbitgeometry}
+Every periodic orbit of a quadratic field is strictly convex and
+surrounds exactly one equilibrium. In fact a transverse line has
+an even number of intersections with the orbit, and the normal
+velocities alternate in sign. A polynomial of degree at most two
+cannot have the three intervening zeros required by four crossings.
+This gives convexity by perturbing a line witnessing nonconvexity,
+and a straight boundary segment would be invariant. The index
+of the orbit gives an interior equilibrium. A line through two
+such equilibria would have a normal velocity with two interior
+zeros and opposite signs at its two crossings, which is impossible.
+The same argument rules out a real eigendirection of the derivative
+at the interior equilibrium, since that would give a double zero.
+In particular a Hamiltonian center is nondegenerate. At such a
+center we may take the quadratic part of $H$ to be positive
+definite.
+
+We will also need the order of stability in a nest. On each ray
+from the interior equilibrium of a periodic orbit the angular
+velocity is affine in the radius. It has the same strict sign
+at the equilibrium and on the orbit. Indeed the orbit is convex,
+its tangent avoids the equilibrium, and the sense of rotation
+agrees with that near the equilibrium. To see the last point,
+on a whole line through the equilibrium the angular velocity
+is affine in signed distance and has the same sign at the two
+boundary points. It has that sign in between. Thus a radial
+return is defined on the punctured disk, with no interval
+of fixed points if the outer cycle is isolated, by analyticity.
+If two consecutive fixed points are both simple, their
+stabilities are opposite. If the trace at the equilibrium is
+nonzero and the innermost cycle is simple, that cycle attracts
+precisely when the trace is positive.
+
+\subsection{Three simple real directions}
+If $H_3$ is square-free, the leading derivatives have no common
+projective zero, so the affine critical points have total complex
+multiplicity four. When $H_3$ has three real factors, the index
+on a large circle is $-2$. Indeed, up to linear changes $H_3$
+is $\operatorname{Re}(x+iy)^3$, whose gradient has degree $-2$
+on the circle. Any other finite critical point has Hessian of
+rank at least one, since a point of rank zero would make the
+translated Hamiltonian homogeneous up to a constant. At rank one,
+splitting off the nonsingular quadratic variable gives a local
+index in $\{-1,0,1\}$. Thus beside the center there must be three
+distinct real simple saddles. No other critical point can have
+the value of the center. The restriction to the joining line
+would have two double zeros after subtraction of that value and
+so would vanish identically. If the three saddles have the same
+value, each joining line lies on its level by the same argument.
+The three points cannot be collinear, since both derivatives
+would vanish identically on the line. The level is a triangle.
+When exactly two saddles share a value we use their joining
+line in the next normalization. This allows us to treat
+three and four distinct values by the same moment calculation
+in Section~\ref{sec:realthree}. The triangle will be treated
+in Proposition~\ref{T:thm:tri}.
+
+\subsection{A separating line from a simple real factor}\label{sec:normalform}
+Choose a simple real linear factor as the vertical direction.
+The Hamiltonian becomes, up to an additive constant,
+\begin{equation}\label{eq:H}
+ H=x y^2+2d_0 y-\rho_0 x-b_0 x^2/2-c_0 x^3/3 .
+\end{equation}
+Indeed, the coefficient of $y^2$ has nonzero slope, a translation
+of $x$ removes its constant term, and a shear and translation of
+$y$ remove the terms $x^2y,xy$. A constant factor normalizes
+$xy^2$. When exactly two saddles share a value we take their
+joining line to be vertical. Constancy of $H$ on this line
+then gives $x=0$ and $d_0=0$ in \eqref{eq:H}.
+Three distinct real factors give $c_0>0$.
+One real factor and a conjugate pair give $c_0<0$.
+One double and one simple factor give $c_0=0$. In this last
+case a center requires $b_0\ne0$, as we will see from
+\eqref{eq:V}.
+A triple factor reduces after normalizing
+the quadratic part at the center to the system of
+Section~\ref{sec:bt}.
+
+Every nearby field becomes
+\begin{equation}\label{eq:normal}
+ \dot x=k(xy+d),\qquad
+ \dot y=\rho+bx+cx^2+(\alpha+\beta x)y-y^2
+\end{equation}
+by analytic changes tending to the identity. At the base
+$k=2$, $\alpha=\beta=0$ and the other coefficients have subscript
+zero. The derivative of the first component's
+$y^2$ coefficient under $x\mapsto x+\lambda y$ at zero shear
+is $-3$. After eliminating this coefficient, translate $x$ to
+remove the linear $y$ term in the first component, then shear and
+translate $y$ to remove its $x^2$ and $x$ terms. Finally normalize
+the $y^2$ coefficient in the second component.
+
+The line $x=0$ is invariant or crossed in just one direction.
+On $sx>0$, $s=\pm1$, put $q=s\sigma x$, $Y=\sqrt{\sigma}\,y$,
+and use time $t/\sqrt{\sigma}$, with a positive scale $\sigma$.
+Set
+\begin{equation}\label{eq:scaled}
+\begin{gathered}
+ R=\sigma(\rho-\beta d),\quad b_*=sb,\quad c_*=c/\sigma,
+ \quad D=s\sigma^{3/2}d,\\
+ A=\sqrt{\sigma}\,\alpha,\qquad B=s\beta/\sqrt{\sigma},\qquad
+ C=(2-k)D .
+\end{gathered}
+\end{equation}
+With $z=q^{1/k}$ and $v=z(Y+D/q)$, direct substitution gives
+\begin{equation}\label{eq:lienard}
+\begin{aligned}
+ z'&=v,\qquad v'=F(z)+G(z)v,\qquad q=z^k,\\
+ F(z)&=zU(q),\quad U(q)=R+b_*q+c_*q^2-AD/q-D^2/q^2,\\
+ G(z)&=A+Bq+C/q .
+\end{aligned}
+\end{equation}
+We use $\sigma=1$ unless a scale is specified, as for a shrinking
+well in \eqref{eq:smalllimit} or a distant one in
+Section~\ref{sec:doublewell}. A cycle has two
+turns $m<n$ in $z$, by convexity in $x,y$, with $F(m)>0>F(n)$.
+Each zero of $F$ between these turns gives an interior equilibrium,
+since the two branches have opposite velocities. There is just
+one such zero and its derivative is negative by positivity of
+the determinant $-F'$ at the equilibrium. We call the interval between
+the adjacent zeros of $F$ on either side of that equilibrium
+a well, allowing $0$ or infinity as endpoints. Write the positive
+speeds on the two branches as $v_+$ and $v_-$, so $v=v_+$ or
+$v=-v_-$. They satisfy
+\begin{equation}\label{eq:energy}
+ \frac{\dd}{\dd z}\frac{v_\pm^2}{2}=F\pm Gv_\pm,\qquad
+ \int_m^n G(v_++v_-)\,\dd z=0 .
+\end{equation}
+Unless $G\equiv0$, the damping changes sign. If $G\equiv0$ the
+energy integral excludes limit cycles. Thus two occupied sides
+require
+\begin{equation}\label{eq:BC}
+ BC=\sigma\beta(2-k)d<0
+\end{equation}
+because $\beta x^2+\alpha x+(2-k)d$ then has roots of opposite
+signs.
+
+At the Hamiltonian base the energy is $v^2+V(q)$ with
+\begin{equation}\label{eq:V}
+ V(q)=a q^3+b_1 q^2+c_1 q-\frac{d_1}{q},
+ \qquad
+ (a,b_1,c_1,d_1)=(-c_*/3,-b_*/2,-R,D^2)
+\end{equation}
+using the limiting coefficients. In particular $F=-zV'(z^2)$.
+On the original side $H=s(v^2+V)$ when $\sigma=1$.
+For $c_0<0$, $V'''=6a+6d_1/q^4>0$.
+Thus on each side there is at most one minimum and a double
+stationary point, if present, is a coalescence of a maximum and a
+minimum. For $c_0=0$ and $b_*<0$ the same argument applies
+when $d_1>0$, since $V'''=6d_1/q^4>0$. When $d_1=0$,
+$V''=-b_*>0$, so there is at most one stationary point and
+it is a simple minimum. For $c_0=0$ and $b_*>0$ we have
+$V''<0$ and hence no minimum.
+If $c_0=b_0=0$, then $V''(q)=-2d_1/q^3\le0$ on both
+sides, so neither side can contain a center.
+The line $x=0$ can contain equilibria only if $d_0=0$.
+There the two equilibria for $\rho_0>0$ are saddles, and
+$\rho_0=0$ gives one degenerate equilibrium. In the latter
+case a center requires $c_0<0$ and $b_0\ne0$.

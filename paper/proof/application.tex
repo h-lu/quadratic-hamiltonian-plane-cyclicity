@@ -1,0 +1,387 @@
+\section{Counting on both sides of the separating line}\label{sec:apply}
+
+In the coordinates of \eqref{eq:normal} for a simple real
+direction, we now locate all possible nests and apply the
+preceding estimates to each. When $c_0>0$
+there is only one possible nest, and we defer the count at a
+triangle to Sections~\ref{T:sec:normal}--\ref{T:sec:joint}.
+When $c_0\le0$ the two sides may require different scales,
+but the coefficients of \eqref{eq:normal} are common to both.
+By \eqref{eq:scaled} and \eqref{eq:BC},
+\[
+ BC/\sigma=\beta(2-k)d,\qquad \sgn B=s\sgn\beta .
+\]
+Thus the sign of $BC$ is the same on both sides, whereas
+$B$ changes sign if $\beta\ne0$. We use the first fact for
+the joint count and the second to compare stabilities.
+
+\subsection{Square-free leading part}\label{sec:squarefree}
+We begin with a bound that lets us pass from the turns in
+\eqref{eq:lienard} to limits in the original plane. It will
+also apply to the finite well at a double direction.
+At scale one, suppose the right turn $n$ is bounded.
+By $U(Q)>0$ at $Q=m^k$ we have $|D|/Q=O(1)$, as in
+\eqref{eq:smallturn}. Thus $|F(z)|\lesssim z$ and
+$\|G\|_\infty=o(1)$ on the turning interval. For either branch let
+$V_*(z)=\sup_{m\le w\le z}v_\pm(w)$. Integration of
+\eqref{eq:energy} from $m$ gives
+\begin{equation}\label{eq:finitebound}
+ V_*^2(z)\le C_1 z^2+2\|G\|_\infty z V_*(z),\qquad
+ |Y|\le |v|/z+|D|/Q=O(1),
+\end{equation}
+since $V_*(z)=O(z)$. The force converges uniformly, even if
+$m\to0$, by the factor $z$ in its bound.
+
+Suppose now that $d_0=0$, $\rho_0>0$ and $m\to0$ in a
+nest about a continued center. The right turn stays away from
+zero since it lies beyond that center. By \eqref{eq:energy}
+the limiting energy is zero, so the
+limiting graphs at positive $q$ are $y=\pm\sqrt{-V(q)/q}$.
+They approach $(0,\pm\sqrt{\rho_0})$. For each small
+$\delta>0$ the arc through the minimum between the cuts
+$q=\delta$ lies in $0<q\le\delta$ and takes every ordinate
+between those of the cuts. Passing to a Hausdorff limit and
+then letting $\delta\downarrow0$ gives the entire intervening
+segment on $x=0$. Compact invariance under $\dot y=\rho_0-y^2$
+excludes all further points of that line.
+
+For $c_0>0$ choose the line as in Section~\ref{sec:realthree},
+taking a side of the triangle when one exists. The center
+and the three saddles persist as the only finite equilibria,
+and only the continuation of the center can be surrounded by a
+cycle. At scale one $U(n^k)<0$ bounds $n$, so
+\eqref{eq:finitebound} applies. If $d_0\ne0$ the left turn
+stays away from zero. If $d_0=0$ then $\rho_0>0$ since
+there are four simple real critical points. Both turns belong
+to the same well since only the enclosed equilibrium lies
+between them. By \eqref{eq:finitebound} the integral of $Gv_\pm$
+on each branch is $o(1)$. Thus by \eqref{eq:energy} the limiting
+turns are on one level in the closure of the well.
+A limiting turn at a saddle gives the complete
+boundary, including the segment just described if $m\to0$.
+
+For four distinct critical values, Corollary~\ref{cor:generic}
+now gives the count. For three values, if the boundary is
+attained at the right saddle with $V<0$, the whole closed
+disk stays away from the line. For $K=\max(|A|,|B|,|C|)>0$
+each limit of $G/K$ is a nonzero combination of $1,q,1/q$
+whose disk mean is the function in \eqref{eq:Mflat}.
+Thus Lemmas~\ref{lem:flux}, \ref{lem:density}
+and \ref{lem:realthree} give the count. If the boundary is
+attained at the line, Proposition~\ref{prop:flat} applies.
+The remaining possibility for $c_0>0$ is the triangle.
+
+Suppose $c_0<0$. If $d_0=0$ and $\rho_0>0$ the level $H=0$
+consists of a line and an ellipse, with a two-saddle loop on
+each side. All four equilibria persist and account for all
+possible nests. Proposition~\ref{prop:flat} applies separately
+to the two wells since $V$ has a simple positive zero on
+either side. On each side \eqref{eq:limits} bounds the right
+turn, so at $m\to0$ the segment argument following
+\eqref{eq:finitebound} gives the whole loop.
+If $d_0\ne0$, all possible equilibria on either side stay
+away from the line and from infinity. Each occupied side has
+an ordinary well or a well splitting from a double root by
+$V'''>0$. Corollary~\ref{cor:regular} and
+Proposition~\ref{prop:cusp} apply. When $d_0=0$, $\rho_0<0$,
+the same conclusion holds because $U(q)<0$ uniformly for all
+sufficiently small $q$, using $-AD/q-D^2/q^2\le A^2/4$.
+This includes $H=x(y^2+(1-x)^2)$, whose center shares a value
+with two complex critical points. The remaining square-free case
+has $d_0=\rho_0=0$.
+
+\subsection{A multiple point on the line}\label{sec:multipleline}
+We continue with $c_0<0$ and $d_0=\rho_0=0$. Here we must
+distinguish a cycle tending to the full boundary through the
+origin from one shrinking to the origin itself.
+By reflecting $x$ and adjusting time and coordinates we may
+take $b_0>0$.
+The positive side has the main well of Proposition~\ref{prop:flat}
+with $\sigma=1$. In the boundary limit \eqref{eq:limits}
+bounds the right turn and \eqref{eq:finitebound} bounds $y$.
+The part of a limit on $x=0$ consists only of the origin, by
+$\dot y=-y^2$. Thus this limit is the entire homoclinic boundary
+at the degenerate equilibrium.
+
+We exclude a second nest on the positive side. If a positive
+root $q_e\to0$ of $U$ has negative derivative, then
+\[
+ b_*q_e+2c_*q_e^2+AD/q_e+2D^2/q_e^2<0 .
+\]
+It follows that $q_e=O(A^2)$, $|D|/q_e=O(|A|)$ and
+$|R|=O(A^2)$. At a corresponding minimum $Q<q_e$,
+\eqref{eq:smallturn} gives $|D|/Q=O(|A|)$. The right turn
+must stay before the next root, which is $O(A^2)$ in $q$
+since $U(K_0 A^2)>0$ at a sufficiently large fixed $K_0$ by these
+bounds. Hence $G=A+o(|A|)$ throughout, impossible. Here
+$A=0$ is already excluded by the displayed strict inequality.
+
+On the negative side put $S=R_++A^2$. At a left turn,
+$b_*<0$, $c_*<0$ imply
+\begin{equation}\label{eq:smallside}
+ R_-+Q+D^2/Q^2\lesssim S,\qquad S>0 .
+\end{equation}
+We claim $n^k=O(S)$. Otherwise the branches reach $z_*^k=K_0 S$
+for arbitrarily large fixed $K_0$. Up to that point
+$|G|\lesssim\sqrt S$ and $F\le z(C_0 S-c_2 z^k)$ with
+$c_2>0$ and constants independent of $K_0$ for small enough
+parameters. For the first inequality use $|B|K_0S=o(\sqrt S)$
+at fixed $K_0$. From \eqref{eq:energy},
+$\sup v_\pm\lesssim z_*\sqrt S$. Integration to $z_*$ gives
+$\Theta_\pm(z_*)\le z_*^2 S(C_3-c_3 K_0)$ with $c_3>0$,
+a contradiction. The sign change of $G$ now yields
+\[
+ |A|\le |B|n^k+|2-k|\,|D|/Q=o(\sqrt S).
+\]
+Thus $R>0$, $S\sim R$, $D=O(R^{3/2})$.
+Use \eqref{eq:scaled} again with $\sigma=1/R$, where $R$
+on the right denotes the old coefficient. The new limits are
+\begin{equation}\label{eq:smalllimit}
+ \begin{gathered}
+ R_{\rm new}=1,\qquad b_*\to-b_0,\qquad c_*\to0,\\
+ D_{\rm new}\to D_0,\qquad A_{\rm new},B_{\rm new},C_{\rm new}\to0 .
+ \end{gathered}
+\end{equation}
+The turns are bounded in the new scale. When $D_0=0$ this is
+the finite well of a parabolic two-saddle loop, after a fixed
+rescaling. Its only possible equilibrium with negative
+$U'$ is near the positive root of $1-b_0 q$.
+Indeed if $D_{\rm new}\ne0$ the only new positive root
+near zero is simple with positive derivative, as seen by
+$q=|D_{\rm new}|u$ after multiplying $U$ by $u^2$.
+Proposition~\ref{prop:flat} gives at most two cycles and
+requires $B_{\rm new}C_{\rm new}>0$ for a pair.
+When $D_0\ne0$ there is an ordinary or coalescing well if there
+are any cycles, since $V'''>0$, and the same conclusions follow
+from Corollary~\ref{cor:regular} and Proposition~\ref{prop:cusp}.
+By \eqref{eq:scaled} and \eqref{eq:smallside},
+$|D_{\rm new}|/Q_{\rm new}=R_{\rm old}^{-1/2}|D_{\rm old}|/Q_{\rm old}=O(1)$,
+so the argument of \eqref{eq:finitebound}
+gives $v_\pm=O(z)$ and $Y=O(1)$. Since $q$ is also bounded,
+\[
+ |x|=R_{\rm old}q=O(R_{\rm old}),\qquad
+ |y|=\sqrt{R_{\rm old}}\,|Y|=O(\sqrt{R_{\rm old}}).
+\]
+Thus the cycles shrink to the original degenerate point.
+
+\subsection{A double direction at infinity}\label{sec:doublewell}
+Now $c_0=0$ and we take $b_0>0$. The finite well is on the
+negative side. We must also allow a nest on the positive side
+whose equilibrium tends to infinity. For the rescaling in
+Section~\ref{sec:btlower} we include the case where the
+negative-side minimum and maximum have already coalesced
+at the base, even though then there is no center.
+Existence of the well or its coalescence implies $\rho_0>0$,
+since at the base the well equation on this side is
+$\rho_0-b_0q-d_0^2/q^2=0$.
+
+For $d_0=0$ the base has a parabolic two-saddle loop.
+In the original scale, for $d\ne0$ there is a simple root
+with positive derivative at $q\sim |d|/\sqrt{\rho_0}$
+on either side, by $q=|d|u$ in $u^2 U(q)=0$.
+These are all the roots approaching zero since at such
+a root $\rho_0+o(1)=d^2/q^2+O(|\alpha d|/q)$.
+Use zero as the corresponding endpoint for $d=0$.
+For $d_0\ne0$ all roots stay away from zero.
+
+On the negative side the finite well is the one in
+Proposition~\ref{prop:flat} for $d_0=0$ and is ordinary
+or coalescing for $d_0\ne0$. Any additional positive root
+tending to infinity on that side requires $c>0$ and has
+positive derivative, as is seen by dividing $U$ by $q^2$
+and using $1/q$. Thus it cannot be surrounded by a cycle.
+The left turn of the finite nest stays between its left
+endpoint and its equilibrium. The proof of Proposition~\ref{prop:flat},
+Corollary~\ref{cor:regular} or Proposition~\ref{prop:cusp} bounds
+the right turn in each case. For $d_0=0$ the argument following
+\eqref{eq:finitebound} therefore recovers the entire segment
+of the parabolic loop when $m\to0$.
+
+On the positive side the left endpoint $q_a$ in the original
+scale is the small root or zero just described if $d_0=0$.
+Otherwise it is the unique finite root, simple with positive
+derivative by strict increase of the limiting $U$.
+There is a further root
+with negative derivative precisely when $c<0$, and it is
+asymptotic to $b_0/|c|$. Take $\sigma=-c$ in this case. For a
+cycle on this side, $Q>\sigma q_a$. Since $|d|/q_a$
+is bounded for $d\ne0$, we obtain
+\[
+ |A|+|C|/Q=o(\sqrt{\sigma}),\qquad
+ |AD|/Q+D^2/Q^2=O(\sigma).
+\]
+Although $B=\beta/\sqrt{\sigma}$ has no prescribed bound,
+a cycle implies $B\to0$. Otherwise reverse time and velocity
+in \eqref{eq:lienard} if needed so $B\ge b_2>0$. Put
+$\epsilon_0=|A|+|C|/Q$. A negative contribution in
+\eqref{eq:energy} requires $q<\epsilon_0/B$. Up to this
+point $|G|\le2\epsilon_0$ and the speeds are bounded by the
+energy equation. The negative contribution is therefore $o(1)$.
+But $Q<\epsilon_0/B\to0$ and $n^k>q_e$, where the scaled
+equilibrium abscissa $q_e$ tends to $b_0$. Thus the increasing
+branch traverses any fixed $[q_1,q_2]\subset(0,b_0)$ with
+$q_1<q_2$. Its length in $z$ tends to $\sqrt{q_2}-\sqrt{q_1}>0$.
+Here $F>0$ and $v_+'=F/v_++G\ge G\ge c_2>0$ uniformly.
+Hence $v_+(z)\ge c_2(z-q_1^{1/k})$ on this interval and the
+integral of $Gv_+$ stays bounded away from zero, a contradiction.
+Proposition~\ref{prop:flat} now applies. Since $q_e<n^k=O(1)$
+and $q_e\to b_0>0$, we get $\max x\asymp1/\sigma$.
+In the original scale the minimum abscissa need not tend to
+infinity.
+
+\medskip
+\noindent\textbf{Joint count for both sides.}
+We now combine Sections~\ref{sec:squarefree}--\ref{sec:doublewell}
+for $c_0\le0$, including the coalescence without a center at
+$c_0=0$ considered above. On each side $s$ there is at most
+one occupied nest. Write $N_s$ for its count with multiplicity,
+zero if the side is empty. In the scale of that side the
+estimates give $N_s\le2$ and $N_s=2$ requires $BC>0$.
+When $BC>0$, the sign change in \eqref{eq:energy} gives a
+simple positive root of $Bq^2+Aq+C$. The other root is also
+positive since $C/B>0$. Two occupied sides would instead
+require $BC<0$ by \eqref{eq:BC}. Since $BC/\sigma$ is common
+to both sides, we obtain
+\begin{equation}\label{eq:joint}
+ N_s=2\ \Longrightarrow\ N_{-s}=0,\qquad N_++N_-\le2 .
+\end{equation}
+
+\input{figures/roots}
+
+\subsection{Stability in disjoint nests}\label{sec:disjoint}
+If both sides are occupied, each has one simple cycle by
+\eqref{eq:joint}. To decide which attracts we determine the
+sign of the trace $G(q_e^{1/k})$ at each equilibrium $q=q_e$.
+
+We first give the observation about averages in the form also
+needed in Section~\ref{sec:bt}. Consider a sequence of smooth
+fields converging to a Hamiltonian field near a nondegenerate
+center $E$, with continued equilibria $E_j$. Take observables
+$p_j\to p$ and positive densities $\mu_j\to 1$ smoothly.
+Suppose that the disk average of $p$ has negative derivative
+in increasing energy at the center. For cycles shrinking to $E$
+we then have, eventually,
+\begin{equation}\label{eq:centersign}
+ \frac{\int_{\mathrm{disk}}\mu_jp_j}{\int_{\mathrm{disk}}\mu_j}
+       <p_j(E_j).
+\end{equation}
+Indeed on a line through $E_j$ take the quotient of the two
+integrals on the region closed by a full turn and the radial
+segment, as a function of signed initial radius. Both integrals
+are divisible by the squared radius as in Lemma~\ref{lem:flux}.
+The quotient extends smoothly, has value $p_j(E_j)$ at zero
+and has negative second derivative near zero, by convergence
+and the positive quadratic term of the limiting energy.
+The two positions of the same cycle have opposite signs and
+equal quotients. Strict concavity proves \eqref{eq:centersign}.
+A positive derivative gives the reversed inequality.
+
+Suppose both sides are occupied. We claim that on either
+side the disk average $\xi_*$ of $q$ in the $(z,v)$
+plane satisfies
+\begin{equation}\label{eq:qsign}
+ \xi_*<q_e,\qquad q_e=\text{equilibrium value of }q .
+\end{equation}
+In every well of Corollary~\ref{cor:regular} or
+Proposition~\ref{prop:flat} we use its own scale. The limiting
+average $\xi$ decreases strictly by Lemma~\ref{lem:rational}
+or the two-saddle case of Lemma~\ref{lem:realthree}.
+At regular and boundary levels the actual average tends to
+this value by the energy estimate of Corollary~\ref{cor:regular}
+or by \eqref{eq:limits} and \eqref{eq:oneside}. At the center
+$\xi'(0)<0$ in energy measured from the minimum, so
+\eqref{eq:centersign} gives the strict inequality.
+In a coalescing well use
+\eqref{eq:scusp} and the observable $(q-q_c)/\eps$, which tends
+smoothly to $2\sqrt{p_*}\,X$. Its limiting area average is strictly
+decreasing with negative derivative at the center by
+Lemma~\ref{lem:btmoment} and its proof. The change of coordinates
+has constant Jacobian, so the same argument gives \eqref{eq:qsign}.
+
+By Jensen's inequality the average $\eta_*$ of $1/q$ satisfies
+$\eta_*>1/q_e$. Subtracting the zero area average of $G$ gives
+\[
+ G(q_e^{1/k})=B(q_e-\xi_*)+C(1/q_e-\eta_*) .
+\]
+Since $BC<0$, this trace has the sign of $B=s\beta/\sqrt\sigma$.
+The trace test of Section~\ref{sec:orbitgeometry}
+therefore gives opposite stabilities.
+
+\subsection{The part of a distant cycle at finite distance}\label{sec:trace}
+For a double direction we estimated the maximum abscissa of
+an escaping cycle in Section~\ref{sec:doublewell}. To distinguish
+the limits in Theorem~\ref{thm:positions} we also need the
+minimum before rescaling. We use the normalization
+\eqref{eq:normal} fixed in Section~\ref{sec:simultaneous}, with
+$c_0=0$, $b_0,\rho_0>0$. The endpoint $u_*$ is zero for
+$d_0=0$ and otherwise satisfies
+$\rho_0+b_0u_*-d_0^2/u_*^2=0$, $u_*>0$.
+Section~\ref{sec:realize} proves simultaneous realization.
+
+\input{figures/escape}
+
+\begin{proposition}\label{prop:double}
+For an escaping cycle we have $c<0$ eventually. With $\sigma=-c$,
+$q=\sigma x$, $Y=\sqrt{\sigma}y$, the scaled limits, after
+subselection, are
+\begin{align}
+ &(b_0,0),\quad
+ \{qY^2-b_0 q^2/2+q^3/3=h,\ q>0\},
+          \quad -b_0^3/6<h<0,\notag\\
+ &\{Y^2=b_0 q/2-q^2/3,\ 0\le q\le 3b_0/2\} .
+ \label{eq:remotelevels}
+\end{align}
+For the last limit record also $u=\lim\min_\Gamma x$
+in $[u_*,\infty]$. Escape is uniform for the first two types
+and for $u=\infty$. For $u<\infty$ the finite accumulation set
+is as follows. Write $V_+(x)=-b_0x^2/2-\rho_0x-d_0^2/x$ for
+$x>0$. If $u>0$, it is
+\begin{equation}\label{eq:remotegraph}
+ x\ge u,\qquad
+ x(y+d_0/x)^2=V_+(u)-V_+(x).
+\end{equation}
+If $u=0$, it consists of $y^2=\rho_0+b_0x/2$ for $x>0$
+together with the segment $x=0$, $|y|\le\sqrt{\rho_0}$.
+\end{proposition}
+\begin{proof}
+By the positive-side analysis of Section~\ref{sec:doublewell},
+whether $d_0$ vanishes or not, we have
+\[
+ Q/\sigma>q_a,\qquad q_a\to u_*,\qquad
+ |D|/Q=O(\sqrt{\sigma}),\qquad B\to0 .
+\]
+Here $q_a$ is the original positive endpoint, taken to be
+zero when $d=0$. Hence
+\[
+ |F(z)|\lesssim z(\sigma+z^k),\qquad
+ |G(z)|\lesssim\sqrt{\sigma}+z^k
+\]
+on the bounded turning interval in scaled variables. Integrate
+\eqref{eq:energy} from $m$ up to $z$, taking a supremum of the
+speed on that interval. The resulting quadratic inequality gives
+$v_\pm\lesssim z\sqrt{\sigma+z^k}$. Hence
+$|Y|\lesssim\sqrt{\sigma+q}$ and $|y|\lesssim\sqrt{1+x}$.
+Now \eqref{eq:limits} gives \eqref{eq:remotelevels} for $q>0$,
+and the bound on $Y$ gives the sole possible point at $q=0$.
+For the outer limit we pass to a further subsequence on which
+$\min_\Gamma x=Q/\sigma\to u\in[u_*,\infty]$. The bound on $y$
+gives a bounded point on the cycle whenever the minimum stays
+bounded.
+
+For $0<u<\infty$ use \eqref{eq:energy} with scale one on
+bounded intervals in $x$ starting from the minimum. The damping
+tends uniformly to zero and the limiting energy is $V_+(u)$.
+Since the right turn tends to infinity, the two branches give
+exactly \eqref{eq:remotegraph}. For $u=0$ the bound on $y$
+and $|d|/x=O(1)$ allow the same integration from the moving
+minimum. The force converges uniformly up to that endpoint,
+as it has a factor $z$, and the initial limiting energy is zero.
+This gives the asserted two branches for positive $x$.
+On $x=0$ the connecting part contains the intervening segment
+by continuity from the minimum along both branches. More
+explicitly, one may first intersect the two branches with
+$x=\delta>0$ and then let $\delta$ decrease to zero. No larger
+set on the line is possible because every finite limiting
+trajectory on it stays bounded in both time directions by
+$|y|\lesssim\sqrt{1+x}$, and satisfies $\dot y=\rho_0-y^2$.
+\end{proof}

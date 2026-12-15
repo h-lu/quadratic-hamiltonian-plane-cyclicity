@@ -1,0 +1,171 @@
+\subsection{One direction for prescribed regular ovals}\label{sec:lines}
+The secant construction of Lemma~\ref{lem:interpolate} uses
+the first variation of the flux. When the centroids in an
+annulus are collinear or even coincide, we choose a straight
+line of fields along which a higher variation has simple
+zeros at the prescribed ovals.
+
+\begin{proposition}\label{prop:lines}
+At a nontriangular base let two distinct regular ovals be given,
+in the same or different original period annuli. At a triangular
+base let three distinct regular ovals be given. There is a fixed
+real quadratic field $Y$ such that $X_H+tY$ has hyperbolic
+cycles approaching all the specified ovals as $t\downarrow0$.
+In a single nest either alternating order of stability is
+possible. In two nests either cycle may be the attracting one,
+with the other repelling.
+\end{proposition}
+\begin{proof}
+\textbf{Case 1. Nontriangular bases with a simple real direction.}
+Lemma~\ref{lem:interpolate} applies for three simple real
+directions with four distinct critical values and also for
+$c_0<0$ with $d_0\ne0$. When $c_0=0$ and $d_0\ne0$, the finite well
+lies on just one side. Formula \eqref{eq:centroid} and
+Lemma~\ref{lem:rational} with $a=0$, $d_1>0$ in \eqref{eq:V}
+give the same transverse secant on that side, so we can use
+\eqref{eq:perturb}.
+
+For three real directions and three distinct critical values,
+Section~\ref{sec:normalform} gives $d_0=0$ and $\rho_0>0$.
+We treat all the remaining cases with $d_0=0$ together.
+Write $f(x)=\rho_0+b_0x+c_0x^2$ and $L(x)=a+b x$.
+For free real coefficients $a,b,\gamma$ and $\kappa=\pm1$
+consider the line
+\begin{equation}\label{eq:oddline}
+ \begin{aligned}
+ \dot x&=(2+\kappa t)xy+2t x L(x)+t \gamma,\\
+ \dot y&=f(x)-y^2-2t(L(x)+xL'(x))y .
+ \end{aligned}
+\end{equation}
+The affine divergence $\kappa t y$ has zero mean on each disk
+bounded by an unperturbed oval. With $k=2+\kappa t$ use the shear
+$y_{\rm new}=y_{\rm old}+2t L(x)/k$. Then \eqref{eq:normal}
+has $d=t \gamma/k$ and
+$\alpha+\beta x=-2\kappa t^2 L(x)/k$. Thus the velocity
+coefficient of \eqref{eq:lienard} at scale one is exactly
+\[
+ -\frac{\kappa t^2}{k}\left(2L(x)+\frac{\gamma}{x}\right),\qquad
+ x=s q .
+\]
+On a regular disk the averages of $x,1/x$ in the limiting
+$(z,v)$ plane are $(s\xi,s\eta)$. For $c_0\le0$ their curve
+on either side has nonzero first coordinate derivative and
+strict curvature by Lemma~\ref{lem:rational}. For $c_0>0$
+with $d_0=0$, Lemma~\ref{lem:realthree} gives nonzero curvature
+and $\xi'>0$ at interior energies if the right barrier is lower,
+$\xi'<0$ if the line is lower. Equality of the barriers would
+give a triangle.
+
+Thus a secant gives the two desired simple zeros. For targets
+on opposite sides $c_0<0$, so the secant slope is positive
+and both tangent slopes are negative by Lemma~\ref{lem:rational}.
+Choose $a,b,\gamma$ so that $2a+2b(s\xi)+\gamma(s\eta)=0$ is
+the secant equation. The regular flux argument of
+Lemma~\ref{lem:flux}, divided by $t^2$, gives the two simple
+cycles. The choice $\kappa=\pm1$ gives either stability order.
+
+\medskip\noindent\textbf{Case 2. A triple direction.}
+In the finite coordinates of \eqref{eq:BT} choose an affine
+function $L$ of $y$, a free coefficient $\gamma\in\R$
+and $\kappa=\pm1$. Take
+\begin{equation}\label{eq:BTline}
+ \dot x=y^2-y+t(\kappa x^2/2-xL'(y)),\qquad
+ \dot y=x+t(\gamma x^2+L(y)).
+\end{equation}
+For $\mu=\exp(-\kappa t y)$ the exact weighted divergence
+divided by $\mu$ is $-\kappa t^2(\gamma x^2+L(y))$.
+The change of variables following \eqref{eq:BTflux} gives
+$(y,x^2)=((1-z)/2,v^2/8)$. By the proof of
+Lemma~\ref{lem:btmoment} the disk means of $v^2$ and
+$z(z^2-1)$ agree. Thus the curve of disk means of $y,x^2$
+has strict curvature and a strictly increasing first coordinate
+with nonzero derivative. With bars denoting disk means, choose
+$L,\gamma$ so that $L(\bar y)+\gamma\overline{x^2}=0$ is the secant
+through the two targets. The flux divided by $t^2$ has two simple limiting
+zeros. Again $\kappa$ can take either sign.
+
+\medskip\noindent\textbf{Case 3. A triangle.}
+With $s$ as in \eqref{T:eq:area}, let $p,q,\lambda$ be chosen
+so that
+\begin{equation}\label{eq:pencilinter}
+ N(s)+pM(s)+q-\tfrac{27}{2}\lambda\e^s
+\end{equation}
+vanishes at the three given levels. Such a choice exists uniquely
+by \eqref{T:eq:skipped} in Section~\ref{T:sec:prescribed}.
+The four-function bound of Lemma~\ref{T:lem:ect} gives
+simplicity and the bound for $1,M,N$ excludes $\lambda=0$.
+Put
+\[
+ U=5/2-p,\qquad K_*=2q+3U-3 .
+\]
+To obtain a multiple of \eqref{eq:pencilinter} in
+\eqref{T:eq:openflux}, we will prescribe $[t^2]d=\lambda U$
+and $[t^3]D=\lambda K_*$ after normalization to
+\eqref{T:eq:normal}. We choose a real root $h$ of
+\begin{equation}\label{eq:linecubic}
+ h^3-h^2/2+\lambda(U+1/2)h-K_*\lambda^2=0
+\end{equation}
+and set $g=U+(h^2-h/2)/\lambda$. In the original triangle
+coordinates use
+\begin{equation}\label{eq:pencil}
+ \begin{aligned}
+ \dot x&=x\big((1+tg)x+(2-t)y-1+2th\big)+2th y+t(\lambda-h),\\
+ \dot y&=y\big(1+t(1-2h)-2(1+tg)x-(1+t)y\big)-2\lambda t .
+ \end{aligned}
+\end{equation}
+For the affine change of variables set
+\[
+ L=1+tg,\qquad \omega=\frac{2th L}{2-t},\qquad
+ T=1+\frac{4t^2h(1+2g)}{4-t^2} .
+\]
+Take new coordinates $X=(Lx+\omega)/T$, $Y=y/T$ and divide the
+field by $T$. Direct substitution gives \eqref{T:eq:normal}
+with
+\begin{equation}\label{eq:penconvert}
+ \begin{aligned}
+ (a,b,c)&=(1+t,1,1-t),\qquad D=\frac{t(T-1)}{2T},\\
+ d&=\frac{\omega^2+\omega(1-2th)+Lt(\lambda-h)}{T^2},
+             \qquad e=-2\lambda t/T^2 .
+ \end{aligned}
+\end{equation}
+Thus $e=-2\lambda t+O(t^3)$ and
+\[
+ d=\lambda t+(h/2-h^2+g\lambda)t^2+O(t^3),\qquad
+ D=h(g+1/2)t^3+O(t^4).
+\]
+The choice of $g$ gives $[t^2]d=\lambda U$, and
+\eqref{eq:linecubic} is precisely $h(g+1/2)=\lambda K_*$
+after substitution and multiplication by $\lambda$.
+Here $b_i=a_i-1$, so $\sum b_i d_i=t(d-f)=O(t^3)$
+with $f=D-d-e$.
+Using the coefficients $k_i$ of the linear form in
+\eqref{T:eq:coordinate}, we obtain
+\[
+ [t^3]\Bigl(D,\sum b_i d_i,\sum b_i^2d_i,\sum b_i d_i k_i\Bigr)
+   =(\lambda K_*,2\lambda U,2\lambda,-2\lambda^2).
+\]
+Thus \eqref{T:eq:openflux} with parameter $t$ and
+\eqref{T:eq:RCJ} give the cubic coefficient of the normalized
+outward flux
+\[
+ -2\lambda K_*+2\lambda U R+2\lambda C-2\lambda^2 J_0
+   =-4\lambda\big(N+pM+q-\tfrac{27}2\lambda\e^s\big).
+\]
+All lower coefficients vanish. The simple zeros give the
+three cycles, and $t\mapsto-t$ reverses their stabilities.
+\end{proof}
+
+For an explicit straight line take $t=427\eps$ and
+$(\lambda,g,h)=(6,-148,174)/427$ in \eqref{eq:pencil}.
+Then $427$ times \eqref{eq:pencilinter} is
+\[
+ 94+70M+427N-81\e^s .
+\]
+For $(\lambda_0,\lambda_1,\lambda_2,\lambda_3)=(94,70,427,-81)$
+use \eqref{T:eq:checkcoeff}--\eqref{T:eq:tail} with $C_*=672$.
+The product $(94+70M+427N-81\e^s)\Area_0$ takes values in
+$(0.685,0.686)$, $(-0.152,-0.151)$,
+$(0.237,0.238)$ and $(-22,-21.999)$ at the four positions
+in \eqref{T:eq:tests}, respectively.
+Thus one fixed direction with integer coefficients
+produces three cycles at distinct regular levels.

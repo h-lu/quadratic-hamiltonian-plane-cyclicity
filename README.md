@@ -2,7 +2,7 @@
 
 **Haibo Lu · Shanghai Institute of Technology**
 
-[Read the 63-page illustrated preprint](manuscript.pdf) · [Download the TeX and figure-reproduction bundle](manuscript-tex.zip) · [Verify the downloads](SHA256SUMS)
+[Read the 63-page illustrated preprint](manuscript.pdf) · [Browse the TeX sources](paper) · [Browse the mathematical checks](checks) · [Verify the downloads](SHA256SUMS)
 
 ## The question
 
@@ -36,20 +36,30 @@ A reading route: **p. 3** shows how three cycles can approach two positions, **p
 - The number three at the triangular base has precedents: [Iliev (1996)](https://doi.org/10.1006/jdeq.1996.0097) proved cyclicity three for the open annulus, and [Xiong, Han and Xiao (2021)](https://doi.org/10.1016/j.jde.2021.01.016) constructed at least three cycles from the triangle itself. The contribution here is the joint, sharp whole-plane upper count and the prescribed simultaneous limits, not the first construction of three cycles.
 - [Gavrilov and Iliev (2002)](https://doi.org/10.4153/CJM-2002-038-6) studied bifurcation at infinity in families with a receding focus. The present manuscript counts escaping cycles together with finite ones and distinguishes the scaled geometry from the finite accumulation sets in the double-factor case.
 
-## Build and reproduce the figures
+## Source files and reproducibility
 
-The source bundle contains the complete manuscript, all four TikZ figures, the plotting-coordinate generator and a detailed build README. No external images or network access are required once the TeX packages are installed.
+No ZIP is needed. Browse the files on GitHub or clone the repository.
+
+| Path | Contents |
+| --- | --- |
+| [`manuscript.pdf`](manuscript.pdf) | The 63-page illustrated A4 preprint |
+| [`paper/`](paper) | Complete TeX sources; entry point: [`paper/core.tex`](paper/core.tex) |
+| [`paper/figures/`](paper/figures) | The four TikZ figures, plotting-coordinate generator and checked coordinates |
+| [`checks/`](checks) | Three Python scripts for algebraic identities and rational sign tests, with expected output |
+| [`SHA256SUMS`](SHA256SUMS) | Checksums of the manuscript, source files and accompanying checks |
+
+Run from the repository root:
 
 ~~~sh
 sha256sum -c SHA256SUMS
-unzip manuscript-tex.zip -d manuscript-source
-cd manuscript-source
-export SOURCE_DATE_EPOCH=1797292303 TZ=Asia/Tokyo
-for pass in 1 2 3; do
-  pdflatex -interaction=nonstopmode -halt-on-error -file-line-error core.tex
-done
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+make checks
+make figures
+make paper
 ~~~
 
-The output is `core.pdf`. With the reference TeX Live 2025 toolchain, the clean build matches the released PDF byte for byte. An optional `python3 -B figures/geometry.py` regenerates `figures/paths.tex` using the Python standard library. The generator checks the plotted sample coordinates, not the paper's theorems.
+`make paper` needs pdfLaTeX and the packages listed in the [build notes](paper/README.md); no Python packages or external graphics are needed to compile the manuscript. The output is `build/core.pdf`. With the reference TeX Live 2025 toolchain it matches the released PDF byte for byte. `make figures` checks the generated coordinates without touching the source tree. The scripts check selected algebraic identities and exact rational enclosures; they do not replace the paper's proofs.
 
-**Version:** v1.0.0. This repository contains the preprint and its source; it does not claim journal acceptance or formal verification of the manuscript.
+**Version:** v1.0.1 reorganizes the reproducibility materials as browsable files; the preprint is unchanged from v1.0.0. This repository does not claim journal acceptance or formal verification of the full manuscript.

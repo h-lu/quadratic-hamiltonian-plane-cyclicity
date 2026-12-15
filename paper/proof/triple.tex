@@ -1,0 +1,563 @@
+\section{A triple direction at infinity}\label{sec:bt}
+
+It remains to consider the nontriangular case in which $H_3$
+has no simple real factor. Then $H_3$ is a cube of a linear
+form up to a constant. Normalizing the quadratic part at the
+center gives the Bogdanov--Takens Hamiltonian
+$x^2/2+y^2/2-y^3/3$, up to affine and time changes.
+We use the two finite equilibria to distinguish bounded cycles
+from escaping ones. For each nest we derive a bound of two and
+retain the restrictions on the coefficients needed to count
+both nests together in Section~\ref{sec:btjoint}.
+
+\subsection{Coefficient restrictions from the finite nest}\label{sec:btfinite}
+Every nearby field can be written
+\begin{equation}\label{eq:BT}
+ \dot x=y^2-y+x(a+by+cx),\qquad
+ \dot y=x(1+dx+ey),\qquad (a,b,c,d,e)\to0 .
+\end{equation}
+Indeed first place the continued equilibria at $(0,0),(0,1)$.
+On $x=0$ the two components are multiples of $y(y-1)$.
+A shear of $y$ by $x$ makes the second multiple zero, and
+rescalings normalize the two coefficients of $y(y-1)$ and $x$.
+These operations are nonsingular near the base. A cycle meeting
+$x=0$ has two crossings with opposite signs of $\dot x=y(y-1)$.
+Exactly one of $0,1$ lies between the crossing ordinates.
+By Section~\ref{sec:orbitgeometry} the enclosed equilibrium
+cannot be the saddle $(0,1)$, so it is $(0,0)$. One crossing
+has $0<y<1$. Every other cycle lies entirely on one side.
+
+For a cycle meeting the line, start at the crossing $(0,y_0)$ with
+$0<y_0<1$ and follow both half-orbits to the next intersections
+with $x=0$. On compact subintervals this is regular. For
+$y_0\to0$ it follows in polar coordinates about the equilibrium.
+For $y_0\to1$ the downward ray lies strictly in the sector between
+the two inner separatrices at the saddle. In straightened
+coordinates the two arcs leave a fixed saddle box through points
+tending to the corresponding outgoing and incoming separatrices.
+Their continuations reach the negative ray transversely near
+$y=-1/2$. Thus the entire cycle stays bounded and tends to the
+center, a regular oval or the homoclinic loop.
+
+Put $\lambda=2c+e$. On a fixed neighborhood of this disk take
+\begin{equation}\label{eq:BTflux}
+ \mu=\exp\left(-\lambda\int_0^y\frac{\dd t}{1+et}\right),
+ \qquad
+ \mu^{-1}\Div(\mu X)=a+by-\frac{\lambda d\,x^2}{1+ey}.
+\end{equation}
+If $a=b=\lambda d=0$ the weighted field is Hamiltonian there
+and these cycles are not isolated. Otherwise normalize by
+$K_f=\max(|a|,|b|,|\lambda d|)$. The base is equivalent to
+\eqref{eq:btpotential} by $z=1-2y$, $v=-2\sqrt 2\,x$ and
+time $t/\sqrt 2$. Hence Lemma~\ref{lem:btmoment} applies to
+the normalized limits in \eqref{eq:BTflux}. In particular
+\begin{equation}\label{eq:finite}
+ \begin{aligned}
+ \text{one or more finite cycles}&\ \Longrightarrow\
+              |a|\lesssim |b|+|\lambda d|,\\
+ \text{two finite cycles}&\ \Longrightarrow\
+              |a|+|b|\lesssim|\lambda d|.
+ \end{aligned}
+\end{equation}
+The first inequality follows also by integrating
+\eqref{eq:BTflux}. For the second, if the normalized last
+coefficient tended to zero the limiting test would involve
+only $1,z$, giving at most one cycle.
+
+\subsection{The reciprocal chart}
+We turn to cycles disjoint from $x=0$ and first take $x>0$.
+Interchanging $x$ with $-x$ and reversing time preserves
+\eqref{eq:BT}, so the other side is covered as well. In the variables $u=y/x$, $z=1/x$ put
+\begin{equation}\label{eq:slopepolys}
+\begin{gathered}
+ P=1+u^2-au,\qquad C=u^2+bu+c,\qquad D=d+eu,\\
+ R=C+(u-a)D,\qquad N=uC-D=uR-PD,\\
+ J(0)=1,\qquad J'/J=(u-a)/P,\qquad Z=z/J .
+\end{gathered}
+\end{equation}
+Here $P>0$ on the real line. After multiplying the vector field
+by $z/(P J)>0$ we get
+\begin{equation}\label{eq:project}
+ u'=Z-F(u),\qquad Z'=-Zg(u),\qquad
+ F=\frac N{P J},\qquad g=\frac R{P^2 J}.
+\end{equation}
+Indeed $\dot u=P-N/z$, $\dot z=-C-(a-u)z$.
+This change uses the slope about a finite equilibrium as in the
+generalized Li\'enard reductions of \cite[\S5]{Zeg}.
+
+\begin{lemma}\label{lem:remote}
+A cycle on $x>0$ requires two simple real roots $h-L<h+L$
+of $R$, both tending to zero. It surrounds the equilibrium at
+$h+L$. On all such cycles $u\to0$ and $Z\to0$ uniformly.
+There cannot be cycles on both $x>0$ and $x<0$ avoiding the line.
+\end{lemma}
+\begin{proof}
+At a minimum of $u$ we have $Z=F>0$ and
+$u''=-Zg>0$. The maximum has the opposite sign of $g$.
+Consequently the minimum is between the two roots and the
+maximum is to their right. For each intermediate $u$, the
+line $u=\text{constant}$ has opposite crossing directions at
+the two heights, one below and one above $F(u)$.
+There are only two crossings since $Z-F$ is increasing in $Z$.
+In particular $F>0$ over the projection of the cycle, and
+the positive determinant equilibrium is the one at $h+L$.
+
+The roots tend to zero since
+\[
+ R=(1+e)u^2+(b+d-ae)u+c-ad .
+\]
+On the upper branch $Z>F$ the height increases up to $h+L$
+and then decreases. The lower branch has the reverse monotonicity,
+so the upper height at $h+L$ is the largest. On the interval
+between the minimum and $h+L$, let $M_0=\max F$. Because
+$\dd Z/\dd u=-Zg/(Z-F)$,
+\[
+ (Z-M_0)_+^2\big|_{h+L}
+ \le 2 Z_{\max}\int_{h-L}^{h+L}|g|\,\dd u .
+\]
+Both $M_0$ and the integral tend to zero. Thus $Z_{\max}\to0$.
+The projection cannot reach any fixed small positive $u_0$,
+since there $F(u_0)\to u_0^3/(1+u_0^2)^{3/2}>0$.
+This proves uniform escape.
+
+By Section~\ref{sec:orbitgeometry}, the equilibrium enclosed by
+each proposed cycle has no real eigendirection; the enclosed
+equilibria on the two sides are distinct from the origin and
+from each other. A quadratic field has at most two equilibria with
+nonreal eigenvalues. Along a line through two such points
+the normal velocity is a quadratic with two simple roots,
+so its derivatives there have opposite signs. At either point
+the sign measured with a consistently oriented tangent and
+normal is independent of the line, since there is no real
+eigendirection. Three points would give three pairwise opposite
+signs. The equilibrium at $(0,0)$ already has nonreal eigenvalues,
+so at most one further nest is possible.
+\end{proof}
+
+\subsection{The coefficients after centering the two roots}
+In the presence of a distant cycle put $u=h+Ls$, $Z=L^3 w$,
+and divide the vector field in these variables by $L^2$.
+Denote $F(h+Ls)/L^3$ by $\mathcal F(s)$ and $g(h+Ls)/L^2$
+by $\mathcal G(s)$. Then
+\begin{equation}\label{eq:scaledproject}
+ \begin{gathered}
+ s'=w-\mathcal F(s),\qquad w'=-w\mathcal G(s),\\
+ \mathcal G(s)=(s^2-1)M(s),\qquad
+ M=\frac{1+e}{P^2J}\Big|_{u=h+Ls}.
+ \end{gathered}
+\end{equation}
+Here $M\to1$ smoothly on fixed intervals and uniformly over
+the projection of every cycle by Lemma~\ref{lem:remote}.
+Write $F_0=\mathcal F(1)>0$ and
+$V(s)=\int_1^s\mathcal G(t)\,\dd t$. At $u=h+Ls$ we have
+$F'(u)=L^2\mathcal F'(s)$ and $g(u)=L^2\mathcal G(s)$.
+Thus on each inverse branch of $V$ the derivative of $\mathcal F$
+with respect to $V$ is $\mathcal F'(s)/\mathcal G(s)=F'(u)/g(u)$.
+Polynomial division gives
+\begin{align}
+ \frac{F'}g&=\frac{P N'-(P'+u-a)N}{R}
+    =\kappa_0+\alpha_0 u+\frac{\beta_0 u+\gamma_0}{R},
+       \label{eq:divide}\\
+ \frac{\mathcal F'}{\mathcal G}
+   &=\kappa+\alpha s+\frac{\beta s+\gamma}{s^2-1},\label{eq:fratio}\\
+ \kappa&=\kappa_0+\alpha_0 h\to3,\quad
+ \alpha=\alpha_0 L,\quad
+ \beta=\frac{\beta_0}{(1+e)L},\quad
+ \gamma=\frac{\beta_0 h+\gamma_0}{(1+e)L^2} .\label{eq:scaledcoeff}
+\end{align}
+Multiplying by $\mathcal G$ first, we obtain the identity
+\begin{equation}\label{eq:regularquotient}
+ \mathcal F'-\kappa\mathcal G
+   =M(s)\bigl[\alpha s(s^2-1)+\beta s+\gamma\bigr],
+\end{equation}
+valid also at $s=\pm1$.
+For use in comparing the two nests, the original coefficients
+satisfy
+\begin{equation}\label{eq:jetBT}
+ \alpha_0=-\frac{a+b}{1+e},\qquad
+ (\beta_0,\gamma_0)=(-b,-\lambda)+o(|a|+|b|+|\lambda|).
+\end{equation}
+Indeed the numerator in \eqref{eq:divide} equals
+$R+P N'-P'N-PC$. The last three terms together are
+\[
+ -(a+b)u^3+(2-2c+e)u^2+(ac+b+2d)u-ad-e .
+\]
+The two remainder coefficients vanish identically for
+$a=b=\lambda=0$. Their first derivatives at the base therefore
+give the indicated error also when these three coefficients
+are much smaller than $c,d$. In particular $\alpha=o(L)$ and
+$L\beta=o(1)$.
+
+\subsection{A necessary condition and a size bound}
+Since $L\to0$, the estimate $u\to0$ alone gives no uniform
+bound on the rescaled slope $s$. We bound its range in terms
+of the coefficients of \eqref{eq:fratio} and obtain a necessary
+condition on the same coefficients for a distant cycle.
+
+\begin{lemma}\label{lem:balance}
+On a sequence with a distant cycle of maximum $s=n$ we have
+\begin{equation}\label{eq:balance}
+ |\gamma|\lesssim|\beta|+|\alpha|,\qquad n=O(1+|\beta|).
+\end{equation}
+If $\beta\ne0$ and $\alpha=o(|\beta|)$, then eventually
+\begin{equation}\label{eq:mstar}
+ 1/3<-\gamma/\beta<1 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+\textbf{Step 1. Equal values on two branches.}
+We first show there are $-1<l<1<r$ such that
+\begin{equation}\label{eq:equal}
+ V(l)=V(r),\qquad \mathcal F(l)=\mathcal F(r).
+\end{equation}
+Indeed in $y=\log w$ and reversed time the system is
+$s'=\mathcal F(s)-\e^y$, $y'=\mathcal G(s)$.
+The two arcs on either side of $s=1$ give positive functions
+$v_l(y),v_r(y)$ of $y$ equal to $V(s)$, both zero at the same
+two endpoints. They solve
+\[
+ \frac{\dd v_i}{\dd y}=\mathcal F_i(v_i)-\e^y ,
+\]
+where $\mathcal F_i$ is evaluated on the corresponding inverse
+branch of $V$. Since $\mathcal G\to s^2-1$ on $[-1,3]$,
+we have $V(3)>V(-1)$ eventually. Thus the right inverse up to
+$V(-1)$ takes values in $[1,3)$, independently of $n$. The difference
+$v_r-v_l$ satisfies a linear equation with forcing
+$\mathcal F_r(v_l)-\mathcal F_l(v_l)$ and coefficient the
+divided difference of $\mathcal F_r$ at $v_r,v_l$. This coefficient
+is integrable up to the endpoints since both functions vanish
+linearly there by transversality and the inverse derivative at
+zero is $O(v^{-1/2})$. A strict constant sign of the forcing is impossible
+by the integrating factor. This proves \eqref{eq:equal}.
+
+By both equalities in \eqref{eq:equal} and the regular
+identity \eqref{eq:regularquotient},
+\[
+ 0=\int_l^r(\mathcal F'-\kappa\mathcal G)\,\dd s
+   =\int_l^r M(s)\bigl[\alpha s(s^2-1)+\beta s+\gamma\bigr]\,\dd s .
+\]
+Hence
+\begin{equation}\label{eq:avg}
+ 0=\gamma+\beta\langle s\rangle+
+         \alpha\langle s(s^2-1)\rangle ,
+\end{equation}
+where the brackets denote the average with weight $M$ on $[l,r]$.
+This proves the first bound of \eqref{eq:balance}.
+For turns of the limiting cubic potential,
+$(l+r)/2$ is between $1/2$ and $1$, strictly less than one
+except at the minimum. Away from the minimum this proves
+\eqref{eq:mstar} by compactness. For coalescing turns set
+$t=(r-l)/2$. The identity $\int_l^r(s^2-1)M=0$ gives
+$1-\langle s\rangle=\tfrac12\langle(s-1)^2\rangle\asymp t^2$.
+Also $\langle s(s^2-1)\rangle=\langle(s-1)(s^2-1)\rangle=O(t^2)$.
+Thus \eqref{eq:mstar} is strict even for these turns.
+
+\textbf{Step 2. The extent of the cycle.}
+Write $B_0=1+|\beta|$. On $[-1,1]$ we have
+$\mathcal F=F_0+O(B_0)$ by \eqref{eq:regularquotient}.
+On $1\le s\le n$, $|\alpha|s=o(1)$ by Lemma~\ref{lem:remote}.
+Integrating \eqref{eq:regularquotient} gives
+\begin{equation}\label{eq:cubicgrowth}
+ \mathcal F(s)\ge F_0+c_1 s^3-C_1 B_0^3
+\end{equation}
+for positive constants $c_1,C_1$, by absorbing $O(B_0s^2)$.
+As in Lemma~\ref{lem:remote},
+$(w_{\max}-\max_{[-1,1]}\mathcal F)_+^2
+ \le 2w_{\max}\int_{-1}^1|\mathcal G|\,\dd s$.
+Consequently
+\begin{equation}\label{eq:wmax}
+ w_{\max}\le F_0+C_2(B_0+\sqrt{F_0}) .
+\end{equation}
+At the right turn $w(n)=\mathcal F(n)$, so
+$n^3\lesssim B_0^3+\sqrt{F_0}$ by \eqref{eq:cubicgrowth}--\eqref{eq:wmax}.
+Thus $n=O(B_0)$ if $F_0=O(B_0^6)$.
+Otherwise take $F_0/B_0^6\to\infty$. On the right upper branch
+$w\ge\mathcal F\ge F_0/2$, $w-\mathcal F\lesssim\sqrt{F_0}$.
+Hence $-\dd w/\dd s\gtrsim\sqrt{F_0}\,\mathcal G$.
+The total drop is $O(\sqrt{F_0})$ by
+\eqref{eq:cubicgrowth}--\eqref{eq:wmax}, so
+$\int_1^n\mathcal G=O(1)$ and $n$ stays bounded.
+\end{proof}
+
+\subsection{Uniqueness by monotonicity on the two branches}\label{sec:btmonotone}
+If $\beta\ne0$ and $\alpha=o(|\beta|)$ there is at most one
+distant cycle. To see this, take the largest of any proposed
+finite collection and put $m_*=-\gamma/\beta$.
+By \eqref{eq:mstar}, for $-1<s\le n$, $s\ne1$,
+\[
+ \left(\frac{\mathcal F'}{\mathcal G}\right)'
+   =\alpha-\beta\frac{(s-m_*)^2+1-m_*^2}{(s^2-1)^2}.
+\]
+The fraction is bounded below by $c/(1+n)^2$ for an absolute
+$c>0$. For $s\ge0$ the numerator is at least $(s-1)^2$,
+and for $-1<s<0$ it is at least one. Moreover
+\[
+ \frac{|\alpha|(1+n)^2}{|\beta|}
+ \lesssim \frac{|\alpha|}{|\beta|}+|\alpha\beta|\longrightarrow0
+\]
+by Lemma~\ref{lem:balance} and \eqref{eq:scaledcoeff}.
+Hence the derivative has the same strict sign on both sides of $s=1$.
+
+The quotient in \eqref{eq:fratio} can have a pole at $s=1$.
+Monotonicity on each side then gives no comparison across the
+pole. In the notation of Zegeling, \cite[Lemma 1(iii), p.~75]{Zeg93}
+requires $f(0)(f/g)'(x)<0$ for $x\ne0$, whereas
+\cite[Theorem 5.1(iii)]{Zeg} states monotonicity of $f/g$ on
+the whole interval. For the history of the uniqueness problem
+see Zhang \cite{Zhang}. We use the two branches of
+Lemma~\ref{lem:balance} separately and compute the sign of the
+log multiplier in \eqref{eq:chord}--\eqref{eq:btmult}.
+
+\begin{lemma}\label{lem:chord}
+Let $v'=f(v)-\psi(y)$ on $a<y<b$, with $v(a)=v(b)=0$,
+$v>0$ in between, finite nonzero endpoint derivatives and
+$\psi'>0$. Assume $f$ is continuous up to zero and smooth
+elsewhere on the range, with $f'=O(1/\sqrt v)$ at zero.
+Define $c_0$ by
+\[
+    f(0)=
+       \frac{\int_a^b \e^{-c_0 y}\psi(y)\,\dd y}
+            {\int_a^b \e^{-c_0 y}\,\dd y}.
+\]
+If $f'$ is strictly increasing, then
+$\int_a^b f'(v(y))\,\dd y>c_0(b-a)$.
+If $f'$ is strictly decreasing, the inequality is reversed.
+\end{lemma}
+
+\begin{proof}
+The solution has a unique maximum $T$ because at each
+stationary point $v''=-\psi'<0$. For $0\le t<T$ let
+$a(t),b(t)$ be the two points with $v=t$ and put
+$W(t)=b(t)-a(t)$. Define $M(t,c)$ to be the mean of $\psi$
+with weight $\e^{-cy}$ on this interval. There is a unique
+$c(t)$ with $M(t,c(t))=f(t)$. Indeed $f(t)$ lies strictly
+between the endpoint values of $\psi$ by the signs of $v'$.
+The weighted mean decreases strictly between these values
+as $c$ runs from $-\infty$ to $+\infty$, since
+\[
+       \partial_c M=-\Cov_c(y,\psi(y))<0 .
+\]
+Thus $c(0)=c_0$ and $c$ is continuous at zero.
+Integrating the derivative of $\e^{-c(t)y}(v-t)$ gives
+\[
+ \int_{a(t)}^{b(t)}\e^{-c(t)y}
+           \{f(v)-f(t)-c(t)(v-t)\}\,\dd y=0 .
+\]
+Consequently $c(t)$ is an average of secant slopes. For
+strictly increasing $f'$ it exceeds $f'(t)$ for $t>0$,
+and for strictly decreasing $f'$ it is smaller. In either
+case $c(t)\to f'(T)$ as $t\uparrow T$.
+
+Write $A(t)=\Cov_{c(t)}(y,\psi(y))$ on the moving interval
+and let $l=f(t)-\psi(a(t))$, $r=\psi(b(t))-f(t)$, both
+positive. We have $a'=1/l$ and $b'=-1/r$, so at $c=c(t)$
+\[
+         \partial_t M=
+        \frac{\e^{-c a(t)}-\e^{-c b(t)}}
+             {\int_{a(t)}^{b(t)}\e^{-cy}\,\dd y}=c .
+\]
+Differentiating $M(t,c(t))=f(t)$ gives
+$f'(t)=c(t)-A(t)c'(t)$. In particular $c'$ has the same
+strict sign as $c-f'$. Furthermore
+\[
+ 0<A(t)< W(t)\frac{lr}{l+r}.
+\]
+Indeed in the covariance subtract $a(t)$ from $y$ and
+$f(t)$ from $\psi$. Keeping only the positive part gives
+a strict upper bound of $W(t)$ times the mean positive
+part of $x=\psi-f(t)$. Its mean positive part is at most
+$lr/(l+r)$ since $x$ has mean zero and $x_+\le r(x+l)/(l+r)$
+on $[-l,r]$.
+Thus $W+A W'>0$. We obtain the exact formula
+\begin{equation}\label{eq:chord}
+ \int_a^b f'(v(y))\,\dd y-c_0(b-a)
+    =\int_0^T c'(t)\big(W(t)+A(t)W'(t)\big)\,\dd t .
+\end{equation}
+Here the $W$ term follows by integrating $c(v)-c_0$ in the
+opposite order, and $-W'$ is the density of the image of
+$\dd y$ under $v$. These integrations are justified since
+$c$ is bounded and monotone and $0<-A W'<W$. This proves
+both signs.
+\end{proof}
+
+In \eqref{eq:scaledproject} set $y=\log w$. Apply
+Lemma~\ref{lem:chord} to both branches of $v=V(s)$ with
+$\psi(y)=\e^y$, $f=\mathcal F_l,\mathcal F_r$ as in the
+proof of Lemma~\ref{lem:balance}, Step 1. Both branches have
+the same crossing ordinates $a,b$ in $y$ and
+$\mathcal F_l(0)=\mathcal F_r(0)=F_0$, hence the same $c_0$.
+The endpoint slopes are nonzero since the two crossings
+at $s=1$ are transverse. The inverse branches have at most
+an inverse square root singularity in the derivative at
+$v=0$. The derivatives of the two functions $f$ are
+$\mathcal F'/\mathcal G$ on the respective inverse branches.
+For $\beta>0$ the left derivative is strictly increasing
+in $v$, the right strictly decreasing. For $\beta<0$ both
+signs reverse. In forward time $\dot y=-\mathcal G(s)$,
+so $y$ increases on the left. The divergence in $(s,y)$ is
+$-\mathcal F'(s)$. The log multiplier is therefore
+\begin{equation}\label{eq:btmult}
+  -\oint\mathcal F'(s)\,\dd t
+  =\int_a^b
+   \big(\mathcal F_l'(v_l(y))-\mathcal F_r'(v_r(y))\big)\,\dd y ,
+\end{equation}
+where the two branch integrals $I_l,I_r$ have a common
+comparison value $c=c_0(b-a)$. By \eqref{eq:chord} both terms
+of $(I_l-c)+(c-I_r)$ have strict sign $\beta$. All cycles
+in this nest are hyperbolic with the same stability, so
+there is at most one by Section~\ref{sec:orbitgeometry}.
+
+\subsection{The two Hamiltonian limits in the remaining case}\label{sec:btlower}
+After taking subsequences the remaining case has
+$|\beta|\lesssim|\alpha|$ and $|\gamma|\lesssim|\alpha|$.
+If $\alpha=0$ all three coefficients vanish, and in the
+$(s,\log w)$ system there is an integrating factor
+$\exp(-\kappa\log w)$, excluding isolated cycles.
+Assume $\alpha\ne0$. Lemma~\ref{lem:balance} bounds the
+$s$ interval. The next scale depends on $F_0=\mathcal F(1)$.
+We allow both $F_0\to\infty$ and every bounded subsequential
+limit, including zero.
+
+\medskip\noindent\textbf{Case 1. $F_0\to\infty$.}
+Throughout the projection $\mathcal F=F_0+O(1)$.
+In addition to \eqref{eq:wmax} we have
+$w_{\min}\ge F_0-O(\sqrt{F_0})$. Indeed on the lower branch
+from the minimum of $s$ to $1$, use
+$(m_0-w)_+^2$ with $m_0=\min\mathcal F$ on this interval.
+Its derivative is bounded above by $2w|\mathcal G|$
+where $w<m_0$, giving the claim.
+Put $\epsilon=F_0^{-1/2}$,
+$Y=\epsilon^{-1}\log(w/F_0)$ and divide the field by $\sqrt{F_0}$.
+The transformed system is
+\begin{equation}\label{eq:logscaled}
+ s'=\frac{\e^{\epsilon Y}-1}{\epsilon}
+                   -\epsilon(\mathcal F(s)-F_0),\qquad
+ Y'=-\mathcal G(s).
+\end{equation}
+It tends smoothly to \eqref{eq:btpotential} on compact sets.
+The cycles stay in a compact set. Their left turns have
+$-1<s<1$ and $Y=O(\epsilon)$, and the right turns have $s>1$
+and $Y=O(\epsilon)$. The limiting levels are precisely among
+the closed disk levels. The regular and central cases follow
+by a flow box or polar coordinates. If the left turn tends to
+$-1$, the curve $s'=0$ is transverse to both eigendirections
+at the saddle and its right-hand part lies in the inner sector.
+The two half-passages therefore follow the homoclinic loop, as
+at the finite saddle.
+
+With $\mu=\exp(-\epsilon\kappa Y)$ the weighted divergence
+divided by $\mu$ is
+\[
+ -\epsilon M(s)\bigl[\alpha s(s^2-1)+\beta s+\gamma\bigr].
+\]
+After division by $\epsilon|\alpha|$ its limit is a nonzero
+combination in Lemma~\ref{lem:btmoment}. This gives at most two
+cycles.
+
+\medskip\noindent\textbf{Case 2. $F_0\to f_0<\infty$.}
+We return to a quadratic field by an anisotropic dilation.
+We first verify the coefficient limits. At $u_\pm=h\pm L$
+we have $R=0$, $R'(u_\pm)=\pm2(1+e)L$, and
+\eqref{eq:regularquotient} gives
+$\mathcal F'(\pm1)=M(\pm1)(\pm\beta+\gamma)=O(|\alpha|)$.
+Thus $F'(u_\pm)=L^2\mathcal F'(\pm1)=o(L^2)$.
+By \eqref{eq:slopepolys}, with $D(u)=d+eu$,
+\begin{equation}\label{eq:rootcondition}
+ u_\pm R'(u_\pm)+(u_\pm-a)D(u_\pm)-P(u_\pm)e=o(L^2),
+ \qquad D(u_+)=-L^3J(u_+) F_0 .
+\end{equation}
+At $u_+$ we obtain $e=O(L(|h|+L))$.
+Thus $D(u_-)=D(u_+)-2eL=o(L^2)$.
+Subtracting the two equations gives $4(1+e)Lh=o(L^2)$
+since $e(P(u_+)-P(u_-))=o(L^2)$.
+Hence $h=o(L)$ and then
+\begin{equation}\label{eq:limitsBT}
+ \frac e{L^2}\to2,\quad\frac d{L^3}\to-2-f_0,\quad
+ \frac bL\to0,\quad\frac c{L^2}\to-1 .
+\end{equation}
+The last two limits use the sum and product of the roots of $R$.
+
+Taking $X=L^3 x$, $Y=L^2 y$ and time $t/L$ in
+\eqref{eq:BT} now gives the limiting system
+\begin{equation}\label{eq:infcusp}
+ X'=Y^2-X^2,\qquad Y'=X(1-(2+f_0)X+2Y).
+\end{equation}
+It is Hamiltonian with polynomial
+$X^2/2+X^2Y-Y^3/3-(2+f_0)X^3/3$ in the convention
+$(-H_Y,H_X)$. The origin is a double critical point. If $f_0>0$
+there is a center at $(1/f_0,1/f_0)$, the limit of the equilibrium
+inside the chosen cycles since $X=1/(J(u_+)F_0)$ there and
+$Y/X=u_+/L$. The leading cubic has one real simple factor and
+two nonreal ones since $u^3-3u+2+f_0$ has one real root.
+Thus $c_0<0$ in \eqref{eq:H} and the joint bound
+\eqref{eq:joint} applies.
+If $f_0=0$ the leading cubic has a double and a simple factor.
+The finite critical points are the double point and a simple
+saddle. We verify the hypotheses of the coalesced case
+without a center at the start of Section~\ref{sec:doublewell}.
+For $c_0=0$ the critical equations in \eqref{eq:H} are
+\[
+ y^2-\rho_0-b_0x=0,\qquad xy+d_0=0 .
+\]
+If $b_0=0$ these have at most two isolated solutions counted
+with multiplicity. Thus $b_0\ne0$. Eliminating $x$ gives
+$y^3-\rho_0 y+b_0 d_0=0$. For $d_0=0$ a multiple root would
+require $\rho_0=0$ and would be triple. Hence $d_0\ne0$
+and the double point is off the line.
+After taking $b_0>0$, the double point must be on the
+negative side, since the positive-side equation for a critical
+point has strictly positive derivative there. Its existence
+implies $\rho_0>0$. Thus Proposition~\ref{prop:cusp} applies
+to the coalesced finite well. Section~\ref{sec:doublewell}
+covers the distant well and \eqref{eq:joint} bounds their sum.
+This completes the bound of two on the distant side.
+
+\subsection{The joint count in the finite and distant nests}\label{sec:btjoint}
+Suppose the finite and distant nests are both occupied.
+We compare \eqref{eq:balance} with \eqref{eq:finite} to exclude
+a second finite cycle and to verify the monotonicity condition
+of Section~\ref{sec:btmonotone} in the distant nest.
+Recall $\lambda=2c+e$ and put
+$N_0=|a|+|b|+|\lambda|$. From
+\eqref{eq:balance} and \eqref{eq:scaledcoeff},
+\[
+ |\gamma_0|\le |h\beta_0|+O(L|\beta_0|+L^2|\alpha|)
+          =o(N_0).
+\]
+Hence $\lambda=o(N_0)$ by \eqref{eq:jetBT}.
+A finite cycle requires $N_0\ne0$. By \eqref{eq:finite},
+$|a|\lesssim |b|+|\lambda d|=|b|+o(N_0)$, so $|b|\asymp N_0$.
+This excludes two finite cycles. By \eqref{eq:jetBT} we also
+have $|\beta_0|\asymp N_0$, so $\beta\ne0$ and $\alpha=o(|\beta|)$.
+By Section~\ref{sec:btmonotone} the log multipliers
+\eqref{eq:btmult} all have the same strict sign. By alternation
+there is at most one distant cycle. This gives the joint
+bound of two in the triple-direction case.
+
+To compare the stabilities, let $D_f$ be the disk bounded by
+the finite cycle. Integrating \eqref{eq:BTflux} over $D_f$
+gives the exact weighted mean
+\[
+ \left\langle y-\frac{\lambda d}{b}\frac{x^2}{1+ey}
+ \right\rangle_{D_f,\mu}=-a/b .
+\]
+This mean is positive. Indeed the limiting
+observable $y=(1-z)/2$ has strictly increasing area average,
+zero at the center and with positive derivative there, by
+Lemma~\ref{lem:btmoment} and its proof. Use convergence away
+from the center and the reversed inequality in
+\eqref{eq:centersign} at the center. Hence $\sgn a=-\sgn b$.
+At the distant equilibrium \eqref{eq:scaledproject} and \eqref{eq:regularquotient}
+give the trace
+\[
+ -\mathcal F'(1)=-M(1)(\beta+\gamma),\qquad
+ 1+\gamma/\beta>0
+\]
+by \eqref{eq:mstar}. Since $|b|\asymp N_0$,
+\eqref{eq:scaledcoeff} and \eqref{eq:jetBT} give
+$\sgn\beta=-\sgn b$. The distant trace thus has sign
+$\sgn b$. Positive time changes preserve both trace signs.
+Each cycle is simple and alone in its nest, so the test in
+Section~\ref{sec:orbitgeometry} gives opposite stabilities.
+If we used reflection and time reversal at the start of the
+reciprocal chart, the conclusion is unchanged.

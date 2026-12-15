@@ -1,0 +1,29 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper plot]
+  % Hypothetical graph only. The starting value and slope have the same sign
+  % relative to the horizontal line. Three crossings require three turns.
+  \draw[axis] (-3,-15) -- (121,-15) node[right] {$\ell$};
+  \draw[guide] (0,-15) -- (0,4);
+  \node[below] at (0,-15) {$\ell_0$};
+  \foreach \x in {34,70,106}
+    \draw[guide] (\x,-15) -- (\x,0);
+  \draw[tick] (-3,0) node[left] {$w$} -- (121,0);
+  \draw[blue curve]
+    (0,4) .. controls (4,7.6) and (10,10) .. (16,10)
+    .. controls (28,10) and (40,-10) .. (52,-10)
+    .. controls (64,-10) and (76,10) .. (88,10)
+    .. controls (94,10) and (100,5) .. (106,0)
+    .. controls (110,-3.3333) and (114,-6.6667) .. (118,-8.5185);
+  \node[PlotBlue,left] at (0,4) {$w_*$};
+  \foreach \x/\y in {16/10,52/-10,88/10}{
+    \draw[rust curve] (\x-5,\y) -- (\x+5,\y);
+    \node[solid mark=PlotRust] at (\x,\y) {};
+  }
+  \foreach \x in {34,70,106}
+    \node[open mark=PlotBlue] at (\x,0) {};
+  \node[PlotRust,above] at (16,10) {$\D w_*=0$};
+\end{tikzpicture}
+\caption{The excluded case of three distinct boundary crossings for $k=1$.}
+\label{fig:turns}
+\end{figure}

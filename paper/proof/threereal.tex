@@ -1,0 +1,203 @@
+\subsection{The rational potential for three real directions}
+\label{sec:realthree}
+For three simple real factors we have $a<0$ in \eqref{eq:V}.
+Horozov and Iliev \cite[abstract]{HI94} obtained the sharp
+bound of two distinct cycles for quadratic perturbations of
+generic quadratic Hamiltonian fields with three saddles and
+one center. When the four critical values are distinct, we
+prove by real methods that each line meets the curve of
+ordinary disk centroids at most twice, counting multiplicities,
+as in \cite[Theorem 5.3]{Gav01}.
+For the return estimate we also need the saddle value and a
+time integral on the loop. When exactly two saddles share a
+value, the centroids are collinear. We use instead the two
+averages $\xi,\eta$ in the transformed disk.
+
+Use the side containing the center. Distinct critical values
+require $d_0\ne0$, since otherwise $x=0$ contains two saddles.
+For exactly two saddles of equal value the choice in
+Section~\ref{sec:normalform} gives $d_0=0$, $\rho_0>0$.
+In both cases $V$ has a minimum
+and a maximum to its right, since $V'$ is negative at infinity.
+To the left is a maximum at positive $q$ if $d_1>0$, and the
+line endpoint $q=0$ if $d_1=0$. These are all the relevant
+turns by the count of the four critical points. Write $h_L$
+for the left maximum value or $0$ at the line, and $h_R$ for
+the right maximum value. The boundary energy is $\min(h_L,h_R)$.
+Outside the triangle case the lower value determines the side
+where the boundary is attained. A maximum gives a hyperbolic
+saddle. If the line gives the lower value, the boundary is
+a two-saddle loop with a regular right turn.
+
+\begin{lemma}\label{lem:realthree}
+With these choices and excluding a triangle, the curvature
+numerators of the density and area curves for $q,1/q$ are
+nonzero throughout the interior including the center.
+If the boundary is attained on the right then $X',\xi'>0$.
+If on the left then $Y',\eta'>0$, and for a two-saddle
+loop also $X',\xi'<0$. At a homoclinic boundary the tests
+in Lemma~\ref{lem:flux}(1)--(2) hold for every nonzero
+linear combination $p$ of $1,q,1/q$. In particular a boundary zero leaves room for
+at most one lower zero. If also $p(S)=0$, there is no lower
+zero and $\int_{\rm loop}p\,\dd t\ne0$.
+\end{lemma}
+\begin{proof}
+We establish nonvanishing of curvature, then choose a
+monotone coordinate according to the lower barrier.
+
+\textbf{Step 1. Two factors of the curvature numerator.}
+In the notation of \eqref{eq:ratdens}--\eqref{eq:curv},
+$m=(l+u)/2$ is the midpoint of the turns in $q$, $k=k_0$
+now lies in $(-1,1)$, and
+$z=z_1=(\sqrt u-\sqrt l)/(\sqrt u+\sqrt l)$. Put
+\[
+        \mu^2=-ap/D_0,\qquad \nu^2=H_0 p/D_0,\qquad
+        \mu>0,\quad \nu\ge0 .
+\]
+Then $k=2z(\nu^2-\mu^2)$, $jk=2z\nu^2$.
+At $k=0$ use the latter product in \eqref{eq:krate}
+and continuity in \eqref{eq:curv}. These identities are
+rational identities derived solely from the turning equation.
+Since $jk=2z\nu^2\ge0$, the extra term in $Q_2$ beyond
+$\PP$ is nonnegative. By \eqref{eq:signedpoly}, $\PP>0$
+for both signs of $k$ and at $k=0$.
+
+For $Q_1$ define
+\begin{equation}\label{eq:threeF}
+ F_\pm=1+\nu^2(1+z^2)+\mu^2(z^2-3)\pm2\mu\nu(1-z^2).
+\end{equation}
+Substitution in \eqref{eq:curv} gives $Q_1=4z^2F_+F_-$.
+We show that neither factor vanishes, even at the center.
+To see their geometric meaning put $S_0=(1-z^2)^2$ and write
+\[
+ \frac{V(p t)}{p^2D_0}=-\mu^2t^3+B_* t^2+C_* t
+                                         -\frac{\nu^2 S_0^2}{t}.
+\]
+From $D_0$ and the equality of the two turning values we have
+\[
+ B_*=1+(3\mu^2+\nu^2)(1+z^2),\qquad
+ C_*=-2(1+z^2)-(\mu^2+\nu^2)(3(1+z^2)^2-4z^2).
+\]
+Consequently
+\begin{equation}\label{eq:threeI}
+ B_*^2+4\mu^2 C_*\pm8\mu^3\nu S_0
+  =F_\pm\big(1+\nu^2(1+z^2)+\mu^2(1-3z^2)
+                           \mp2\mu\nu(1-z^2)\big).
+\end{equation}
+If a left side vanishes, multiplying the scaled potential
+minus a suitable constant by $t$ gives
+\[
+       -\mu^2\left(t^2-\frac{B_*}{2\mu^2}t
+                      \pm\frac{\nu S_0}{\mu}\right)^2 .
+\]
+For $\nu>0$ this gives coinciding critical values or a
+nonsimple critical point, impossible in the chosen case.
+Indeed a nonzero double root corresponds to a critical point
+by $y=-d_0/x$, also over $\mathbb C$. For $\nu=0$ the potential
+has a positive double zero. With $d_0=0$ the conic in
+\eqref{eq:H} at $H=0$ is $y^2=\rho_0+b_0x/2+c_0x^2/3$.
+The quadratic on the right then has a double root and positive
+leading coefficient, so the conic splits into two lines and
+the level contains a triangle. This proves the claim.
+Now $|Q_1|\asymp z^2$ as $z\to0$. By \eqref{eq:curv} and
+\eqref{eq:changeenergy}, division by $\dot h^{\,3}\asymp z^6$
+again gives nonzero curvature in energy at the center.
+
+\textbf{Step 2. Derivative signs.}
+Write $\dot X_0,\dot Y_0$ for the derivatives obtained by
+omitting the term with $j$ in \eqref{eq:krate}. The actual
+derivatives have the extra terms $X_k E,Y_k E$ with
+\[
+ E=\frac{16jkz(z+k)(1+kz)}{(1-z^2)^2},\qquad
+ X_k<0<Y_k .
+\]
+In particular $E$ has the weak sign of $z+k$. With
+$L=1+(\nu^2-\mu^2)(3-z^2)$ we will use
+\begin{equation}\label{eq:xybase}
+ \dot X_0=-\frac{4pz^2 L(1+k^2-2k^2z^2)}
+                    {(1-z^2)(1+kz)^2},\qquad
+ \dot Y>0\quad(k\ge-z).
+\end{equation}
+The first formula follows by differentiation. The last
+inequality for $k\ge0$ is immediate from \eqref{eq:jet}
+and \eqref{eq:ratdens}, using
+$pY(1-z^2)^2=1+z^2+2z(z+k)/(1+kz)$.
+For $-z\le k\le0$ put $k=-zt/(1+t)$. The coefficients in
+increasing powers of $t$ of
+\[
+      \frac{p(1-z^2)^4(1+kz)^2(1+t)^3}{2z^2}\dot Y_0
+\]
+are
+\[
+ \begin{gathered}
+  2(5z^2+3),\quad 3(1-z^2)(7z^2+5),\\
+  12(1-z^2)^2(z^2+1),\quad (1-z^2)^3(3-2z^2).
+ \end{gathered}
+\]
+This proves the sign including $k=-z$ by the leading
+coefficient. The positive derivative in energy at the center
+also follows, since $\dot Y_0\gtrsim z^2$ there when $k\ge-z$.
+
+At a left saddle $k\to1$, since the left derivative of the
+potential tends to zero and the right turn stays regular.
+Thus $F_+>0$ there by \eqref{eq:threeF}, since $\nu>\mu$.
+At a line endpoint $\nu=0$, $z\to1$ and $\lim k>-1$
+by regularity of the right turn. Hence $F_+\to1+\lim k>0$.
+In either case $F_+>0$ throughout. This implies $k>-z$.
+Indeed for $\mu>\nu$ one has
+\[
+ F_+=1-(\mu^2-\nu^2)
+      \left(1+z^2+\frac{2\mu}{\mu+\nu}(1-z^2)\right)
+       \le 1-2(\mu^2-\nu^2).
+\]
+This proves the sign for $Y$ on a left boundary. When $\nu=0$
+we also have $L=F_+>0$, $E=0$, hence $\dot X<0$ with strict
+derivative in energy at the center.
+
+At a right saddle $k\to-1$ with limiting $z<1$. Here
+$\mu>\nu$ near the limit, so $F_+<0$ by the same inequality.
+Thus $F_+<0$ throughout and $\mu>\nu$ everywhere. We have
+\[
+       F_-\le F_+<0,\qquad L=F_++2(1-z^2)\nu(\nu-\mu)<0 .
+\]
+The curvature numerator is negative by \eqref{eq:curv}.
+Also $\dot X_0>0$, and $X'>0$ at the center since
+$E=O(z^3)$ there. If $\dot X$ vanished at an interior level
+we would need $k>-z$ by \eqref{eq:xybase} and $X_k<0$.
+Then $Y'>0$ and strict negative curvature gives $X''>0$,
+impossible at the first zero of $X'$.
+
+Applying the transfer in Lemma~\ref{lem:density}, with the
+two coordinates interchanged when using $Y'$, proves all
+the assertions for area. Its endpoint proof applies at a
+right saddle by reflection of the potential variable.
+\end{proof}
+
+We can now use the affine divergence in the original plane
+when the four critical values are distinct.
+
+\begin{corollary}\label{cor:generic}
+Suppose $H_3$ has three distinct real linear factors and the
+four critical values are distinct. Each line meets the
+parametrized disk centroid curve at most twice, counting
+orders in energy at the center and in the interior. At
+the saddle level count one for zero disk mean of the affine
+equation of the line, and one more if it also vanishes at
+the saddle. In the latter case its time integral on the
+loop is nonzero. At most two limit cycles can approach
+the closed period disk, counted with multiplicity.
+\end{corollary}
+\begin{proof}
+At scale one the centroid on side $s$ is $(s\xi,-sd_0\eta)$,
+since $\dd z\,\dd v=\tfrac12|\dd x\,\dd y|$ as area elements
+and the fibers are centered at $y=-d_0/x$. This is a nonsingular
+linear change in the two moments, so Lemmas~\ref{lem:realthree}
+and \ref{lem:density} give the line count. The fiber midpoint
+also gives the saddle value and the loop integral, since the
+two branches at fixed $x$ have opposite velocities of equal
+magnitude in $x$. Normalize the affine divergence of the
+perturbed fields by its largest absolute coefficient. Zero
+divergence excludes limit cycles. Otherwise take a limiting
+affine function, nonzero by normalization, and use
+Lemma~\ref{lem:flux} with unit density.
+\end{proof}
